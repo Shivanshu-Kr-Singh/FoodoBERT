@@ -1,0 +1,202 @@
+# Batch a_13: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 650 ---
+text:   Combine all by hand for a thicker dip.
+tokens: [0]Combine [1]all [2]by [3]hand [4]for [5]a [6]thicker [7]dip [8].
+
+--- gold_id 651 ---
+text:   Make sure to continue stirring.
+tokens: [0]Make [1]sure [2]to [3]continue [4]stirring [5].
+
+--- gold_id 652 ---
+text:   For the filling; in saucepan heat 3/4 cup whipping cream just to boiling; remove from heat and stir in 1-1/4 cups chocolate chips until smooth, then mix in the chopped peanuts (if using).
+tokens: [0]For [1]the [2]filling [3]; [4]in [5]saucepan [6]heat [7]3 [8]/ [9]4 [10]cup [11]whipping [12]cream [13]just [14]to [15]boiling [16]; [17]remove [18]from [19]heat [20]and [21]stir [22]in [23]1-1 [24]/ [25]4 [26]cups [27]chocolate [28]chips [29]until [30]smooth [31], [32]then [33]mix [34]in [35]the [36]chopped [37]peanuts [38]( [39]if [40]using [41]) [42].
+
+--- gold_id 653 ---
+text:   Serve over toasted baguette slices and garnish with chopped chives.
+tokens: [0]Serve [1]over [2]toasted [3]baguette [4]slices [5]and [6]garnish [7]with [8]chopped [9]chives [10].
+
+--- gold_id 654 ---
+text:   Slice as desired; diagonally works best.
+tokens: [0]Slice [1]as [2]desired [3]; [4]diagonally [5]works [6]best [7].
+
+--- gold_id 655 ---
+text:   Put a tablespoon of the mixture on top of each oyster and broil for three or four minutes, until the butter has melted and top is crisp and golden.
+tokens: [0]Put [1]a [2]tablespoon [3]of [4]the [5]mixture [6]on [7]top [8]of [9]each [10]oyster [11]and [12]broil [13]for [14]three [15]or [16]four [17]minutes [18], [19]until [20]the [21]butter [22]has [23]melted [24]and [25]top [26]is [27]crisp [28]and [29]golden [30].
+
+--- gold_id 656 ---
+text:   Once cupcakes are cooled completely, frost!
+tokens: [0]Once [1]cupcakes [2]are [3]cooled [4]completely [5], [6]frost [7]!
+
+--- gold_id 657 ---
+text:   Remove from the pan and wipe the pan clean.
+tokens: [0]Remove [1]from [2]the [3]pan [4]and [5]wipe [6]the [7]pan [8]clean [9].
+
+--- gold_id 658 ---
+text:   Cook and stir for 1 minute more.
+tokens: [0]Cook [1]and [2]stir [3]for [4]1 [5]minute [6]more [7].
+
+--- gold_id 659 ---
+text:   Add 2 eggs and beat until smooth.
+tokens: [0]Add [1]2 [2]eggs [3]and [4]beat [5]until [6]smooth [7].
+
+--- gold_id 660 ---
+text:   In a large bowl, mix the cornmeal, onions, jalapeno and a pinch of salt.
+tokens: [0]In [1]a [2]large [3]bowl [4], [5]mix [6]the [7]cornmeal [8], [9]onions [10], [11]jalapeno [12]and [13]a [14]pinch [15]of [16]salt [17].
+
+--- gold_id 661 ---
+text:   Add in fresh garlic, boullion powder and black pepper; saute for 2 minutes.
+tokens: [0]Add [1]in [2]fresh [3]garlic [4], [5]boullion [6]powder [7]and [8]black [9]pepper [10]; [11]saute [12]for [13]2 [14]minutes [15].
+
+--- gold_id 662 ---
+text:   Add salt and pepper, vinegar, and meat.
+tokens: [0]Add [1]salt [2]and [3]pepper [4], [5]vinegar [6], [7]and [8]meat [9].
+
+--- gold_id 663 ---
+text:   Pour the custard through the strainer and stir it into the cream.
+tokens: [0]Pour [1]the [2]custard [3]through [4]the [5]strainer [6]and [7]stir [8]it [9]into [10]the [11]cream [12].
+
+--- gold_id 664 ---
+text:   Preheat oven to 375 degrees.
+tokens: [0]Preheat [1]oven [2]to [3]375 [4]degrees [5].
+
+--- gold_id 665 ---
+text:   Place a second tortilla on top of cheese.
+tokens: [0]Place [1]a [2]second [3]tortilla [4]on [5]top [6]of [7]cheese [8].
+
+--- gold_id 666 ---
+text:   Divide in half.
+tokens: [0]Divide [1]in [2]half [3].
+
+--- gold_id 667 ---
+text:   Transfer meringue to platter just before serving.
+tokens: [0]Transfer [1]meringue [2]to [3]platter [4]just [5]before [6]serving [7].
+
+--- gold_id 668 ---
+text:   If rolling surface is too small, divide dough in half and roll into 2 half-circles 22x11 inches.
+tokens: [0]If [1]rolling [2]surface [3]is [4]too [5]small [6], [7]divide [8]dough [9]in [10]half [11]and [12]roll [13]into [14]2 [15]half-circles [16]22x11 [17]inches [18].
+
+--- gold_id 669 ---
+text:   Adding more oil as needed, stir-fry onion and bell pepper until they begin to soften (about 2 minutes).
+tokens: [0]Adding [1]more [2]oil [3]as [4]needed [5], [6]stir-fry [7]onion [8]and [9]bell [10]pepper [11]until [12]they [13]begin [14]to [15]soften [16]( [17]about [18]2 [19]minutes [20]) [21].
+
+--- gold_id 670 ---
+text:   Cook macaroni according to package, drain thoroughly.
+tokens: [0]Cook [1]macaroni [2]according [3]to [4]package [5], [6]drain [7]thoroughly [8].
+
+--- gold_id 671 ---
+text:   Press into pie pan and bake for 10 minutes at 350 F.
+tokens: [0]Press [1]into [2]pie [3]pan [4]and [5]bake [6]for [7]10 [8]minutes [9]at [10]350 [11]F [12].
+
+--- gold_id 672 ---
+text:   Heat oven to 400 degrees F.
+tokens: [0]Heat [1]oven [2]to [3]400 [4]degrees [5]F [6].
+
+--- gold_id 673 ---
+text:   Beat the yolks with the sugar until white and fluffy.
+tokens: [0]Beat [1]the [2]yolks [3]with [4]the [5]sugar [6]until [7]white [8]and [9]fluffy [10].
+
+--- gold_id 674 ---
+text:   place a medium sized pan on a medium heat and add the oil
+tokens: [0]place [1]a [2]medium [3]sized [4]pan [5]on [6]a [7]medium [8]heat [9]and [10]add [11]the [12]oil
+
+--- gold_id 675 ---
+text:   Carbohydrate: 31g
+tokens: [0]Carbohydrate [1]: [2]31g
+
+--- gold_id 676 ---
+text:   place herbs in bottle with room to move freely.
+tokens: [0]place [1]herbs [2]in [3]bottle [4]with [5]room [6]to [7]move [8]freely [9].
+
+--- gold_id 677 ---
+text:   Add the ham and cook for 5 minutes or until potato is just tender.
+tokens: [0]Add [1]the [2]ham [3]and [4]cook [5]for [6]5 [7]minutes [8]or [9]until [10]potato [11]is [12]just [13]tender [14].
+
+--- gold_id 678 ---
+text:   Slowly add sauce mixture from small bowl while stirring.
+tokens: [0]Slowly [1]add [2]sauce [3]mixture [4]from [5]small [6]bowl [7]while [8]stirring [9].
+
+--- gold_id 679 ---
+text:   Yield: 2/3 cup
+tokens: [0]Yield [1]: [2]2 [3]/ [4]3 [5]cup
+
+--- gold_id 680 ---
+text:   Garnish with the torn basil.
+tokens: [0]Garnish [1]with [2]the [3]torn [4]basil [5].
+
+--- gold_id 681 ---
+text:   Invert onto wire rack and cool completely.
+tokens: [0]Invert [1]onto [2]wire [3]rack [4]and [5]cool [6]completely [7].
+
+--- gold_id 682 ---
+text:   Pour into a bowl.
+tokens: [0]Pour [1]into [2]a [3]bowl [4].
+
+--- gold_id 683 ---
+text:   Add sauce from above ingredients and reduce to 50%, then add the reserved beef and vegetable mixture.
+tokens: [0]Add [1]sauce [2]from [3]above [4]ingredients [5]and [6]reduce [7]to [8]50 [9]% [10], [11]then [12]add [13]the [14]reserved [15]beef [16]and [17]vegetable [18]mixture [19].
+
+--- gold_id 684 ---
+text:   Chop the topping vegetables and store in the refrigerator until ready to serve.
+tokens: [0]Chop [1]the [2]topping [3]vegetables [4]and [5]store [6]in [7]the [8]refrigerator [9]until [10]ready [11]to [12]serve [13].
+
+--- gold_id 685 ---
+text:   Scoop out seeds and some of flesh from apples using a melon-ball cutter or round teaspoon measure to form a cavity (do not puncture bottoms).
+tokens: [0]Scoop [1]out [2]seeds [3]and [4]some [5]of [6]flesh [7]from [8]apples [9]using [10]a [11]melon-ball [12]cutter [13]or [14]round [15]teaspoon [16]measure [17]to [18]form [19]a [20]cavity [21]( [22]do [23]not [24]puncture [25]bottoms [26]) [27].
+
+--- gold_id 686 ---
+text:   Ladle the lentil soup into large bowls, garnish with the ham and arugula and serve.
+tokens: [0]Ladle [1]the [2]lentil [3]soup [4]into [5]large [6]bowls [7], [8]garnish [9]with [10]the [11]ham [12]and [13]arugula [14]and [15]serve [16].
+
+--- gold_id 687 ---
+text:   Add garlic paste and saute, stirring, 1 minute.
+tokens: [0]Add [1]garlic [2]paste [3]and [4]saute [5], [6]stirring [7], [8]1 [9]minute [10].
+
+--- gold_id 688 ---
+text:   Garnish with lemon wedge.
+tokens: [0]Garnish [1]with [2]lemon [3]wedge [4].
+
+--- gold_id 689 ---
+text:   After 10 minutes, remove the eggs from the hot water to ice water with a slotted spoon, allow to stand for another 5 minutes.
+tokens: [0]After [1]10 [2]minutes [3], [4]remove [5]the [6]eggs [7]from [8]the [9]hot [10]water [11]to [12]ice [13]water [14]with [15]a [16]slotted [17]spoon [18], [19]allow [20]to [21]stand [22]for [23]another [24]5 [25]minutes [26].
+
+--- gold_id 690 ---
+text:   Bake at 400 degrees about 15 min.
+tokens: [0]Bake [1]at [2]400 [3]degrees [4]about [5]15 [6]min [7].
+
+--- gold_id 691 ---
+text:   Drain immediately.
+tokens: [0]Drain [1]immediately [2].
+
+--- gold_id 692 ---
+text:   Season with salt.
+tokens: [0]Season [1]with [2]salt [3].
+
+--- gold_id 693 ---
+text:   They start off golden so it's hard to tell if they're cooked just by sight, but lift one up to check it's no longer doughy on the bottom.
+tokens: [0]They [1]start [2]off [3]golden [4]so [5]it's [6]hard [7]to [8]tell [9]if [10]they're [11]cooked [12]just [13]by [14]sight [15], [16]but [17]lift [18]one [19]up [20]to [21]check [22]it's [23]no [24]longer [25]doughy [26]on [27]the [28]bottom [29].
+
+--- gold_id 694 ---
+text:   Cook chicken breasts on both sides until almost cooked through, remove to a plate.
+tokens: [0]Cook [1]chicken [2]breasts [3]on [4]both [5]sides [6]until [7]almost [8]cooked [9]through [10], [11]remove [12]to [13]a [14]plate [15].
+
+--- gold_id 695 ---
+text:   Swirl in the remaining oil, add the garlic and ginger to the wok and stir-fry for no more than 10 seconds.
+tokens: [0]Swirl [1]in [2]the [3]remaining [4]oil [5], [6]add [7]the [8]garlic [9]and [10]ginger [11]to [12]the [13]wok [14]and [15]stir-fry [16]for [17]no [18]more [19]than [20]10 [21]seconds [22].
+
+--- gold_id 696 ---
+text:   Top each with a heap of Parmesan and 3 to 4 whole basil leaves, then serve.
+tokens: [0]Top [1]each [2]with [3]a [4]heap [5]of [6]Parmesan [7]and [8]3 [9]to [10]4 [11]whole [12]basil [13]leaves [14], [15]then [16]serve [17].
+
+--- gold_id 697 ---
+text:   Pour over dry ingredients and stir until well combined (batter will be thick).
+tokens: [0]Pour [1]over [2]dry [3]ingredients [4]and [5]stir [6]until [7]well [8]combined [9]( [10]batter [11]will [12]be [13]thick [14]) [15].
+
+--- gold_id 698 ---
+text:   When greens are cool, squeeze out excess water and puree in blender with 1/2 cup of the stock until smooth.
+tokens: [0]When [1]greens [2]are [3]cool [4], [5]squeeze [6]out [7]excess [8]water [9]and [10]puree [11]in [12]blender [13]with [14]1 [15]/ [16]2 [17]cup [18]of [19]the [20]stock [21]until [22]smooth [23].
+
+--- gold_id 699 ---
+text:   When the oil is hot, fry the rice balls, 3 or 4 at the same time.
+tokens: [0]When [1]the [2]oil [3]is [4]hot [5], [6]fry [7]the [8]rice [9]balls [10], [11]3 [12]or [13]4 [14]at [15]the [16]same [17]time [18].

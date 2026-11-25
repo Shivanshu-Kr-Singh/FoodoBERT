@@ -1,0 +1,686 @@
+{
+ "n_ground": 5463,
+ "n_swap": 5318,
+ "per_model": {
+  "bert_base": {
+   "ground": {
+    "point": 0.7792,
+    "mean": 0.7796,
+    "std": 0.0048,
+    "ci_low": 0.7705,
+    "ci_high": 0.7887,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.7457,
+    "mean": 0.7455,
+    "std": 0.0102,
+    "ci_low": 0.7233,
+    "ci_high": 0.7647,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "recipebert": {
+   "ground": {
+    "point": 0.8442,
+    "mean": 0.8443,
+    "std": 0.0042,
+    "ci_low": 0.836,
+    "ci_high": 0.8524,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.8335,
+    "mean": 0.8338,
+    "std": 0.0089,
+    "ci_low": 0.8156,
+    "ci_high": 0.8514,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "cookbert": {
+   "ground": {
+    "point": 0.8525,
+    "mean": 0.8527,
+    "std": 0.0041,
+    "ci_low": 0.8444,
+    "ci_high": 0.8606,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.8422,
+    "mean": 0.842,
+    "std": 0.0083,
+    "ci_low": 0.8242,
+    "ci_high": 0.8572,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "foodobert_v1": {
+   "ground": {
+    "point": 0.8432,
+    "mean": 0.8433,
+    "std": 0.004,
+    "ci_low": 0.8346,
+    "ci_high": 0.8514,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.8231,
+    "mean": 0.8233,
+    "std": 0.009,
+    "ci_low": 0.8041,
+    "ci_high": 0.8406,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "foodobert_p0_control": {
+   "ground": {
+    "point": 0.839,
+    "mean": 0.839,
+    "std": 0.004,
+    "ci_low": 0.8306,
+    "ci_high": 0.8463,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.824,
+    "mean": 0.824,
+    "std": 0.0091,
+    "ci_low": 0.8078,
+    "ci_high": 0.8423,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "foodobert_p0_hygiene": {
+   "ground": {
+    "point": 0.8371,
+    "mean": 0.8372,
+    "std": 0.0041,
+    "ci_low": 0.8287,
+    "ci_high": 0.8453,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.8316,
+    "mean": 0.8318,
+    "std": 0.0084,
+    "ci_low": 0.8144,
+    "ci_high": 0.848,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "foodobert_p1_mlm_control": {
+   "ground": {
+    "point": 0.8692,
+    "mean": 0.8693,
+    "std": 0.0036,
+    "ci_low": 0.8615,
+    "ci_high": 0.8759,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.8402,
+    "mean": 0.8406,
+    "std": 0.0087,
+    "ci_low": 0.8221,
+    "ci_high": 0.8574,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "foodobert_p1_contrastive": {
+   "ground": {
+    "point": 0.8248,
+    "mean": 0.8248,
+    "std": 0.0044,
+    "ci_low": 0.8157,
+    "ci_high": 0.8332,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.7777,
+    "mean": 0.7778,
+    "std": 0.0094,
+    "ci_low": 0.7584,
+    "ci_high": 0.795,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "cookbert_p1_contrastive": {
+   "ground": {
+    "point": 0.8232,
+    "mean": 0.8232,
+    "std": 0.0042,
+    "ci_low": 0.8144,
+    "ci_high": 0.831,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.7785,
+    "mean": 0.7786,
+    "std": 0.0102,
+    "ci_low": 0.7585,
+    "ci_high": 0.7995,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "bertbase_p1_contrastive": {
+   "ground": {
+    "point": 0.7907,
+    "mean": 0.7908,
+    "std": 0.0049,
+    "ci_low": 0.7812,
+    "ci_high": 0.8003,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.699,
+    "mean": 0.6987,
+    "std": 0.011,
+    "ci_low": 0.6777,
+    "ci_high": 0.7215,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  },
+  "foodobert_p2_grounding": {
+   "ground": {
+    "point": 0.9609,
+    "mean": 0.9608,
+    "std": 0.0017,
+    "ci_low": 0.9572,
+    "ci_high": 0.9642,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "positive_rate": 0.227
+   },
+   "swap": {
+    "point": 0.9802,
+    "mean": 0.9803,
+    "std": 0.0022,
+    "ci_low": 0.976,
+    "ci_high": 0.9841,
+    "ci": 0.95,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "positive_rate": 0.2791
+   }
+  }
+ },
+ "paired_auc": {
+  "ground": [
+   {
+    "model_a": "foodobert_p1_contrastive",
+    "model_b": "foodobert_p1_mlm_control",
+    "metric": "ground_auc",
+    "diff_point": -0.0444,
+    "diff_mean": -0.0445,
+    "diff_std": 0.0035,
+    "diff_ci_low": -0.0517,
+    "diff_ci_high": -0.0373,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "model_a_ci": {
+     "point": 0.8248,
+     "mean": 0.8248,
+     "std": 0.0044,
+     "ci_low": 0.8157,
+     "ci_high": 0.8332,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    },
+    "model_b_ci": {
+     "point": 0.8692,
+     "mean": 0.8693,
+     "std": 0.0036,
+     "ci_low": 0.8615,
+     "ci_high": 0.8759,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    }
+   },
+   {
+    "model_a": "foodobert_p1_contrastive",
+    "model_b": "cookbert_p1_contrastive",
+    "metric": "ground_auc",
+    "diff_point": 0.0017,
+    "diff_mean": 0.0015,
+    "diff_std": 0.0038,
+    "diff_ci_low": -0.0058,
+    "diff_ci_high": 0.0089,
+    "ci": 0.95,
+    "significant": false,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "model_a_ci": {
+     "point": 0.8248,
+     "mean": 0.8248,
+     "std": 0.0044,
+     "ci_low": 0.8157,
+     "ci_high": 0.8332,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    },
+    "model_b_ci": {
+     "point": 0.8232,
+     "mean": 0.8232,
+     "std": 0.0042,
+     "ci_low": 0.8144,
+     "ci_high": 0.831,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    }
+   },
+   {
+    "model_a": "foodobert_p1_contrastive",
+    "model_b": "bertbase_p1_contrastive",
+    "metric": "ground_auc",
+    "diff_point": 0.0342,
+    "diff_mean": 0.034,
+    "diff_std": 0.0044,
+    "diff_ci_low": 0.0252,
+    "diff_ci_high": 0.0421,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "model_a_ci": {
+     "point": 0.8248,
+     "mean": 0.8248,
+     "std": 0.0044,
+     "ci_low": 0.8157,
+     "ci_high": 0.8332,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    },
+    "model_b_ci": {
+     "point": 0.7907,
+     "mean": 0.7908,
+     "std": 0.0049,
+     "ci_low": 0.7812,
+     "ci_high": 0.8003,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    }
+   },
+   {
+    "model_a": "foodobert_p0_hygiene",
+    "model_b": "foodobert_p0_control",
+    "metric": "ground_auc",
+    "diff_point": -0.0019,
+    "diff_mean": -0.0018,
+    "diff_std": 0.0028,
+    "diff_ci_low": -0.0066,
+    "diff_ci_high": 0.0042,
+    "ci": 0.95,
+    "significant": false,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "model_a_ci": {
+     "point": 0.8371,
+     "mean": 0.8372,
+     "std": 0.0041,
+     "ci_low": 0.8287,
+     "ci_high": 0.8453,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    },
+    "model_b_ci": {
+     "point": 0.839,
+     "mean": 0.839,
+     "std": 0.004,
+     "ci_low": 0.8306,
+     "ci_high": 0.8463,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    }
+   },
+   {
+    "model_a": "foodobert_p1_mlm_control",
+    "model_b": "foodobert_v1",
+    "metric": "ground_auc",
+    "diff_point": 0.026,
+    "diff_mean": 0.026,
+    "diff_std": 0.0027,
+    "diff_ci_low": 0.0209,
+    "diff_ci_high": 0.031,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "model_a_ci": {
+     "point": 0.8692,
+     "mean": 0.8693,
+     "std": 0.0036,
+     "ci_low": 0.8615,
+     "ci_high": 0.8759,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    },
+    "model_b_ci": {
+     "point": 0.8432,
+     "mean": 0.8433,
+     "std": 0.004,
+     "ci_low": 0.8346,
+     "ci_high": 0.8514,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    }
+   },
+   {
+    "model_a": "foodobert_p2_grounding",
+    "model_b": "foodobert_p1_mlm_control",
+    "metric": "ground_auc",
+    "diff_point": 0.0917,
+    "diff_mean": 0.0915,
+    "diff_std": 0.0032,
+    "diff_ci_low": 0.0859,
+    "diff_ci_high": 0.0985,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 13690,
+    "model_a_ci": {
+     "point": 0.9609,
+     "mean": 0.9608,
+     "std": 0.0017,
+     "ci_low": 0.9572,
+     "ci_high": 0.9642,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    },
+    "model_b_ci": {
+     "point": 0.8692,
+     "mean": 0.8693,
+     "std": 0.0036,
+     "ci_low": 0.8615,
+     "ci_high": 0.8759,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 13690
+    }
+   }
+  ],
+  "swap": [
+   {
+    "model_a": "foodobert_p1_contrastive",
+    "model_b": "foodobert_p1_mlm_control",
+    "metric": "swap_auc",
+    "diff_point": -0.0625,
+    "diff_mean": -0.0628,
+    "diff_std": 0.0093,
+    "diff_ci_low": -0.0811,
+    "diff_ci_high": -0.0446,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "model_a_ci": {
+     "point": 0.7777,
+     "mean": 0.7778,
+     "std": 0.0094,
+     "ci_low": 0.7584,
+     "ci_high": 0.795,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    },
+    "model_b_ci": {
+     "point": 0.8402,
+     "mean": 0.8406,
+     "std": 0.0087,
+     "ci_low": 0.8221,
+     "ci_high": 0.8574,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    }
+   },
+   {
+    "model_a": "foodobert_p1_contrastive",
+    "model_b": "cookbert_p1_contrastive",
+    "metric": "swap_auc",
+    "diff_point": -0.0008,
+    "diff_mean": -0.0008,
+    "diff_std": 0.0108,
+    "diff_ci_low": -0.0223,
+    "diff_ci_high": 0.0205,
+    "ci": 0.95,
+    "significant": false,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "model_a_ci": {
+     "point": 0.7777,
+     "mean": 0.7778,
+     "std": 0.0094,
+     "ci_low": 0.7584,
+     "ci_high": 0.795,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    },
+    "model_b_ci": {
+     "point": 0.7785,
+     "mean": 0.7786,
+     "std": 0.0102,
+     "ci_low": 0.7585,
+     "ci_high": 0.7995,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    }
+   },
+   {
+    "model_a": "foodobert_p1_contrastive",
+    "model_b": "bertbase_p1_contrastive",
+    "metric": "swap_auc",
+    "diff_point": 0.0786,
+    "diff_mean": 0.0792,
+    "diff_std": 0.0118,
+    "diff_ci_low": 0.0561,
+    "diff_ci_high": 0.1031,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "model_a_ci": {
+     "point": 0.7777,
+     "mean": 0.7778,
+     "std": 0.0094,
+     "ci_low": 0.7584,
+     "ci_high": 0.795,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    },
+    "model_b_ci": {
+     "point": 0.699,
+     "mean": 0.6987,
+     "std": 0.011,
+     "ci_low": 0.6777,
+     "ci_high": 0.7215,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    }
+   },
+   {
+    "model_a": "foodobert_p0_hygiene",
+    "model_b": "foodobert_p0_control",
+    "metric": "swap_auc",
+    "diff_point": 0.0076,
+    "diff_mean": 0.0078,
+    "diff_std": 0.0067,
+    "diff_ci_low": -0.0049,
+    "diff_ci_high": 0.0206,
+    "ci": 0.95,
+    "significant": false,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "model_a_ci": {
+     "point": 0.8316,
+     "mean": 0.8318,
+     "std": 0.0084,
+     "ci_low": 0.8144,
+     "ci_high": 0.848,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    },
+    "model_b_ci": {
+     "point": 0.824,
+     "mean": 0.824,
+     "std": 0.0091,
+     "ci_low": 0.8078,
+     "ci_high": 0.8423,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    }
+   },
+   {
+    "model_a": "foodobert_p1_mlm_control",
+    "model_b": "foodobert_v1",
+    "metric": "swap_auc",
+    "diff_point": 0.0171,
+    "diff_mean": 0.0173,
+    "diff_std": 0.0072,
+    "diff_ci_low": 0.0035,
+    "diff_ci_high": 0.0316,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "model_a_ci": {
+     "point": 0.8402,
+     "mean": 0.8406,
+     "std": 0.0087,
+     "ci_low": 0.8221,
+     "ci_high": 0.8574,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    },
+    "model_b_ci": {
+     "point": 0.8231,
+     "mean": 0.8233,
+     "std": 0.009,
+     "ci_low": 0.8041,
+     "ci_high": 0.8406,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    }
+   },
+   {
+    "model_a": "foodobert_p2_grounding",
+    "model_b": "foodobert_p1_mlm_control",
+    "metric": "swap_auc",
+    "diff_point": 0.1401,
+    "diff_mean": 0.1396,
+    "diff_std": 0.0083,
+    "diff_ci_low": 0.1231,
+    "diff_ci_high": 0.157,
+    "ci": 0.95,
+    "significant": true,
+    "n_resamples": 500,
+    "n_units": 2816,
+    "model_a_ci": {
+     "point": 0.9802,
+     "mean": 0.9803,
+     "std": 0.0022,
+     "ci_low": 0.976,
+     "ci_high": 0.9841,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    },
+    "model_b_ci": {
+     "point": 0.8402,
+     "mean": 0.8406,
+     "std": 0.0087,
+     "ci_low": 0.8221,
+     "ci_high": 0.8574,
+     "ci": 0.95,
+     "n_resamples": 500,
+     "n_units": 2816
+    }
+   }
+  ]
+ },
+ "n_resamples": 500,
+ "ci": 0.95
+}

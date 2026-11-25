@@ -1,0 +1,202 @@
+# Batch a_06: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 300 ---
+text:   Arrange potatoes in 2-quart casserole.
+tokens: [0]Arrange [1]potatoes [2]in [3]2-quart [4]casserole [5].
+
+--- gold_id 301 ---
+text:   Loosely grate potatoes and onion in food processor and place in large mixing bowl.
+tokens: [0]Loosely [1]grate [2]potatoes [3]and [4]onion [5]in [6]food [7]processor [8]and [9]place [10]in [11]large [12]mixing [13]bowl [14].
+
+--- gold_id 302 ---
+text:   Add tomato sauce and salt.
+tokens: [0]Add [1]tomato [2]sauce [3]and [4]salt [5].
+
+--- gold_id 303 ---
+text:   Wash out your hands, grease them up again (I just use a spray bottle) and begin rolling again.
+tokens: [0]Wash [1]out [2]your [3]hands [4], [5]grease [6]them [7]up [8]again [9]( [10]I [11]just [12]use [13]a [14]spray [15]bottle [16]) [17]and [18]begin [19]rolling [20]again [21].
+
+--- gold_id 304 ---
+text:   Place the loaf pan into a 13" X 9" X 2" pan and fill with enough hot water to reach halfway up the sides of the larger pan.
+tokens: [0]Place [1]the [2]loaf [3]pan [4]into [5]a [6]13 [7]" [8]X [9]9 [10]" [11]X [12]2 [13]" [14]pan [15]and [16]fill [17]with [18]enough [19]hot [20]water [21]to [22]reach [23]halfway [24]up [25]the [26]sides [27]of [28]the [29]larger [30]pan [31].
+
+--- gold_id 305 ---
+text:   add onion and sweet or dill pickle relish.
+tokens: [0]add [1]onion [2]and [3]sweet [4]or [5]dill [6]pickle [7]relish [8].
+
+--- gold_id 306 ---
+text:   Meanwhile heat oil in a large skillet.
+tokens: [0]Meanwhile [1]heat [2]oil [3]in [4]a [5]large [6]skillet [7].
+
+--- gold_id 307 ---
+text:   You should get 4 to 5 circles from each tortilla half depending on how well you tortilla"ends" hold together.
+tokens: [0]You [1]should [2]get [3]4 [4]to [5]5 [6]circles [7]from [8]each [9]tortilla [10]half [11]depending [12]on [13]how [14]well [15]you [16]tortilla [17]" [18]ends [19]" [20]hold [21]together [22].
+
+--- gold_id 308 ---
+text:   Season as per taste.
+tokens: [0]Season [1]as [2]per [3]taste [4].
+
+--- gold_id 309 ---
+text:   Put pheasant in large kettle and cover with water.
+tokens: [0]Put [1]pheasant [2]in [3]large [4]kettle [5]and [6]cover [7]with [8]water [9].
+
+--- gold_id 310 ---
+text:   Stir in nuts.
+tokens: [0]Stir [1]in [2]nuts [3].
+
+--- gold_id 311 ---
+text:   Combine egg, 1/4 cup of sauce, onion, salt, pepper, beef, and cooked rice.
+tokens: [0]Combine [1]egg [2], [3]1 [4]/ [5]4 [6]cup [7]of [8]sauce [9], [10]onion [11], [12]salt [13], [14]pepper [15], [16]beef [17], [18]and [19]cooked [20]rice [21].
+
+--- gold_id 312 ---
+text:   Bake uncovered 20 minutes or until done, turning once.
+tokens: [0]Bake [1]uncovered [2]20 [3]minutes [4]or [5]until [6]done [7], [8]turning [9]once [10].
+
+--- gold_id 313 ---
+text:   Cream together cream cheese and butter.
+tokens: [0]Cream [1]together [2]cream [3]cheese [4]and [5]butter [6].
+
+--- gold_id 314 ---
+text:   Grill the chicken about 10 to 13 minutes per side, brushing with the glaze occasionally through out cooking.
+tokens: [0]Grill [1]the [2]chicken [3]about [4]10 [5]to [6]13 [7]minutes [8]per [9]side [10], [11]brushing [12]with [13]the [14]glaze [15]occasionally [16]through [17]out [18]cooking [19].
+
+--- gold_id 315 ---
+text:   St into butter mixture.
+tokens: [0]St [1]into [2]butter [3]mixture [4].
+
+--- gold_id 316 ---
+text:   After mixture boils, add sugar, salt, garlic powder, pineapple, bell pepper, and onion. (hint: if sauce is coming too thin after 10 minutes on low heat, remove from heat and add teaspoon of cornstarch gradually until thickening begins.).
+tokens: [0]After [1]mixture [2]boils [3], [4]add [5]sugar [6], [7]salt [8], [9]garlic [10]powder [11], [12]pineapple [13], [14]bell [15]pepper [16], [17]and [18]onion [19]. [20]( [21]hint [22]: [23]if [24]sauce [25]is [26]coming [27]too [28]thin [29]after [30]10 [31]minutes [32]on [33]low [34]heat [35], [36]remove [37]from [38]heat [39]and [40]add [41]teaspoon [42]of [43]cornstarch [44]gradually [45]until [46]thickening [47]begins [48]. [49]) [50].
+
+--- gold_id 317 ---
+text:   Cover with 1/3 meat sauce and rest of the cheese mixture.
+tokens: [0]Cover [1]with [2]1 [3]/ [4]3 [5]meat [6]sauce [7]and [8]rest [9]of [10]the [11]cheese [12]mixture [13].
+
+--- gold_id 318 ---
+text:   Add mustard, brown sugar, wine, vinegar, and celery seed to skillet.
+tokens: [0]Add [1]mustard [2], [3]brown [4]sugar [5], [6]wine [7], [8]vinegar [9], [10]and [11]celery [12]seed [13]to [14]skillet [15].
+
+--- gold_id 319 ---
+text:   Simmer sauce 1 minute; cool to room temperature.
+tokens: [0]Simmer [1]sauce [2]1 [3]minute [4]; [5]cool [6]to [7]room [8]temperature [9].
+
+--- gold_id 320 ---
+text:   Simmer until cabbage is tender, keeping it liquid in pan to prevent it from sticking.
+tokens: [0]Simmer [1]until [2]cabbage [3]is [4]tender [5], [6]keeping [7]it [8]liquid [9]in [10]pan [11]to [12]prevent [13]it [14]from [15]sticking [16].
+
+--- gold_id 321 ---
+text:   You can use the burritos frozen, but cooking time will be increased by 15-20 minutes.
+tokens: [0]You [1]can [2]use [3]the [4]burritos [5]frozen [6], [7]but [8]cooking [9]time [10]will [11]be [12]increased [13]by [14]15-20 [15]minutes [16].
+
+--- gold_id 322 ---
+text:   Batter will be lumpy.
+tokens: [0]Batter [1]will [2]be [3]lumpy [4].
+
+--- gold_id 323 ---
+text:   Meanwhile combine flour, flax seed, brown sugar blend, baking soda, baking powder, salt, raisins and cinnamon.
+tokens: [0]Meanwhile [1]combine [2]flour [3], [4]flax [5]seed [6], [7]brown [8]sugar [9]blend [10], [11]baking [12]soda [13], [14]baking [15]powder [16], [17]salt [18], [19]raisins [20]and [21]cinnamon [22].
+
+--- gold_id 324 ---
+text:   Cut pork into chunks removing most but not all of the fat, place in skillet and cover with creole & cajun seasonings.
+tokens: [0]Cut [1]pork [2]into [3]chunks [4]removing [5]most [6]but [7]not [8]all [9]of [10]the [11]fat [12], [13]place [14]in [15]skillet [16]and [17]cover [18]with [19]creole [20]& [21]cajun [22]seasonings [23].
+
+--- gold_id 325 ---
+text:   Add the cream and reheat gently, but do not boil.
+tokens: [0]Add [1]the [2]cream [3]and [4]reheat [5]gently [6], [7]but [8]do [9]not [10]boil [11].
+
+--- gold_id 326 ---
+text:   Continue in this way, not rushing, until the all the broth is incorporated into the rice - this will probably take about 20 minutes.
+tokens: [0]Continue [1]in [2]this [3]way [4], [5]not [6]rushing [7], [8]until [9]the [10]all [11]the [12]broth [13]is [14]incorporated [15]into [16]the [17]rice [18]- [19]this [20]will [21]probably [22]take [23]about [24]20 [25]minutes [26].
+
+--- gold_id 327 ---
+text:   Vegetables should remain crisp-tender.
+tokens: [0]Vegetables [1]should [2]remain [3]crisp-tender [4].
+
+--- gold_id 328 ---
+text:   Remove from heat, mix in peanut butter& pour over cereal.
+tokens: [0]Remove [1]from [2]heat [3], [4]mix [5]in [6]peanut [7]butter [8]& [9]pour [10]over [11]cereal [12].
+
+--- gold_id 329 ---
+text:   Serve unfrosted or dusted with icing sugar.
+tokens: [0]Serve [1]unfrosted [2]or [3]dusted [4]with [5]icing [6]sugar [7].
+
+--- gold_id 330 ---
+text:   Bring to a boil, stirring occasionally, boil for 5 minutes.
+tokens: [0]Bring [1]to [2]a [3]boil [4], [5]stirring [6]occasionally [7], [8]boil [9]for [10]5 [11]minutes [12].
+
+--- gold_id 331 ---
+text:   Mix together flour, baking powder, salt and sugar.
+tokens: [0]Mix [1]together [2]flour [3], [4]baking [5]powder [6], [7]salt [8]and [9]sugar [10].
+
+--- gold_id 332 ---
+text:   Punch the dough down; turn onto a lightly floured surface.
+tokens: [0]Punch [1]the [2]dough [3]down [4]; [5]turn [6]onto [7]a [8]lightly [9]floured [10]surface [11].
+
+--- gold_id 333 ---
+text:   In a food processor roughly chop chickpeas.
+tokens: [0]In [1]a [2]food [3]processor [4]roughly [5]chop [6]chickpeas [7].
+
+--- gold_id 334 ---
+text:   Sprinkle with coconut and nuts.
+tokens: [0]Sprinkle [1]with [2]coconut [3]and [4]nuts [5].
+
+--- gold_id 335 ---
+text:   Remove from the pan and keep warm.
+tokens: [0]Remove [1]from [2]the [3]pan [4]and [5]keep [6]warm [7].
+
+--- gold_id 336 ---
+text:   Transfer to a 9-inch springform pan, pressing onto the bottom and slightly up the sides.
+tokens: [0]Transfer [1]to [2]a [3]9-inch [4]springform [5]pan [6], [7]pressing [8]onto [9]the [10]bottom [11]and [12]slightly [13]up [14]the [15]sides [16].
+
+--- gold_id 337 ---
+text:   Add sandwiches to pan; place a cast-iron skillet or other heavy skillet on top of sandwiches, press gently to flatten sandwiches.
+tokens: [0]Add [1]sandwiches [2]to [3]pan [4]; [5]place [6]a [7]cast-iron [8]skillet [9]or [10]other [11]heavy [12]skillet [13]on [14]top [15]of [16]sandwiches [17], [18]press [19]gently [20]to [21]flatten [22]sandwiches [23].
+
+--- gold_id 338 ---
+text:   Preparation:.
+tokens: [0]Preparation [1]: [2].
+
+--- gold_id 339 ---
+text:   In a small bowl, combine 1/2 cup pecans, sugar, raisins and cinnamon; set aside.
+tokens: [0]In [1]a [2]small [3]bowl [4], [5]combine [6]1 [7]/ [8]2 [9]cup [10]pecans [11], [12]sugar [13], [14]raisins [15]and [16]cinnamon [17]; [18]set [19]aside [20].
+
+--- gold_id 340 ---
+text:   In a slightly larger bowl (large enough to dip your hands in), mix 1 cup of water with 2 tablespoons rice vinegar.
+tokens: [0]In [1]a [2]slightly [3]larger [4]bowl [5]( [6]large [7]enough [8]to [9]dip [10]your [11]hands [12]in [13]) [14], [15]mix [16]1 [17]cup [18]of [19]water [20]with [21]2 [22]tablespoons [23]rice [24]vinegar [25].
+
+--- gold_id 341 ---
+text:   Crimp edges.
+tokens: [0]Crimp [1]edges [2].
+
+--- gold_id 342 ---
+text:   Cool in pan and cut into pieces to serve.
+tokens: [0]Cool [1]in [2]pan [3]and [4]cut [5]into [6]pieces [7]to [8]serve [9].
+
+--- gold_id 343 ---
+text:   Remove from heat and let stand for 10 minutes if it's too soupy.
+tokens: [0]Remove [1]from [2]heat [3]and [4]let [5]stand [6]for [7]10 [8]minutes [9]if [10]it's [11]too [12]soupy [13].
+
+--- gold_id 344 ---
+text:   Transfer potatoes to baking dish.
+tokens: [0]Transfer [1]potatoes [2]to [3]baking [4]dish [5].
+
+--- gold_id 345 ---
+text:   Cream butter, sugar and eggs.
+tokens: [0]Cream [1]butter [2], [3]sugar [4]and [5]eggs [6].
+
+--- gold_id 346 ---
+text:   Bake 15 minutes at 350 degrees.
+tokens: [0]Bake [1]15 [2]minutes [3]at [4]350 [5]degrees [6].
+
+--- gold_id 347 ---
+text:   Then reduce the temperature to 180C/350F/gas mark 4 and continue to cook for one and a half hours.
+tokens: [0]Then [1]reduce [2]the [3]temperature [4]to [5]180C [6]/ [7]350F [8]/ [9]gas [10]mark [11]4 [12]and [13]continue [14]to [15]cook [16]for [17]one [18]and [19]a [20]half [21]hours [22].
+
+--- gold_id 348 ---
+text:   However, Roz said "Quark makes a quick light dip & has fewer calories than richer cream cheese." Taking this cue from her, my assumption is cream cheese may be used as an alternative to quark.
+tokens: [0]However [1], [2]Roz [3]said [4]" [5]Quark [6]makes [7]a [8]quick [9]light [10]dip [11]& [12]has [13]fewer [14]calories [15]than [16]richer [17]cream [18]cheese [19]. [20]" [21]Taking [22]this [23]cue [24]from [25]her [26], [27]my [28]assumption [29]is [30]cream [31]cheese [32]may [33]be [34]used [35]as [36]an [37]alternative [38]to [39]quark [40].
+
+--- gold_id 349 ---
+text:   This is a real kicker.
+tokens: [0]This [1]is [2]a [3]real [4]kicker [5].

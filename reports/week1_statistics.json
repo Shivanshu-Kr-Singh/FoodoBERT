@@ -1,0 +1,354 @@
+{
+  "basic": {
+    "total_recipes": 2231142,
+    "columns": [
+      "id",
+      "title",
+      "ingredients",
+      "instructions",
+      "link",
+      "source",
+      "ner"
+    ],
+    "dtypes": {
+      "id": "int64",
+      "title": "str",
+      "ingredients": "object",
+      "instructions": "object",
+      "link": "str",
+      "source": "str",
+      "ner": "object"
+    },
+    "source_counts": {
+      "Gathered": 1643098,
+      "Recipes1M": 588044
+    },
+    "unique_titles": 1312870,
+    "duplicate_title_pct": 41.16
+  },
+  "source": {
+    "source_counts": {
+      "Gathered": 1643098,
+      "Recipes1M": 588044
+    },
+    "source_percentages": {
+      "Gathered": 73.64,
+      "Recipes1M": 26.36
+    },
+    "total": 2231142
+  },
+  "ingredients": {
+    "total_ingredient_records": 19471271,
+    "unique_ingredient_strings": 4472031,
+    "avg_ingredients_per_recipe": 8.73,
+    "min_ingredients_per_recipe": 1,
+    "max_ingredients_per_recipe": 407,
+    "median_ingredients_per_recipe": 8,
+    "recipes_with_zero_ingredients": 0,
+    "top_30_ingredients": [
+      [
+        "2 eggs",
+        98618
+      ],
+      [
+        "1 tsp. vanilla",
+        85584
+      ],
+      [
+        "1 egg",
+        81308
+      ],
+      [
+        "1/2 tsp. salt",
+        80956
+      ],
+      [
+        "1 tsp. salt",
+        80665
+      ],
+      [
+        "1/2 teaspoon salt",
+        71039
+      ],
+      [
+        "1 teaspoon salt",
+        69676
+      ],
+      [
+        "1 c. sugar",
+        65849
+      ],
+      [
+        "salt and pepper",
+        54835
+      ],
+      [
+        "salt",
+        51413
+      ],
+      [
+        "1/4 teaspoon salt",
+        47993
+      ],
+      [
+        "3 eggs",
+        44764
+      ],
+      [
+        "2 c. sugar",
+        44583
+      ],
+      [
+        "4 eggs",
+        43685
+      ],
+      [
+        "1/4 tsp. salt",
+        39773
+      ],
+      [
+        "salt and pepper to taste",
+        39513
+      ],
+      [
+        "1 teaspoon vanilla extract",
+        37363
+      ],
+      [
+        "2 tablespoons olive oil",
+        36558
+      ],
+      [
+        "1/2 c. sugar",
+        34621
+      ],
+      [
+        "1 tablespoon olive oil",
+        34420
+      ],
+      [
+        "1 cup sugar",
+        31594
+      ],
+      [
+        "2 c. flour",
+        28521
+      ],
+      [
+        "1 c. milk",
+        27115
+      ],
+      [
+        "1 teaspoon vanilla",
+        26655
+      ],
+      [
+        "1 teaspoon baking soda",
+        25445
+      ],
+      [
+        "2 tablespoons butter",
+        24999
+      ],
+      [
+        "1 tsp. cinnamon",
+        24342
+      ],
+      [
+        "pepper",
+        23923
+      ],
+      [
+        "1/2 c. milk",
+        23289
+      ],
+      [
+        "1 can cream of mushroom soup",
+        22733
+      ]
+    ]
+  },
+  "instructions": {
+    "total_instruction_steps": 14755943,
+    "avg_steps_per_recipe": 6.61,
+    "min_steps_per_recipe": 1,
+    "max_steps_per_recipe": 164,
+    "median_steps_per_recipe": 5,
+    "recipes_with_zero_steps": 0,
+    "avg_words_per_step": 13.09,
+    "min_words_per_step": 1,
+    "max_words_per_step": 913,
+    "avg_recipe_instruction_length_chars": 477.1,
+    "max_recipe_instruction_length_chars": 14322
+  },
+  "ner": {
+    "total_ner_records": 18921250,
+    "unique_ner_terms": 198899,
+    "avg_ner_per_recipe": 8.48,
+    "min_ner_per_recipe": 0,
+    "max_ner_per_recipe": 402,
+    "recipes_with_zero_ner": 573,
+    "top_30_ner_terms": [
+      [
+        "salt",
+        1013713
+      ],
+      [
+        "sugar",
+        662836
+      ],
+      [
+        "butter",
+        539979
+      ],
+      [
+        "flour",
+        488089
+      ],
+      [
+        "eggs",
+        422213
+      ],
+      [
+        "onion",
+        391271
+      ],
+      [
+        "garlic",
+        388187
+      ],
+      [
+        "milk",
+        370287
+      ],
+      [
+        "water",
+        351248
+      ],
+      [
+        "vanilla",
+        293882
+      ],
+      [
+        "olive oil",
+        227385
+      ],
+      [
+        "pepper",
+        193383
+      ],
+      [
+        "brown sugar",
+        187093
+      ],
+      [
+        "egg",
+        176197
+      ],
+      [
+        "tomatoes",
+        174311
+      ],
+      [
+        "baking powder",
+        161100
+      ],
+      [
+        "lemon juice",
+        155453
+      ],
+      [
+        "cinnamon",
+        128620
+      ],
+      [
+        "sour cream",
+        122732
+      ],
+      [
+        "cream cheese",
+        121521
+      ],
+      [
+        "baking soda",
+        120745
+      ],
+      [
+        "celery",
+        116653
+      ],
+      [
+        "margarine",
+        114908
+      ],
+      [
+        "chicken",
+        114504
+      ],
+      [
+        "cheddar cheese",
+        111261
+      ],
+      [
+        "parsley",
+        107771
+      ],
+      [
+        "vegetable oil",
+        103010
+      ],
+      [
+        "onions",
+        102597
+      ],
+      [
+        "mayonnaise",
+        93147
+      ],
+      [
+        "parmesan cheese",
+        92833
+      ]
+    ]
+  },
+  "missing": {
+    "id": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "title": {
+      "missing_count": 1,
+      "missing_pct": 0.0
+    },
+    "ingredients": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "instructions": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "link": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "source": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "ner": {
+      "missing_count": 573,
+      "missing_pct": 0.03
+    }
+  },
+  "issues": {
+    "very_short_recipes": 4102,
+    "very_long_recipes": 12665,
+    "empty_titles": 1,
+    "html_artifacts": 803,
+    "non_ascii_chars": 549576,
+    "extremely_long_ingredients": 2425,
+    "single_word_instructions": 193614,
+    "empty_instructions": 0
+  }
+}

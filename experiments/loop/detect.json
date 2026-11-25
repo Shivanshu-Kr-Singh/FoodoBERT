@@ -1,0 +1,178 @@
+{
+ "model": "models/foodobert_v1_ner_small",
+ "n": 2000,
+ "iters": 2,
+ "device": "cpu",
+ "pool_seed": 7,
+ "detection_iter0": {
+  "n_sentences": 2000,
+  "n_violations": 166,
+  "n_sentences_with_violation": 154,
+  "n_high_conf_violations": 38,
+  "by_rule": {
+   "R3_process_vocab": 141,
+   "R2_state_vocab": 23,
+   "R1_ingredient_disjoint": 2
+  },
+  "high_conf_by_rule": {
+   "R3_process_vocab": 38
+  },
+  "top_violating_surfaces": [
+   [
+    "PROCESS:stir in",
+    31
+   ],
+   [
+    "PROCESS:slices",
+    19
+   ],
+   [
+    "STATE:temperature",
+    10
+   ],
+   [
+    "PROCESS:reserve",
+    9
+   ],
+   [
+    "PROCESS:servings",
+    8
+   ],
+   [
+    "STATE:room",
+    7
+   ],
+   [
+    "PROCESS:mix in",
+    6
+   ],
+   [
+    "PROCESS:chops",
+    5
+   ],
+   [
+    "PROCESS:seasonings",
+    5
+   ],
+   [
+    "PROCESS:plates",
+    5
+   ]
+  ],
+  "violation_examples": [
+   {
+    "sentence": 1072,
+    "start": 4,
+    "end": 5,
+    "label": "PROCESS",
+    "surface": "stirringn",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9832,
+    "repair": "O"
+   },
+   {
+    "sentence": 93,
+    "start": 4,
+    "end": 5,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.979,
+    "repair": "INGREDIENT"
+   },
+   {
+    "sentence": 465,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9783,
+    "repair": "INGREDIENT"
+   },
+   {
+    "sentence": 323,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9782,
+    "repair": "INGREDIENT"
+   },
+   {
+    "sentence": 222,
+    "start": 0,
+    "end": 1,
+    "label": "PROCESS",
+    "surface": "serves",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9779,
+    "repair": "O"
+   },
+   {
+    "sentence": 719,
+    "start": 7,
+    "end": 8,
+    "label": "PROCESS",
+    "surface": "saute'",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9774,
+    "repair": "O"
+   },
+   {
+    "sentence": 63,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9766,
+    "repair": "INGREDIENT"
+   },
+   {
+    "sentence": 1044,
+    "start": 32,
+    "end": 33,
+    "label": "PROCESS",
+    "surface": "blends",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9765,
+    "repair": "O"
+   },
+   {
+    "sentence": 573,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9763,
+    "repair": "INGREDIENT"
+   },
+   {
+    "sentence": 16,
+    "start": 5,
+    "end": 6,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.975,
+    "repair": "INGREDIENT"
+   }
+  ]
+ },
+ "shacl_iter0": {
+  "n_graphs": 40,
+  "n_nonconforming": 40,
+  "n_violations": 59,
+  "by_shape_path": {
+   "n35c82a437be44307be04fc0b5062f726b1|hasIngredient": 40,
+   "n35c82a437be44307be04fc0b5062f726b11|usesUtensil": 19
+  }
+ },
+ "detect_seconds": 17.1,
+ "gold_f1": {
+  "iter0": 0.6114
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "status": "TRAINED",
+ "model_name": "foodobert_v1_dapt",
+ "config_hash": "0cfa2027a0a5",
+ "base_model": "bert-base-uncased",
+ "objective": "masked_language_modeling",
+ "corpus": {
+  "variant": "structured",
+  "train_file": "corpus/structured/train.txt",
+  "val_file": "corpus/structured/val.txt",
+  "max_length": 512
+ },
+ "special_tokens": [
+  "[RECIPE]",
+  "[INGREDIENT]",
+  "[PROCESS]",
+  "[INSTRUCTIONS]"
+ ],
+ "mlm": {
+  "mlm_probability": 0.15,
+  "whole_word_masking": true,
+  "dynamic_masking": true
+ },
+ "hyperparameters": {
+  "learning_rate": 5e-05,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "num_train_epochs": 2,
+  "effective_batch_size": 32,
+  "precision": "bf16",
+  "seed": 42
+ },
+ "plan": {
+  "n_train_docs": 1782865,
+  "n_val_docs": 222728,
+  "max_length": 512,
+  "avg_tokens_per_doc": 172.0,
+  "effective_batch_size": 32,
+  "per_device_batch_size": 8,
+  "gradient_accumulation_steps": 4,
+  "epochs": 2,
+  "steps_per_epoch": 55715,
+  "total_steps": 111430,
+  "warmup_steps": 11143,
+  "tokens_per_epoch": 306652780,
+  "total_tokens": 613305560,
+  "precision": "bf16",
+  "eta_hours_gpu_free": 9.5,
+  "eta_hours_gpu_shared": 21.3
+ },
+ "gate": {
+  "criterion": "FoodoBERT-v1 validation loss < bert-base-uncased validation loss on held-out culinary text",
+  "status": "PENDING_TRAINING"
+ },
+ "results": {
+  "final_eval_loss": 0.7896697521209717,
+  "final_perplexity": 2.2026688794015223,
+  "final_mlm_accuracy": 0.8025405535062836,
+  "wall_clock_seconds": 40088.8,
+  "peak_gpu_memory_allocated_mb": 5009.0,
+  "eval_metrics": {
+   "eval_loss": 0.7896697521209717,
+   "eval_mlm_accuracy": 0.8025405535062836,
+   "eval_runtime": 386.6221,
+   "eval_samples_per_second": 576.087,
+   "eval_steps_per_second": 72.011,
+   "epoch": 2.0
+  }
+ }
+}

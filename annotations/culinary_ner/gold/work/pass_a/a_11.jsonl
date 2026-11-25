@@ -1,0 +1,50 @@
+{"gold_id": 550, "spans": [[1, 1, "INGREDIENT", "SAUCE"]], "notes": "header naming a component (G6c); make = O (P2)"}
+{"gold_id": 551, "spans": [[0, 0, "PROCESS", "Add"], [2, 2, "INGREDIENT", "egg"], [4, 4, "PROCESS", "process"]]}
+{"gold_id": 552, "spans": [[3, 3, "UTENSIL", "toothpick"]]}
+{"gold_id": 553, "spans": [[4, 4, "UTENSIL", "bowl"], [5, 5, "PROCESS", "mix"], [6, 6, "INGREDIENT", "milk"], [8, 9, "INGREDIENT", "cheese soup"], [11, 12, "INGREDIENT", "apple sauce"]]}
+{"gold_id": 554, "spans": [[0, 0, "PROCESS", "Heat"], [1, 1, "UTENSIL", "oven"]]}
+{"gold_id": 555, "spans": [[0, 0, "PROCESS", "Cook"]], "notes": "flipping = O (P2); sides / centers = food locations (I9b); browned / creamy = targets (S3)"}
+{"gold_id": 556, "spans": [[5, 5, "UTENSIL", "oven"], [13, 13, "PROCESS", "cool"]]}
+{"gold_id": 557, "spans": [[0, 0, "PROCESS", "Spread"], [2, 2, "INGREDIENT", "meat"], [13, 13, "UTENSIL", "plate"]]}
+{"gold_id": 558, "spans": [[0, 0, "PROCESS", "Melt"], [2, 2, "INGREDIENT", "butter"], [6, 6, "UTENSIL", "pot"], [9, 9, "PROCESS", "add"], [11, 11, "INGREDIENT", "onion"], [13, 13, "INGREDIENT", "potato"]]}
+{"gold_id": 559, "spans": [[4, 4, "INGREDIENT", "fat"], [7, 7, "INGREDIENT", "chicken"], [9, 9, "PROCESS", "cut"]], "notes": "trimmed fat = edible substance removed (I9, gold 324); sinew = inedible part, O"}
+{"gold_id": 560, "spans": [[0, 0, "PROCESS", "Peel"], [2, 2, "PROCESS", "slice"], [4, 4, "INGREDIENT", "potatoes"]]}
+{"gold_id": 561, "spans": [[12, 12, "INGREDIENT", "seasoning"]], "notes": "seasoning = food-category noun (I1, as gold 352); taste / adjust = O (P2)"}
+{"gold_id": 562, "spans": [[0, 0, "PROCESS", "Cook"], [3, 3, "UTENSIL", "grill"]]}
+{"gold_id": 563, "spans": [[0, 0, "PROCESS", "Toss"], [3, 3, "UTENSIL", "fork"], [5, 5, "PROCESS", "blend"]]}
+{"gold_id": 564, "spans": [[5, 5, "INGREDIENT", "roux"]]}
+{"gold_id": 565, "spans": [[5, 5, "PROCESS", "cook"]]}
+{"gold_id": 566, "spans": [[0, 0, "PROCESS", "Pour"], [1, 1, "INGREDIENT", "soup"], [3, 3, "UTENSIL", "mugs"]]}
+{"gold_id": 567, "spans": [[0, 0, "PROCESS", "Pour"], [2, 2, "INGREDIENT", "filling"], [5, 5, "INGREDIENT", "crust"], [7, 7, "PROCESS", "spread"]], "notes": "covers the entire surface = result; surface of the crust (I9b)"}
+{"gold_id": 568, "spans": []}
+{"gold_id": 569, "spans": [[0, 0, "PROCESS", "Squeeze"], [2, 3, "INGREDIENT", "lemon half"], [7, 7, "UTENSIL", "bowl"], [9, 9, "STATE", "cold"], [10, 10, "INGREDIENT", "water"]], "notes": "food + portion noun (I7c); acidulated water = INGREDIENT (I5, I15)"}
+{"gold_id": 570, "spans": [[5, 5, "PROCESS", "simmer"]]}
+{"gold_id": 571, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 572, "spans": [[0, 0, "PROCESS", "Cut"]]}
+{"gold_id": 573, "spans": [[0, 0, "PROCESS", "Preheat"], [2, 2, "UTENSIL", "oven"]]}
+{"gold_id": 574, "spans": [[2, 2, "INGREDIENT", "tortillas"], [4, 4, "PROCESS", "drizzle"], [6, 6, "INGREDIENT", "oil"], [9, 9, "PROCESS", "roll"]]}
+{"gold_id": 575, "spans": [[0, 0, "PROCESS", "Mix"]]}
+{"gold_id": 576, "spans": [[0, 0, "PROCESS", "Flatten"], [2, 2, "INGREDIENT", "dough"], [5, 5, "PROCESS", "run"], [13, 14, "UTENSIL", "pasta machine"]], "notes": "run dough through a pasta machine = sheeting technique (P20); settings = appliance settings (U9)"}
+{"gold_id": 577, "spans": [[5, 5, "INGREDIENT", "butter"]]}
+{"gold_id": 578, "spans": [[4, 4, "PROCESS", "Add"]]}
+{"gold_id": 579, "spans": [[3, 3, "UTENSIL", "bowl"], [4, 4, "PROCESS", "combine"], [6, 7, "INGREDIENT", "sour cream"], [9, 10, "INGREDIENT", "chipotle pepper"], [13, 14, "INGREDIENT", "adobo sauce"], [16, 16, "PROCESS", "mix"]]}
+{"gold_id": 580, "spans": [[0, 0, "PROCESS", "Sprinkle"], [2, 3, "INGREDIENT", "powdered sugar"]], "notes": "while hot = serving/target temperature (S3)"}
+{"gold_id": 581, "spans": [[0, 0, "PROCESS", "Cook"], [2, 2, "PROCESS", "stirring"], [7, 7, "INGREDIENT", "radishes"], [9, 10, "STATE", "slightly softened"]], "notes": "predicative softened = STATE (S2b); degree adverb inside (S13)"}
+{"gold_id": 582, "spans": [[0, 0, "PROCESS", "Stir"], [2, 2, "INGREDIENT", "beans"], [4, 4, "INGREDIENT", "pasta"], [6, 6, "PROCESS", "cook"], [8, 8, "INGREDIENT", "pasta"]]}
+{"gold_id": 583, "spans": [[0, 0, "PROCESS", "Toss"], [3, 3, "INGREDIENT", "dressing"], [8, 8, "INGREDIENT", "lettuce"]]}
+{"gold_id": 584, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "beef"], [4, 4, "PROCESS", "brown"]]}
+{"gold_id": 585, "spans": [[0, 0, "PROCESS", "stir"], [3, 3, "PROCESS", "cook"], [5, 5, "INGREDIENT", "sauce"]]}
+{"gold_id": 586, "spans": [[0, 0, "PROCESS", "Add"], [2, 2, "INGREDIENT", "barley"], [4, 4, "INGREDIENT", "beans"], [6, 6, "INGREDIENT", "potatoes"], [8, 8, "INGREDIENT", "bones"], [10, 10, "INGREDIENT", "garlic"], [12, 12, "INGREDIENT", "meat"], [14, 14, "INGREDIENT", "onions"], [17, 17, "UTENSIL", "saucepan"]], "notes": "soup bones added as a flavouring ingredient (I9d)"}
+{"gold_id": 587, "spans": [[10, 10, "UTENSIL", "grill"], [15, 15, "UTENSIL", "knife"], [17, 17, "PROCESS", "slice"], [19, 19, "INGREDIENT", "breast"]], "notes": "when they have cooked thoroughly = doneness target with food subject (P8d)"}
+{"gold_id": 588, "spans": [[2, 2, "UTENSIL", "pan"]]}
+{"gold_id": 589, "spans": [[3, 3, "UTENSIL", "bowl"], [5, 5, "PROCESS", "beat"], [6, 6, "INGREDIENT", "eggs"]]}
+{"gold_id": 590, "spans": [[0, 0, "PROCESS", "Mix"], [2, 2, "INGREDIENT", "almonds"], [4, 5, "INGREDIENT", "bran flakes"], [7, 8, "INGREDIENT", "wheat germ"], [10, 11, "INGREDIENT", "sea salt"], [13, 14, "INGREDIENT", "garlic powder"], [16, 17, "INGREDIENT", "cayenne pepper"], [19, 19, "INGREDIENT", "oregano"], [24, 24, "UTENSIL", "bowl"]]}
+{"gold_id": 591, "spans": [[3, 3, "INGREDIENT", "water"], [5, 6, "INGREDIENT", "bay leaf"], [10, 10, "INGREDIENT", "onion"], [14, 14, "INGREDIENT", "garlic"], [19, 19, "INGREDIENT", "salt"], [31, 31, "UTENSIL", "pot"], [37, 37, "PROCESS", "simmer"]]}
+{"gold_id": 592, "spans": [[0, 0, "PROCESS", "Stir"], [2, 2, "INGREDIENT", "sage"], [5, 5, "UTENSIL", "pan"]]}
+{"gold_id": 593, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 594, "spans": [[1, 1, "PROCESS", "roasting"]]}
+{"gold_id": 595, "spans": [[0, 0, "PROCESS", "Combine"]]}
+{"gold_id": 596, "spans": [[0, 0, "PROCESS", "Pour"], [4, 4, "UTENSIL", "pan"]]}
+{"gold_id": 597, "spans": []}
+{"gold_id": 598, "spans": [[1, 2, "INGREDIENT", "pesto sauce"], [4, 4, "PROCESS", "processing"], [5, 5, "INGREDIENT", "spinach"], [7, 7, "INGREDIENT", "cheese"], [14, 14, "INGREDIENT", "almonds"], [16, 16, "INGREDIENT", "basil"], [18, 18, "INGREDIENT", "garlic"], [20, 20, "INGREDIENT", "salt"], [22, 22, "INGREDIENT", "pepper"], [26, 27, "INGREDIENT", "olive oil"], [30, 30, "UTENSIL", "blender"], [32, 33, "UTENSIL", "food processor"]]}
+{"gold_id": 599, "spans": [[2, 2, "INGREDIENT", "ganache"]], "notes": "reducing the ingredient amounts = not a cooking reduction (P2c)"}

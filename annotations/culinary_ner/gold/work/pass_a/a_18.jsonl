@@ -1,0 +1,50 @@
+{"gold_id": 900, "spans": [[2, 2, "UTENSIL", "pan"], [6, 6, "PROCESS", "ladle"], [14, 14, "INGREDIENT", "batter"], [17, 17, "UTENSIL", "pan"], [20, 20, "INGREDIENT", "pancake"]], "notes": "pan is warm = utensil condition (S4); pancake = dish (I1)"}
+{"gold_id": 901, "spans": [[7, 8, "UTENSIL", "Dutch Oven"], [10, 10, "PROCESS", "fry"], [12, 12, "INGREDIENT", "bacon"], [22, 22, "PROCESS", "cool"], [24, 24, "PROCESS", "dry"], [27, 28, "UTENSIL", "paper towels"]], "notes": "heavy = weight adjective (U2); allow to cool and dry = P10 (dry as in gold 231)"}
+{"gold_id": 902, "spans": [[0, 0, "PROCESS", "fold"], [3, 3, "INGREDIENT", "carrots"]]}
+{"gold_id": 903, "spans": [[0, 0, "PROCESS", "Mix"], [5, 5, "UTENSIL", "bowl"]]}
+{"gold_id": 904, "spans": [[1, 2, "INGREDIENT", "zucchini circles"], [9, 9, "UTENSIL", "oven"], [22, 22, "INGREDIENT", "zucchini"]], "notes": "Flip / return = O (P2); zucchini circles = food + portion noun (I7c); outsides = food part (I9b); crispy / cooked through = targets (S3)"}
+{"gold_id": 905, "spans": [[16, 16, "PROCESS", "stir"], [19, 19, "INGREDIENT", "flour"], [21, 23, "INGREDIENT", "black food gel"]], "notes": "black food gel = food colouring, colour inside the span (I19, I2); reaches 240 F = target"}
+{"gold_id": 906, "spans": [[0, 0, "PROCESS", "Boil"], [2, 2, "INGREDIENT", "carrot"]]}
+{"gold_id": 907, "spans": [[2, 2, "PROCESS", "Season"]], "notes": "Let \"Season\" = flavour maturing after let (P10, like let marinate; P23); mellow = result verb, O (P10b)"}
+{"gold_id": 908, "spans": [[2, 2, "UTENSIL", "toothpick"], [4, 4, "PROCESS", "dab"], [8, 9, "INGREDIENT", "vanilla frosting"], [12, 13, "INGREDIENT", "candy piece"]], "notes": "dab = apply like dot (P23); a dot of = unit (I3); candy piece = food + portion noun (I7c); define the eye = O (I7e)"}
+{"gold_id": 909, "spans": [[0, 0, "PROCESS", "Whisk"]]}
+{"gold_id": 910, "spans": []}
+{"gold_id": 911, "spans": [[9, 9, "PROCESS", "cook"]]}
+{"gold_id": 912, "spans": [[1, 1, "INGREDIENT", "cookies"], [4, 5, "UTENSIL", "airtight container"]]}
+{"gold_id": 913, "spans": [[10, 10, "PROCESS", "french"], [14, 14, "INGREDIENT", "lamb"], [18, 18, "PROCESS", "trimming"], [29, 29, "INGREDIENT", "meat"], [35, 35, "PROCESS", "cut"], [38, 38, "PROCESS", "roasting"]], "notes": "french = butchery verb (P23), not CUISINE (C3); racks of / eyes of = cut nouns before of (I7d, I17); bones = inedible part (I9); succulent = evaluative (S15)"}
+{"gold_id": 914, "spans": [[0, 0, "PROCESS", "Heat"], [1, 1, "INGREDIENT", "oil"], [5, 5, "UTENSIL", "saucepan"]]}
+{"gold_id": 915, "spans": [[0, 0, "PROCESS", "Sprinkle"], [2, 2, "INGREDIENT", "thyme"], [4, 4, "INGREDIENT", "pepper"]]}
+{"gold_id": 916, "spans": [[0, 0, "PROCESS", "Melt"], [4, 4, "INGREDIENT", "butter"], [7, 8, "UTENSIL", "Dutch oven"]]}
+{"gold_id": 917, "spans": [[0, 0, "PROCESS", "Bake"], [2, 3, "UTENSIL", "pizza stone"], [5, 5, "INGREDIENT", "crust"], [10, 10, "INGREDIENT", "cheese"]], "notes": "pizza stone = food word naming the utensil type (U9, U15); caramelized / bubbly / browned = targets (S3)"}
+{"gold_id": 918, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "onions"], [3, 3, "INGREDIENT", "garlic"], [5, 5, "PROCESS", "cook"], [7, 7, "PROCESS", "stirring"], [10, 11, "STATE", "completely softened"]], "notes": "predicative softened = STATE (S2b), degree adverb inside (S13, as gold 884); browned = target (S3)"}
+{"gold_id": 919, "spans": [[3, 3, "PROCESS", "cut"], [4, 4, "INGREDIENT", "licorice"], [12, 12, "PROCESS", "press"], [20, 20, "INGREDIENT", "frosting"], [22, 22, "PROCESS", "looping"]], "notes": "ladder / handles = decorative figures (I7e); press candy into frosting = decorating (P1); looping = shaping the licorice (P23); top ends = food part (I9b)"}
+{"gold_id": 920, "spans": []}
+{"gold_id": 921, "spans": [[0, 0, "PROCESS", "Refrigerate"]]}
+{"gold_id": 922, "spans": [[4, 4, "PROCESS", "stir"], [6, 6, "INGREDIENT", "bananas"]], "notes": "before serving = O (P2 serve)"}
+{"gold_id": 923, "spans": [[0, 0, "PROCESS", "Add"], [3, 3, "INGREDIENT", "sugar"], [5, 5, "INGREDIENT", "egg"]], "notes": "sugar and egg mixture -> sugar, egg (I4, G3)"}
+{"gold_id": 924, "spans": [[0, 0, "PROCESS", "Preheat"], [1, 1, "UTENSIL", "oven"]]}
+{"gold_id": 925, "spans": [[1, 1, "PROCESS", "trim"], [8, 8, "UTENSIL", "knife"], [10, 10, "PROCESS", "slice"]], "notes": "ends = food part trimmed off (I9b); sharp = quality adjective (U14); rolls = cutting target (I7)"}
+{"gold_id": 926, "spans": [[0, 0, "PROCESS", "Mix"]]}
+{"gold_id": 927, "spans": [[0, 0, "PROCESS", "Mix"]]}
+{"gold_id": 928, "spans": [[0, 0, "PROCESS", "Cool"], [6, 6, "PROCESS", "refrigerate"], [8, 8, "PROCESS", "chill"]], "notes": "to room temperature = target (S9); to chill = purpose infinitive (P10b)"}
+{"gold_id": 929, "spans": [[0, 0, "PROCESS", "Whisk"], [2, 3, "INGREDIENT", "egg whites"], [12, 13, "INGREDIENT", "confectioners' sugar"]]}
+{"gold_id": 930, "spans": [[6, 6, "PROCESS", "add"], [8, 9, "INGREDIENT", "clam juice"], [15, 15, "INGREDIENT", "wine"]], "notes": "Raise the heat = heat control (P4)"}
+{"gold_id": 931, "spans": [[3, 3, "UTENSIL", "saucepan"], [8, 8, "PROCESS", "melt"], [13, 13, "INGREDIENT", "butter"], [18, 18, "INGREDIENT", "chocolate"]]}
+{"gold_id": 932, "spans": [[4, 4, "INGREDIENT", "vinaigrette"], [8, 8, "INGREDIENT", "vinegar"], [12, 12, "INGREDIENT", "oil"]], "notes": "part / parts = units (I3)"}
+{"gold_id": 933, "spans": [[0, 0, "PROCESS", "Melt"], [2, 2, "INGREDIENT", "butter"], [6, 6, "UTENSIL", "skillet"], [11, 11, "PROCESS", "add"], [13, 13, "INGREDIENT", "onions"], [15, 15, "PROCESS", "cook"], [17, 17, "PROCESS", "stirring"]]}
+{"gold_id": 934, "spans": [[0, 0, "PROCESS", "Heat"], [1, 1, "INGREDIENT", "oil"], [3, 3, "STATE", "sauteed"], [4, 4, "INGREDIENT", "garlic"]], "notes": "sauteed garlic read as written: participle attached to a food = STATE (guidelines 2 rule of thumb; not an obvious typo, G7b)"}
+{"gold_id": 935, "spans": [[2, 3, "INGREDIENT", "gilt-head bream"], [5, 5, "PROCESS", "season"], [8, 8, "INGREDIENT", "herbs"], [13, 13, "INGREDIENT", "salt"]]}
+{"gold_id": 936, "spans": [[8, 8, "UTENSIL", "pan"], [10, 10, "UTENSIL", "plate"], [20, 20, "INGREDIENT", "sandwich"], [22, 22, "PROCESS", "press"]], "notes": "cans used as weights = packaging (U4, U15); weighed down = utensil participle (S6); to press = purpose infinitive of a technique (P10b)"}
+{"gold_id": 937, "spans": [[0, 0, "PROCESS", "Puree"]]}
+{"gold_id": 938, "spans": [[9, 9, "PROCESS", "cool"]], "notes": "Turn off the heat = P4; leave = O (P2); to cool down = P10b"}
+{"gold_id": 939, "spans": [[0, 0, "PROCESS", "Drain"], [1, 1, "INGREDIENT", "fat"]]}
+{"gold_id": 940, "spans": [[2, 2, "STATE", "sauteed"], [3, 3, "INGREDIENT", "onion"], [7, 7, "INGREDIENT", "greens"], [12, 12, "PROCESS", "stir"], [15, 15, "PROCESS", "Season"], [19, 19, "INGREDIENT", "salt"], [21, 21, "INGREDIENT", "pepper"]], "notes": "sauteed onion mixture -> STATE + onion (S5, I4); negated stir stays PROCESS (P1d); inches = garbled token, O"}
+{"gold_id": 941, "spans": [[0, 0, "PROCESS", "Blend"]]}
+{"gold_id": 942, "spans": [[2, 2, "INGREDIENT", "fat"], [7, 7, "INGREDIENT", "pork"], [10, 10, "UTENSIL", "pot"]], "notes": "discarded fat = edible substance removed (I9)"}
+{"gold_id": 943, "spans": [[2, 2, "INGREDIENT", "sauce"], [7, 7, "PROCESS", "add"], [9, 9, "INGREDIENT", "water"]], "notes": "reduces = result verb with the food as subject (P8b, S9e)"}
+{"gold_id": 944, "spans": [[0, 0, "PROCESS", "Sprinkle"], [6, 6, "INGREDIENT", "sugar"], [13, 13, "PROCESS", "stirring"]]}
+{"gold_id": 945, "spans": [], "notes": "stigma = decorative figure (I7e)"}
+{"gold_id": 946, "spans": [[6, 6, "PROCESS", "stirring"]]}
+{"gold_id": 947, "spans": [[5, 7, "UTENSIL", "microwave proof dish"], [9, 9, "PROCESS", "melt"], [11, 11, "INGREDIENT", "butter"], [19, 19, "STATE", "melted"]], "notes": "Grease a dish = P5; microwave proof = type modifier (U2, U15); on high = setting (U3)"}
+{"gold_id": 948, "spans": [[4, 4, "PROCESS", "add"], [10, 10, "INGREDIENT", "mao"]], "notes": "mao = typo of mayo (G7)"}
+{"gold_id": 949, "spans": [[0, 0, "PROCESS", "Cool"], [6, 6, "UTENSIL", "pan"]], "notes": "removing = O (P2)"}

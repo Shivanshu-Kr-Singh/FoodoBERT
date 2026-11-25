@@ -1,0 +1,2688 @@
+{
+ "ran": true,
+ "smoke": false,
+ "config": {
+  "k_folds": 5,
+  "train_sizes": [
+   100,
+   300,
+   800
+  ],
+  "seeds": [
+   42,
+   43
+  ],
+  "fold_seed": 42,
+  "num_train_epochs": 10,
+  "learning_rate": 3e-05,
+  "per_device_train_batch_size": 16,
+  "max_length": 128,
+  "eval_batch_size": 32
+ },
+ "plan": {
+  "n_sentences": 1000,
+  "n_recipes": 997,
+  "k_folds": 5,
+  "per_fold": [
+   {
+    "fold": 0,
+    "n_test": 201,
+    "n_train_pool": 799
+   },
+   {
+    "fold": 1,
+    "n_test": 201,
+    "n_train_pool": 799
+   },
+   {
+    "fold": 2,
+    "n_test": 199,
+    "n_train_pool": 801
+   },
+   {
+    "fold": 3,
+    "n_test": 200,
+    "n_train_pool": 800
+   },
+   {
+    "fold": 4,
+    "n_test": 199,
+    "n_train_pool": 801
+   }
+  ],
+  "train_sizes": [
+   100,
+   300,
+   800
+  ],
+  "seeds": [
+   42,
+   43
+  ],
+  "size_feasibility": {
+   "100": {
+    "feasible_folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "n_feasible": 5,
+    "n_runs": 10
+   },
+   "300": {
+    "feasible_folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "n_feasible": 5,
+    "n_runs": 10
+   },
+   "800": {
+    "feasible_folds": [
+     2,
+     3,
+     4
+    ],
+    "n_feasible": 3,
+    "n_runs": 6
+   }
+  },
+  "total_runs_per_model": 26
+ },
+ "results": {
+  "bert_base": {
+   "model_key": "bert_base",
+   "runs": [
+    {
+     "model_key": "bert_base",
+     "fold": 0,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.8086,
+     "macro_f1": 0.5841,
+     "per_label_f1": {
+      "INGREDIENT": 0.8336,
+      "PROCESS": 0.8787,
+      "STATE": 0.0,
+      "UTENSIL": 0.6243
+     },
+     "token_accuracy": 0.9256,
+     "wall_clock_seconds": 7.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 0,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.759,
+     "macro_f1": 0.5634,
+     "per_label_f1": {
+      "INGREDIENT": 0.7127,
+      "PROCESS": 0.9103,
+      "STATE": 0.0,
+      "UTENSIL": 0.6304
+     },
+     "token_accuracy": 0.9207,
+     "wall_clock_seconds": 4.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 0,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9082,
+     "macro_f1": 0.8326,
+     "per_label_f1": {
+      "INGREDIENT": 0.9171,
+      "PROCESS": 0.9382,
+      "STATE": 0.5909,
+      "UTENSIL": 0.884
+     },
+     "token_accuracy": 0.9651,
+     "wall_clock_seconds": 8.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 0,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9188,
+     "macro_f1": 0.8435,
+     "per_label_f1": {
+      "INGREDIENT": 0.9249,
+      "PROCESS": 0.9541,
+      "STATE": 0.6047,
+      "UTENSIL": 0.8901
+     },
+     "token_accuracy": 0.9692,
+     "wall_clock_seconds": 7.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 1,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7962,
+     "macro_f1": 0.5884,
+     "per_label_f1": {
+      "INGREDIENT": 0.8013,
+      "PROCESS": 0.9009,
+      "STATE": 0.0,
+      "UTENSIL": 0.6514
+     },
+     "token_accuracy": 0.9312,
+     "wall_clock_seconds": 5.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 1,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7547,
+     "macro_f1": 0.5614,
+     "per_label_f1": {
+      "INGREDIENT": 0.7284,
+      "PROCESS": 0.9139,
+      "STATE": 0.0,
+      "UTENSIL": 0.6032
+     },
+     "token_accuracy": 0.9257,
+     "wall_clock_seconds": 5.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 1,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9133,
+     "macro_f1": 0.827,
+     "per_label_f1": {
+      "INGREDIENT": 0.9293,
+      "PROCESS": 0.9542,
+      "STATE": 0.5455,
+      "UTENSIL": 0.8791
+     },
+     "token_accuracy": 0.9681,
+     "wall_clock_seconds": 8.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 1,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.8994,
+     "macro_f1": 0.8142,
+     "per_label_f1": {
+      "INGREDIENT": 0.9057,
+      "PROCESS": 0.9366,
+      "STATE": 0.4912,
+      "UTENSIL": 0.9231
+     },
+     "token_accuracy": 0.958,
+     "wall_clock_seconds": 8.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 2,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.6956,
+     "macro_f1": 0.5114,
+     "per_label_f1": {
+      "INGREDIENT": 0.6258,
+      "PROCESS": 0.8874,
+      "STATE": 0.0,
+      "UTENSIL": 0.5325
+     },
+     "token_accuracy": 0.8872,
+     "wall_clock_seconds": 5.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 2,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7658,
+     "macro_f1": 0.5519,
+     "per_label_f1": {
+      "INGREDIENT": 0.7611,
+      "PROCESS": 0.9152,
+      "STATE": 0.0,
+      "UTENSIL": 0.5313
+     },
+     "token_accuracy": 0.921,
+     "wall_clock_seconds": 4.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 2,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9174,
+     "macro_f1": 0.8315,
+     "per_label_f1": {
+      "INGREDIENT": 0.9401,
+      "PROCESS": 0.9279,
+      "STATE": 0.5455,
+      "UTENSIL": 0.9123
+     },
+     "token_accuracy": 0.9636,
+     "wall_clock_seconds": 8.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 2,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9129,
+     "macro_f1": 0.7933,
+     "per_label_f1": {
+      "INGREDIENT": 0.9343,
+      "PROCESS": 0.9342,
+      "STATE": 0.3902,
+      "UTENSIL": 0.9143
+     },
+     "token_accuracy": 0.964,
+     "wall_clock_seconds": 8.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 2,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9506,
+     "macro_f1": 0.9016,
+     "per_label_f1": {
+      "INGREDIENT": 0.9594,
+      "PROCESS": 0.9655,
+      "STATE": 0.7347,
+      "UTENSIL": 0.9467
+     },
+     "token_accuracy": 0.9782,
+     "wall_clock_seconds": 17.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size800_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 2,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9473,
+     "macro_f1": 0.889,
+     "per_label_f1": {
+      "INGREDIENT": 0.9593,
+      "PROCESS": 0.9565,
+      "STATE": 0.6809,
+      "UTENSIL": 0.9591
+     },
+     "token_accuracy": 0.9765,
+     "wall_clock_seconds": 17.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size800_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 3,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.8074,
+     "macro_f1": 0.5793,
+     "per_label_f1": {
+      "INGREDIENT": 0.8296,
+      "PROCESS": 0.9078,
+      "STATE": 0.0,
+      "UTENSIL": 0.5799
+     },
+     "token_accuracy": 0.9239,
+     "wall_clock_seconds": 5.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 3,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.7684,
+     "macro_f1": 0.5498,
+     "per_label_f1": {
+      "INGREDIENT": 0.7695,
+      "PROCESS": 0.9195,
+      "STATE": 0.0,
+      "UTENSIL": 0.5104
+     },
+     "token_accuracy": 0.9211,
+     "wall_clock_seconds": 4.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 3,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.8998,
+     "macro_f1": 0.8339,
+     "per_label_f1": {
+      "INGREDIENT": 0.9197,
+      "PROCESS": 0.933,
+      "STATE": 0.6667,
+      "UTENSIL": 0.8161
+     },
+     "token_accuracy": 0.9576,
+     "wall_clock_seconds": 8.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 3,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9057,
+     "macro_f1": 0.8204,
+     "per_label_f1": {
+      "INGREDIENT": 0.9225,
+      "PROCESS": 0.9387,
+      "STATE": 0.5714,
+      "UTENSIL": 0.8488
+     },
+     "token_accuracy": 0.9585,
+     "wall_clock_seconds": 8.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 3,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.9242,
+     "macro_f1": 0.8697,
+     "per_label_f1": {
+      "INGREDIENT": 0.9309,
+      "PROCESS": 0.9639,
+      "STATE": 0.72,
+      "UTENSIL": 0.8639
+     },
+     "token_accuracy": 0.9659,
+     "wall_clock_seconds": 15.9,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size800_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 3,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.9285,
+     "macro_f1": 0.881,
+     "per_label_f1": {
+      "INGREDIENT": 0.9392,
+      "PROCESS": 0.9592,
+      "STATE": 0.76,
+      "UTENSIL": 0.8655
+     },
+     "token_accuracy": 0.9659,
+     "wall_clock_seconds": 17.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size800_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 4,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7971,
+     "macro_f1": 0.5918,
+     "per_label_f1": {
+      "INGREDIENT": 0.8347,
+      "PROCESS": 0.8863,
+      "STATE": 0.0833,
+      "UTENSIL": 0.5629
+     },
+     "token_accuracy": 0.9321,
+     "wall_clock_seconds": 4.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 4,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7687,
+     "macro_f1": 0.5531,
+     "per_label_f1": {
+      "INGREDIENT": 0.768,
+      "PROCESS": 0.8787,
+      "STATE": 0.0,
+      "UTENSIL": 0.5658
+     },
+     "token_accuracy": 0.9256,
+     "wall_clock_seconds": 4.9,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size100_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 4,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.8871,
+     "macro_f1": 0.7944,
+     "per_label_f1": {
+      "INGREDIENT": 0.8931,
+      "PROCESS": 0.9395,
+      "STATE": 0.5116,
+      "UTENSIL": 0.8333
+     },
+     "token_accuracy": 0.9608,
+     "wall_clock_seconds": 8.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 4,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.8936,
+     "macro_f1": 0.7656,
+     "per_label_f1": {
+      "INGREDIENT": 0.913,
+      "PROCESS": 0.9409,
+      "STATE": 0.3784,
+      "UTENSIL": 0.8302
+     },
+     "token_accuracy": 0.9643,
+     "wall_clock_seconds": 8.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size300_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 4,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9325,
+     "macro_f1": 0.885,
+     "per_label_f1": {
+      "INGREDIENT": 0.9274,
+      "PROCESS": 0.9561,
+      "STATE": 0.7222,
+      "UTENSIL": 0.9342
+     },
+     "token_accuracy": 0.9748,
+     "wall_clock_seconds": 17.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size800_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "bert_base",
+     "fold": 4,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9343,
+     "macro_f1": 0.8995,
+     "per_label_f1": {
+      "INGREDIENT": 0.9336,
+      "PROCESS": 0.9565,
+      "STATE": 0.7907,
+      "UTENSIL": 0.9172
+     },
+     "token_accuracy": 0.9761,
+     "wall_clock_seconds": 17.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/bert_base/size800_fold4_seed43.jsonl"
+    }
+   ],
+   "skipped": [
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    }
+   ],
+   "by_size": {
+    "100": {
+     "micro_f1": {
+      "mean": 0.7722,
+      "std": 0.0319,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.5635,
+      "std": 0.0229,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.7665,
+       "std": 0.0621,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.8999,
+       "std": 0.0149,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.0083,
+       "std": 0.025,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.5792,
+       "std": 0.0448,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9214,
+      "std": 0.012,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "300": {
+     "micro_f1": {
+      "mean": 0.9056,
+      "std": 0.01,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.8156,
+      "std": 0.0229,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.92,
+       "std": 0.0131,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.9397,
+       "std": 0.008,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.5296,
+       "std": 0.0863,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.8731,
+       "std": 0.0367,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9629,
+      "std": 0.0039,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "800": {
+     "micro_f1": {
+      "mean": 0.9362,
+      "std": 0.0096,
+      "n": 6
+     },
+     "macro_f1": {
+      "mean": 0.8876,
+      "std": 0.0109,
+      "n": 6
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.9416,
+       "std": 0.013,
+       "n": 6
+      },
+      "PROCESS": {
+       "mean": 0.9596,
+       "std": 0.0038,
+       "n": 6
+      },
+      "STATE": {
+       "mean": 0.7348,
+       "std": 0.0343,
+       "n": 6
+      },
+      "UTENSIL": {
+       "mean": 0.9144,
+       "std": 0.0374,
+       "n": 6
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9729,
+      "std": 0.005,
+      "n": 6
+     },
+     "n_runs": 6
+    }
+   }
+  },
+  "foodobert_v1": {
+   "model_key": "foodobert_v1",
+   "runs": [
+    {
+     "model_key": "foodobert_v1",
+     "fold": 0,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7899,
+     "macro_f1": 0.568,
+     "per_label_f1": {
+      "INGREDIENT": 0.79,
+      "PROCESS": 0.9057,
+      "STATE": 0.0,
+      "UTENSIL": 0.5765
+     },
+     "token_accuracy": 0.9326,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 0,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7356,
+     "macro_f1": 0.5484,
+     "per_label_f1": {
+      "INGREDIENT": 0.6767,
+      "PROCESS": 0.9053,
+      "STATE": 0.0,
+      "UTENSIL": 0.6118
+     },
+     "token_accuracy": 0.9199,
+     "wall_clock_seconds": 3.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 0,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9445,
+     "macro_f1": 0.8813,
+     "per_label_f1": {
+      "INGREDIENT": 0.9475,
+      "PROCESS": 0.9609,
+      "STATE": 0.6667,
+      "UTENSIL": 0.9503
+     },
+     "token_accuracy": 0.977,
+     "wall_clock_seconds": 6.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 0,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9375,
+     "macro_f1": 0.8698,
+     "per_label_f1": {
+      "INGREDIENT": 0.9402,
+      "PROCESS": 0.9587,
+      "STATE": 0.6341,
+      "UTENSIL": 0.9462
+     },
+     "token_accuracy": 0.9762,
+     "wall_clock_seconds": 6.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 1,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7448,
+     "macro_f1": 0.5468,
+     "per_label_f1": {
+      "INGREDIENT": 0.7337,
+      "PROCESS": 0.8856,
+      "STATE": 0.0,
+      "UTENSIL": 0.568
+     },
+     "token_accuracy": 0.925,
+     "wall_clock_seconds": 2.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 1,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.6945,
+     "macro_f1": 0.5225,
+     "per_label_f1": {
+      "INGREDIENT": 0.6426,
+      "PROCESS": 0.8796,
+      "STATE": 0.0,
+      "UTENSIL": 0.568
+     },
+     "token_accuracy": 0.9176,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 1,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9198,
+     "macro_f1": 0.8328,
+     "per_label_f1": {
+      "INGREDIENT": 0.9408,
+      "PROCESS": 0.9515,
+      "STATE": 0.56,
+      "UTENSIL": 0.8791
+     },
+     "token_accuracy": 0.9728,
+     "wall_clock_seconds": 6.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 1,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9227,
+     "macro_f1": 0.828,
+     "per_label_f1": {
+      "INGREDIENT": 0.9374,
+      "PROCESS": 0.971,
+      "STATE": 0.5185,
+      "UTENSIL": 0.8852
+     },
+     "token_accuracy": 0.9728,
+     "wall_clock_seconds": 5.6,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 2,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7067,
+     "macro_f1": 0.5241,
+     "per_label_f1": {
+      "INGREDIENT": 0.6614,
+      "PROCESS": 0.9029,
+      "STATE": 0.0769,
+      "UTENSIL": 0.4551
+     },
+     "token_accuracy": 0.9076,
+     "wall_clock_seconds": 2.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 2,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.6986,
+     "macro_f1": 0.5088,
+     "per_label_f1": {
+      "INGREDIENT": 0.6613,
+      "PROCESS": 0.8821,
+      "STATE": 0.0,
+      "UTENSIL": 0.4916
+     },
+     "token_accuracy": 0.9076,
+     "wall_clock_seconds": 2.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 2,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.939,
+     "macro_f1": 0.8888,
+     "per_label_f1": {
+      "INGREDIENT": 0.9597,
+      "PROCESS": 0.9535,
+      "STATE": 0.7556,
+      "UTENSIL": 0.8864
+     },
+     "token_accuracy": 0.9778,
+     "wall_clock_seconds": 5.9,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 2,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9377,
+     "macro_f1": 0.8662,
+     "per_label_f1": {
+      "INGREDIENT": 0.9597,
+      "PROCESS": 0.9515,
+      "STATE": 0.6383,
+      "UTENSIL": 0.9153
+     },
+     "token_accuracy": 0.9774,
+     "wall_clock_seconds": 5.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 2,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9739,
+     "macro_f1": 0.9424,
+     "per_label_f1": {
+      "INGREDIENT": 0.989,
+      "PROCESS": 0.9765,
+      "STATE": 0.8511,
+      "UTENSIL": 0.9529
+     },
+     "token_accuracy": 0.9907,
+     "wall_clock_seconds": 15.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size800_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 2,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9705,
+     "macro_f1": 0.9431,
+     "per_label_f1": {
+      "INGREDIENT": 0.9834,
+      "PROCESS": 0.9671,
+      "STATE": 0.8511,
+      "UTENSIL": 0.9708
+     },
+     "token_accuracy": 0.988,
+     "wall_clock_seconds": 15.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size800_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 3,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.7555,
+     "macro_f1": 0.5398,
+     "per_label_f1": {
+      "INGREDIENT": 0.7562,
+      "PROCESS": 0.8853,
+      "STATE": 0.0,
+      "UTENSIL": 0.5176
+     },
+     "token_accuracy": 0.9231,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 3,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.7,
+     "macro_f1": 0.5157,
+     "per_label_f1": {
+      "INGREDIENT": 0.6717,
+      "PROCESS": 0.8585,
+      "STATE": 0.0,
+      "UTENSIL": 0.5326
+     },
+     "token_accuracy": 0.9108,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 3,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9366,
+     "macro_f1": 0.8948,
+     "per_label_f1": {
+      "INGREDIENT": 0.9543,
+      "PROCESS": 0.9526,
+      "STATE": 0.8,
+      "UTENSIL": 0.8721
+     },
+     "token_accuracy": 0.9725,
+     "wall_clock_seconds": 6.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 3,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9334,
+     "macro_f1": 0.8684,
+     "per_label_f1": {
+      "INGREDIENT": 0.9525,
+      "PROCESS": 0.9598,
+      "STATE": 0.6977,
+      "UTENSIL": 0.8636
+     },
+     "token_accuracy": 0.9692,
+     "wall_clock_seconds": 6.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 3,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.956,
+     "macro_f1": 0.91,
+     "per_label_f1": {
+      "INGREDIENT": 0.9679,
+      "PROCESS": 0.9736,
+      "STATE": 0.7755,
+      "UTENSIL": 0.9231
+     },
+     "token_accuracy": 0.9807,
+     "wall_clock_seconds": 15.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size800_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 3,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.9554,
+     "macro_f1": 0.8946,
+     "per_label_f1": {
+      "INGREDIENT": 0.9781,
+      "PROCESS": 0.9712,
+      "STATE": 0.717,
+      "UTENSIL": 0.9123
+     },
+     "token_accuracy": 0.9807,
+     "wall_clock_seconds": 15.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size800_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 4,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.8047,
+     "macro_f1": 0.5801,
+     "per_label_f1": {
+      "INGREDIENT": 0.8141,
+      "PROCESS": 0.9223,
+      "STATE": 0.0,
+      "UTENSIL": 0.5839
+     },
+     "token_accuracy": 0.9404,
+     "wall_clock_seconds": 2.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 4,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.737,
+     "macro_f1": 0.5252,
+     "per_label_f1": {
+      "INGREDIENT": 0.7194,
+      "PROCESS": 0.866,
+      "STATE": 0.0,
+      "UTENSIL": 0.5156
+     },
+     "token_accuracy": 0.9186,
+     "wall_clock_seconds": 2.9,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size100_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 4,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9407,
+     "macro_f1": 0.8585,
+     "per_label_f1": {
+      "INGREDIENT": 0.9548,
+      "PROCESS": 0.971,
+      "STATE": 0.5909,
+      "UTENSIL": 0.9172
+     },
+     "token_accuracy": 0.9752,
+     "wall_clock_seconds": 5.8,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 4,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.946,
+     "macro_f1": 0.8911,
+     "per_label_f1": {
+      "INGREDIENT": 0.9467,
+      "PROCESS": 0.9642,
+      "STATE": 0.7059,
+      "UTENSIL": 0.9474
+     },
+     "token_accuracy": 0.9778,
+     "wall_clock_seconds": 6.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size300_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 4,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9664,
+     "macro_f1": 0.9384,
+     "per_label_f1": {
+      "INGREDIENT": 0.9698,
+      "PROCESS": 0.9736,
+      "STATE": 0.8372,
+      "UTENSIL": 0.973
+     },
+     "token_accuracy": 0.9861,
+     "wall_clock_seconds": 13.9,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size800_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "foodobert_v1",
+     "fold": 4,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9599,
+     "macro_f1": 0.9348,
+     "per_label_f1": {
+      "INGREDIENT": 0.9546,
+      "PROCESS": 0.9809,
+      "STATE": 0.8571,
+      "UTENSIL": 0.9467
+     },
+     "token_accuracy": 0.9848,
+     "wall_clock_seconds": 15.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/foodobert_v1/size800_fold4_seed43.jsonl"
+    }
+   ],
+   "skipped": [
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    }
+   ],
+   "by_size": {
+    "100": {
+     "micro_f1": {
+      "mean": 0.7367,
+      "std": 0.0365,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.5379,
+      "std": 0.0219,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.7127,
+       "std": 0.0564,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.8893,
+       "std": 0.0186,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.0077,
+       "std": 0.0231,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.5421,
+       "std": 0.0454,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9203,
+      "std": 0.01,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "300": {
+     "micro_f1": {
+      "mean": 0.9358,
+      "std": 0.0081,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.868,
+      "std": 0.0219,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.9494,
+       "std": 0.0077,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.9595,
+       "std": 0.0071,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.6568,
+       "std": 0.0826,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.9063,
+       "std": 0.0316,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9749,
+      "std": 0.0028,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "800": {
+     "micro_f1": {
+      "mean": 0.9637,
+      "std": 0.0071,
+      "n": 6
+     },
+     "macro_f1": {
+      "mean": 0.9272,
+      "std": 0.0184,
+      "n": 6
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.9738,
+       "std": 0.0113,
+       "n": 6
+      },
+      "PROCESS": {
+       "mean": 0.9738,
+       "std": 0.0043,
+       "n": 6
+      },
+      "STATE": {
+       "mean": 0.8148,
+       "std": 0.0517,
+       "n": 6
+      },
+      "UTENSIL": {
+       "mean": 0.9465,
+       "std": 0.0225,
+       "n": 6
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9852,
+      "std": 0.0036,
+      "n": 6
+     },
+     "n_runs": 6
+    }
+   }
+  },
+  "recipebert": {
+   "model_key": "recipebert",
+   "runs": [
+    {
+     "model_key": "recipebert",
+     "fold": 0,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7482,
+     "macro_f1": 0.512,
+     "per_label_f1": {
+      "INGREDIENT": 0.7398,
+      "PROCESS": 0.9023,
+      "STATE": 0.0,
+      "UTENSIL": 0.4058
+     },
+     "token_accuracy": 0.9137,
+     "wall_clock_seconds": 4.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 0,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.7154,
+     "macro_f1": 0.5144,
+     "per_label_f1": {
+      "INGREDIENT": 0.6579,
+      "PROCESS": 0.9252,
+      "STATE": 0.0,
+      "UTENSIL": 0.4744
+     },
+     "token_accuracy": 0.9133,
+     "wall_clock_seconds": 4.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 0,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9318,
+     "macro_f1": 0.8823,
+     "per_label_f1": {
+      "INGREDIENT": 0.941,
+      "PROCESS": 0.9385,
+      "STATE": 0.7222,
+      "UTENSIL": 0.9274
+     },
+     "token_accuracy": 0.9712,
+     "wall_clock_seconds": 7.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 0,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9414,
+     "macro_f1": 0.883,
+     "per_label_f1": {
+      "INGREDIENT": 0.9456,
+      "PROCESS": 0.9471,
+      "STATE": 0.6667,
+      "UTENSIL": 0.9727
+     },
+     "token_accuracy": 0.9762,
+     "wall_clock_seconds": 7.6,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 1,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.6773,
+     "macro_f1": 0.4931,
+     "per_label_f1": {
+      "INGREDIENT": 0.645,
+      "PROCESS": 0.8608,
+      "STATE": 0.0,
+      "UTENSIL": 0.4667
+     },
+     "token_accuracy": 0.911,
+     "wall_clock_seconds": 4.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 1,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.6902,
+     "macro_f1": 0.5114,
+     "per_label_f1": {
+      "INGREDIENT": 0.6205,
+      "PROCESS": 0.9155,
+      "STATE": 0.0,
+      "UTENSIL": 0.5096
+     },
+     "token_accuracy": 0.9125,
+     "wall_clock_seconds": 4.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 1,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.939,
+     "macro_f1": 0.8359,
+     "per_label_f1": {
+      "INGREDIENT": 0.9656,
+      "PROCESS": 0.9665,
+      "STATE": 0.5106,
+      "UTENSIL": 0.9011
+     },
+     "token_accuracy": 0.9786,
+     "wall_clock_seconds": 7.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 1,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9282,
+     "macro_f1": 0.8448,
+     "per_label_f1": {
+      "INGREDIENT": 0.9543,
+      "PROCESS": 0.9517,
+      "STATE": 0.5882,
+      "UTENSIL": 0.8852
+     },
+     "token_accuracy": 0.9732,
+     "wall_clock_seconds": 7.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 2,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.665,
+     "macro_f1": 0.3952,
+     "per_label_f1": {
+      "INGREDIENT": 0.6079,
+      "PROCESS": 0.9099,
+      "STATE": 0.0,
+      "UTENSIL": 0.0632
+     },
+     "token_accuracy": 0.8854,
+     "wall_clock_seconds": 4.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 2,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.695,
+     "macro_f1": 0.4985,
+     "per_label_f1": {
+      "INGREDIENT": 0.6414,
+      "PROCESS": 0.9132,
+      "STATE": 0.0,
+      "UTENSIL": 0.4393
+     },
+     "token_accuracy": 0.9045,
+     "wall_clock_seconds": 4.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 2,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9332,
+     "macro_f1": 0.853,
+     "per_label_f1": {
+      "INGREDIENT": 0.9564,
+      "PROCESS": 0.9541,
+      "STATE": 0.619,
+      "UTENSIL": 0.8824
+     },
+     "token_accuracy": 0.9742,
+     "wall_clock_seconds": 7.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 2,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9431,
+     "macro_f1": 0.8272,
+     "per_label_f1": {
+      "INGREDIENT": 0.9654,
+      "PROCESS": 0.9565,
+      "STATE": 0.4444,
+      "UTENSIL": 0.9425
+     },
+     "token_accuracy": 0.9782,
+     "wall_clock_seconds": 7.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 2,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9766,
+     "macro_f1": 0.937,
+     "per_label_f1": {
+      "INGREDIENT": 0.9908,
+      "PROCESS": 0.9748,
+      "STATE": 0.8,
+      "UTENSIL": 0.9825
+     },
+     "token_accuracy": 0.9907,
+     "wall_clock_seconds": 16.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size800_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 2,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9758,
+     "macro_f1": 0.9363,
+     "per_label_f1": {
+      "INGREDIENT": 0.9945,
+      "PROCESS": 0.968,
+      "STATE": 0.8,
+      "UTENSIL": 0.9825
+     },
+     "token_accuracy": 0.9889,
+     "wall_clock_seconds": 15.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size800_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 3,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.6906,
+     "macro_f1": 0.4996,
+     "per_label_f1": {
+      "INGREDIENT": 0.639,
+      "PROCESS": 0.8793,
+      "STATE": 0.0,
+      "UTENSIL": 0.48
+     },
+     "token_accuracy": 0.8984,
+     "wall_clock_seconds": 4.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 3,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.6876,
+     "macro_f1": 0.4991,
+     "per_label_f1": {
+      "INGREDIENT": 0.643,
+      "PROCESS": 0.8814,
+      "STATE": 0.0,
+      "UTENSIL": 0.472
+     },
+     "token_accuracy": 0.9017,
+     "wall_clock_seconds": 4.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 3,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9262,
+     "macro_f1": 0.8555,
+     "per_label_f1": {
+      "INGREDIENT": 0.9498,
+      "PROCESS": 0.9506,
+      "STATE": 0.6842,
+      "UTENSIL": 0.8372
+     },
+     "token_accuracy": 0.9688,
+     "wall_clock_seconds": 7.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 3,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9431,
+     "macro_f1": 0.8872,
+     "per_label_f1": {
+      "INGREDIENT": 0.9595,
+      "PROCESS": 0.9671,
+      "STATE": 0.75,
+      "UTENSIL": 0.8721
+     },
+     "token_accuracy": 0.9749,
+     "wall_clock_seconds": 7.6,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 3,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.9562,
+     "macro_f1": 0.9129,
+     "per_label_f1": {
+      "INGREDIENT": 0.9663,
+      "PROCESS": 0.9762,
+      "STATE": 0.7917,
+      "UTENSIL": 0.9176
+     },
+     "token_accuracy": 0.9819,
+     "wall_clock_seconds": 15.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size800_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 3,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.9593,
+     "macro_f1": 0.9103,
+     "per_label_f1": {
+      "INGREDIENT": 0.9696,
+      "PROCESS": 0.9856,
+      "STATE": 0.7692,
+      "UTENSIL": 0.9167
+     },
+     "token_accuracy": 0.9831,
+     "wall_clock_seconds": 16.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size800_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 4,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7367,
+     "macro_f1": 0.5326,
+     "per_label_f1": {
+      "INGREDIENT": 0.7037,
+      "PROCESS": 0.8942,
+      "STATE": 0.0,
+      "UTENSIL": 0.5325
+     },
+     "token_accuracy": 0.9221,
+     "wall_clock_seconds": 4.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 4,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7276,
+     "macro_f1": 0.5182,
+     "per_label_f1": {
+      "INGREDIENT": 0.692,
+      "PROCESS": 0.8808,
+      "STATE": 0.0,
+      "UTENSIL": 0.5
+     },
+     "token_accuracy": 0.913,
+     "wall_clock_seconds": 4.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size100_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 4,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9357,
+     "macro_f1": 0.8615,
+     "per_label_f1": {
+      "INGREDIENT": 0.9492,
+      "PROCESS": 0.964,
+      "STATE": 0.6341,
+      "UTENSIL": 0.8987
+     },
+     "token_accuracy": 0.9752,
+     "wall_clock_seconds": 7.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 4,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9278,
+     "macro_f1": 0.8232,
+     "per_label_f1": {
+      "INGREDIENT": 0.9429,
+      "PROCESS": 0.9512,
+      "STATE": 0.4848,
+      "UTENSIL": 0.9139
+     },
+     "token_accuracy": 0.9726,
+     "wall_clock_seconds": 7.6,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size300_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 4,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9615,
+     "macro_f1": 0.9293,
+     "per_label_f1": {
+      "INGREDIENT": 0.961,
+      "PROCESS": 0.9732,
+      "STATE": 0.8095,
+      "UTENSIL": 0.9733
+     },
+     "token_accuracy": 0.9848,
+     "wall_clock_seconds": 15.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size800_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "recipebert",
+     "fold": 4,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9589,
+     "macro_f1": 0.9179,
+     "per_label_f1": {
+      "INGREDIENT": 0.9609,
+      "PROCESS": 0.9806,
+      "STATE": 0.7826,
+      "UTENSIL": 0.9474
+     },
+     "token_accuracy": 0.9839,
+     "wall_clock_seconds": 16.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/recipebert/size800_fold4_seed43.jsonl"
+    }
+   ],
+   "skipped": [
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    }
+   ],
+   "by_size": {
+    "100": {
+     "micro_f1": {
+      "mean": 0.7034,
+      "std": 0.0258,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.4974,
+      "std": 0.0358,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.659,
+       "std": 0.0386,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.8963,
+       "std": 0.0193,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.0,
+       "std": 0.0,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.4344,
+       "std": 0.1282,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9076,
+      "std": 0.0098,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "300": {
+     "micro_f1": {
+      "mean": 0.9349,
+      "std": 0.0061,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.8554,
+      "std": 0.0221,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.953,
+       "std": 0.0083,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.9547,
+       "std": 0.0086,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.6104,
+       "std": 0.0975,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.9033,
+       "std": 0.0363,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9743,
+      "std": 0.0029,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "800": {
+     "micro_f1": {
+      "mean": 0.9647,
+      "std": 0.0083,
+      "n": 6
+     },
+     "macro_f1": {
+      "mean": 0.924,
+      "std": 0.0108,
+      "n": 6
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.9738,
+       "std": 0.0137,
+       "n": 6
+      },
+      "PROCESS": {
+       "mean": 0.9764,
+       "std": 0.0056,
+       "n": 6
+      },
+      "STATE": {
+       "mean": 0.7922,
+       "std": 0.0132,
+       "n": 6
+      },
+      "UTENSIL": {
+       "mean": 0.9533,
+       "std": 0.0281,
+       "n": 6
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9856,
+      "std": 0.0032,
+      "n": 6
+     },
+     "n_runs": 6
+    }
+   }
+  },
+  "cookbert": {
+   "model_key": "cookbert",
+   "runs": [
+    {
+     "model_key": "cookbert",
+     "fold": 0,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.8295,
+     "macro_f1": 0.595,
+     "per_label_f1": {
+      "INGREDIENT": 0.8581,
+      "PROCESS": 0.9174,
+      "STATE": 0.0,
+      "UTENSIL": 0.6044
+     },
+     "token_accuracy": 0.9392,
+     "wall_clock_seconds": 3.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 0,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.8128,
+     "macro_f1": 0.5972,
+     "per_label_f1": {
+      "INGREDIENT": 0.7962,
+      "PROCESS": 0.9401,
+      "STATE": 0.0,
+      "UTENSIL": 0.6524
+     },
+     "token_accuracy": 0.9388,
+     "wall_clock_seconds": 3.0,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 0,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9443,
+     "macro_f1": 0.8891,
+     "per_label_f1": {
+      "INGREDIENT": 0.9522,
+      "PROCESS": 0.9537,
+      "STATE": 0.7,
+      "UTENSIL": 0.9503
+     },
+     "token_accuracy": 0.9778,
+     "wall_clock_seconds": 6.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold0_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 0,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9459,
+     "macro_f1": 0.8879,
+     "per_label_f1": {
+      "INGREDIENT": 0.9456,
+      "PROCESS": 0.9557,
+      "STATE": 0.6667,
+      "UTENSIL": 0.9836
+     },
+     "token_accuracy": 0.9786,
+     "wall_clock_seconds": 6.5,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold0_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 1,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.8525,
+     "macro_f1": 0.6278,
+     "per_label_f1": {
+      "INGREDIENT": 0.8783,
+      "PROCESS": 0.944,
+      "STATE": 0.0,
+      "UTENSIL": 0.6889
+     },
+     "token_accuracy": 0.9506,
+     "wall_clock_seconds": 2.9,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 1,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 201,
+     "micro_f1": 0.8118,
+     "macro_f1": 0.5982,
+     "per_label_f1": {
+      "INGREDIENT": 0.8065,
+      "PROCESS": 0.9614,
+      "STATE": 0.0,
+      "UTENSIL": 0.625
+     },
+     "token_accuracy": 0.9479,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 1,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9404,
+     "macro_f1": 0.8581,
+     "per_label_f1": {
+      "INGREDIENT": 0.9561,
+      "PROCESS": 0.9667,
+      "STATE": 0.5769,
+      "UTENSIL": 0.9326
+     },
+     "token_accuracy": 0.9794,
+     "wall_clock_seconds": 6.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold1_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 1,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 201,
+     "micro_f1": 0.9473,
+     "macro_f1": 0.874,
+     "per_label_f1": {
+      "INGREDIENT": 0.9562,
+      "PROCESS": 0.9757,
+      "STATE": 0.6154,
+      "UTENSIL": 0.9486
+     },
+     "token_accuracy": 0.9778,
+     "wall_clock_seconds": 6.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold1_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 2,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7624,
+     "macro_f1": 0.5302,
+     "per_label_f1": {
+      "INGREDIENT": 0.7726,
+      "PROCESS": 0.9054,
+      "STATE": 0.0,
+      "UTENSIL": 0.443
+     },
+     "token_accuracy": 0.9143,
+     "wall_clock_seconds": 3.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 2,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.8127,
+     "macro_f1": 0.5946,
+     "per_label_f1": {
+      "INGREDIENT": 0.8199,
+      "PROCESS": 0.9245,
+      "STATE": 0.0,
+      "UTENSIL": 0.6339
+     },
+     "token_accuracy": 0.9347,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 2,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9361,
+     "macro_f1": 0.8713,
+     "per_label_f1": {
+      "INGREDIENT": 0.951,
+      "PROCESS": 0.9541,
+      "STATE": 0.6667,
+      "UTENSIL": 0.9133
+     },
+     "token_accuracy": 0.9765,
+     "wall_clock_seconds": 6.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 2,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9505,
+     "macro_f1": 0.8719,
+     "per_label_f1": {
+      "INGREDIENT": 0.9564,
+      "PROCESS": 0.9721,
+      "STATE": 0.6,
+      "UTENSIL": 0.9591
+     },
+     "token_accuracy": 0.9818,
+     "wall_clock_seconds": 6.6,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 2,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9699,
+     "macro_f1": 0.9499,
+     "per_label_f1": {
+      "INGREDIENT": 0.969,
+      "PROCESS": 0.9791,
+      "STATE": 0.875,
+      "UTENSIL": 0.9765
+     },
+     "token_accuracy": 0.9898,
+     "wall_clock_seconds": 15.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size800_fold2_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 2,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9739,
+     "macro_f1": 0.9416,
+     "per_label_f1": {
+      "INGREDIENT": 0.9816,
+      "PROCESS": 0.9767,
+      "STATE": 0.8261,
+      "UTENSIL": 0.9822
+     },
+     "token_accuracy": 0.9898,
+     "wall_clock_seconds": 14.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size800_fold2_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 3,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.8233,
+     "macro_f1": 0.5839,
+     "per_label_f1": {
+      "INGREDIENT": 0.8462,
+      "PROCESS": 0.9451,
+      "STATE": 0.0,
+      "UTENSIL": 0.5444
+     },
+     "token_accuracy": 0.9359,
+     "wall_clock_seconds": 3.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 3,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 200,
+     "micro_f1": 0.831,
+     "macro_f1": 0.5877,
+     "per_label_f1": {
+      "INGREDIENT": 0.8805,
+      "PROCESS": 0.9353,
+      "STATE": 0.0,
+      "UTENSIL": 0.5348
+     },
+     "token_accuracy": 0.9416,
+     "wall_clock_seconds": 3.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 3,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9507,
+     "macro_f1": 0.9217,
+     "per_label_f1": {
+      "INGREDIENT": 0.9564,
+      "PROCESS": 0.9714,
+      "STATE": 0.8511,
+      "UTENSIL": 0.908
+     },
+     "token_accuracy": 0.9786,
+     "wall_clock_seconds": 6.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 3,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 200,
+     "micro_f1": 0.9485,
+     "macro_f1": 0.8927,
+     "per_label_f1": {
+      "INGREDIENT": 0.9612,
+      "PROCESS": 0.9667,
+      "STATE": 0.7317,
+      "UTENSIL": 0.9112
+     },
+     "token_accuracy": 0.9753,
+     "wall_clock_seconds": 6.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 3,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.9569,
+     "macro_f1": 0.917,
+     "per_label_f1": {
+      "INGREDIENT": 0.9597,
+      "PROCESS": 0.9808,
+      "STATE": 0.7917,
+      "UTENSIL": 0.9357
+     },
+     "token_accuracy": 0.9831,
+     "wall_clock_seconds": 15.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size800_fold3_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 3,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 200,
+     "micro_f1": 0.957,
+     "macro_f1": 0.9173,
+     "per_label_f1": {
+      "INGREDIENT": 0.9697,
+      "PROCESS": 0.9761,
+      "STATE": 0.8163,
+      "UTENSIL": 0.907
+     },
+     "token_accuracy": 0.9819,
+     "wall_clock_seconds": 14.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size800_fold3_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 4,
+     "size": 100,
+     "seed": 42,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.8457,
+     "macro_f1": 0.6215,
+     "per_label_f1": {
+      "INGREDIENT": 0.8537,
+      "PROCESS": 0.9362,
+      "STATE": 0.0,
+      "UTENSIL": 0.6962
+     },
+     "token_accuracy": 0.9526,
+     "wall_clock_seconds": 3.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 4,
+     "size": 100,
+     "seed": 43,
+     "n_train": 100,
+     "n_test": 199,
+     "micro_f1": 0.7706,
+     "macro_f1": 0.5526,
+     "per_label_f1": {
+      "INGREDIENT": 0.7637,
+      "PROCESS": 0.8952,
+      "STATE": 0.0,
+      "UTENSIL": 0.5517
+     },
+     "token_accuracy": 0.9282,
+     "wall_clock_seconds": 3.1,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size100_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 4,
+     "size": 300,
+     "seed": 42,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9474,
+     "macro_f1": 0.9018,
+     "per_label_f1": {
+      "INGREDIENT": 0.9507,
+      "PROCESS": 0.9642,
+      "STATE": 0.7442,
+      "UTENSIL": 0.9481
+     },
+     "token_accuracy": 0.9778,
+     "wall_clock_seconds": 6.7,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 4,
+     "size": 300,
+     "seed": 43,
+     "n_train": 300,
+     "n_test": 199,
+     "micro_f1": 0.9393,
+     "macro_f1": 0.8548,
+     "per_label_f1": {
+      "INGREDIENT": 0.9467,
+      "PROCESS": 0.9617,
+      "STATE": 0.5714,
+      "UTENSIL": 0.9396
+     },
+     "token_accuracy": 0.9774,
+     "wall_clock_seconds": 6.2,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size300_fold4_seed43.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 4,
+     "size": 800,
+     "seed": 42,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9756,
+     "macro_f1": 0.965,
+     "per_label_f1": {
+      "INGREDIENT": 0.9739,
+      "PROCESS": 0.9831,
+      "STATE": 0.9302,
+      "UTENSIL": 0.973
+     },
+     "token_accuracy": 0.9896,
+     "wall_clock_seconds": 15.4,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size800_fold4_seed42.jsonl"
+    },
+    {
+     "model_key": "cookbert",
+     "fold": 4,
+     "size": 800,
+     "seed": 43,
+     "n_train": 800,
+     "n_test": 199,
+     "micro_f1": 0.9635,
+     "macro_f1": 0.9459,
+     "per_label_f1": {
+      "INGREDIENT": 0.9652,
+      "PROCESS": 0.9617,
+      "STATE": 0.8636,
+      "UTENSIL": 0.9932
+     },
+     "token_accuracy": 0.9861,
+     "wall_clock_seconds": 14.3,
+     "predictions_path": "/home/<USER>/BTP/experiments/gold_kfold/cookbert/size800_fold4_seed43.jsonl"
+    }
+   ],
+   "skipped": [
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 0,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 42,
+     "reason": "train pool 799 < size 800"
+    },
+    {
+     "fold": 1,
+     "size": 800,
+     "seed": 43,
+     "reason": "train pool 799 < size 800"
+    }
+   ],
+   "by_size": {
+    "100": {
+     "micro_f1": {
+      "mean": 0.8152,
+      "std": 0.0276,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.5889,
+      "std": 0.0276,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.8276,
+       "std": 0.0399,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.9305,
+       "std": 0.0189,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.0,
+       "std": 0.0,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.5975,
+       "std": 0.0748,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9384,
+      "std": 0.0108,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "300": {
+     "micro_f1": {
+      "mean": 0.945,
+      "std": 0.0047,
+      "n": 10
+     },
+     "macro_f1": {
+      "mean": 0.8823,
+      "std": 0.0194,
+      "n": 10
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.9533,
+       "std": 0.0046,
+       "n": 10
+      },
+      "PROCESS": {
+       "mean": 0.9642,
+       "std": 0.0074,
+       "n": 10
+      },
+      "STATE": {
+       "mean": 0.6724,
+       "std": 0.0832,
+       "n": 10
+      },
+      "UTENSIL": {
+       "mean": 0.9394,
+       "std": 0.0226,
+       "n": 10
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9781,
+      "std": 0.0016,
+      "n": 10
+     },
+     "n_runs": 10
+    },
+    "800": {
+     "micro_f1": {
+      "mean": 0.9661,
+      "std": 0.0075,
+      "n": 6
+     },
+     "macro_f1": {
+      "mean": 0.9395,
+      "std": 0.0173,
+      "n": 6
+     },
+     "per_label_f1": {
+      "INGREDIENT": {
+       "mean": 0.9698,
+       "std": 0.0068,
+       "n": 6
+      },
+      "PROCESS": {
+       "mean": 0.9762,
+       "std": 0.0069,
+       "n": 6
+      },
+      "STATE": {
+       "mean": 0.8505,
+       "std": 0.0454,
+       "n": 6
+      },
+      "UTENSIL": {
+       "mean": 0.9613,
+       "std": 0.0301,
+       "n": 6
+      }
+     },
+     "token_accuracy": {
+      "mean": 0.9867,
+      "std": 0.0033,
+      "n": 6
+     },
+     "n_runs": 6
+    }
+   }
+  }
+ },
+ "experiments_dir": "/home/<USER>/BTP/experiments"
+}

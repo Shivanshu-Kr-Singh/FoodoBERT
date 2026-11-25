@@ -1,0 +1,670 @@
+{
+ "graph": {
+  "triples": 312670,
+  "entities": 24157,
+  "relations": 5,
+  "relation_counts": {
+   "containsIngredient": 149013,
+   "recipeUsesProcess": 126449,
+   "hasDietaryAttribute": 26287,
+   "belongsToCuisine": 6878,
+   "hasCategory": 4043
+  },
+  "train": 250136,
+  "val": 31267,
+  "test": 31267
+ },
+ "models": {
+  "RotatE": {
+   "mrr": 0.0338,
+   "hits@1": 0.0088,
+   "hits@3": 0.0264,
+   "hits@10": 0.0789,
+   "epochs_trained": 40,
+   "per_relation": {
+    "containsIngredient": {
+     "n_test": 14720,
+     "mrr": 0.018,
+     "hits@1": 0.0046,
+     "hits@3": 0.0122,
+     "hits@10": 0.0367
+    },
+    "hasDietaryAttribute": {
+     "n_test": 2838,
+     "mrr": 0.0583,
+     "hits@1": 0.0134,
+     "hits@3": 0.0497,
+     "hits@10": 0.1508
+    },
+    "recipeUsesProcess": {
+     "n_test": 13709,
+     "mrr": 0.0458,
+     "hits@1": 0.0123,
+     "hits@3": 0.0368,
+     "hits@10": 0.1094
+    }
+   },
+   "substitution_same_category@10": 0.118,
+   "substitution_random_baseline": 0.093,
+   "neighbors_sample": {
+    "salt": [
+     "egg",
+     "flour",
+     "soda",
+     "soda",
+     "pepper"
+    ],
+    "sugar": [
+     "flour",
+     "vanilla",
+     "soda",
+     "powder",
+     "egg"
+    ],
+    "egg": [
+     "flour",
+     "powder",
+     "salt",
+     "nut",
+     "soda"
+    ],
+    "butter": [
+     "granulated_sugar",
+     "flour",
+     "vanilla_extract",
+     "all_purpose_flour",
+     "powder"
+    ],
+    "water": [
+     "greek_olive",
+     "apple_juice_concentrate",
+     "hot_chili_pepper",
+     "halibut",
+     "sprinkle"
+    ],
+    "flour": [
+     "soda",
+     "powder",
+     "egg",
+     "sugar",
+     "vanilla"
+    ],
+    "milk": [
+     "powder",
+     "flour",
+     "egg",
+     "sugar",
+     "soda"
+    ],
+    "onion": [
+     "green_pepper",
+     "carrot",
+     "celery",
+     "salt_and_pepper",
+     "each_avocado"
+    ],
+    "olive_oil": [
+     "garlic_clove",
+     "black_pepper",
+     "carrot",
+     "thyme",
+     "cilantro"
+    ],
+    "garlic": [
+     "yellow_onion",
+     "carrot",
+     "tomato",
+     "red_onion",
+     "onion"
+    ],
+    "pepper": [
+     "salt",
+     "mussel",
+     "large_bosc_pear",
+     "g_button_mushroom",
+     "beef"
+    ],
+    "cinnamon": [
+     "soda",
+     "pumpkin",
+     "nut",
+     "nutmeg",
+     "egg"
+    ],
+    "vanilla": [
+     "soda",
+     "sugar",
+     "flour",
+     "powder",
+     "egg"
+    ],
+    "black_pepper": [
+     "olive_oil",
+     "kosher_salt",
+     "rosemary_leave",
+     "unpeeled_apple",
+     "fat_free_plain_yogurt"
+    ],
+    "brown_sugar": [
+     "soda",
+     "white_sugar",
+     "flour",
+     "powder",
+     "soda"
+    ],
+    "lemon_juice": [
+     "aluminum_foil",
+     "prepared_yellow_mustard",
+     "red_wine_vinegar",
+     "orange_juice",
+     "raspberry_vinegar"
+    ],
+    "powder": [
+     "flour",
+     "soda",
+     "egg",
+     "all_purpose_flour",
+     "granulated_sugar"
+    ],
+    "all_purpose_flour": [
+     "powder",
+     "soda",
+     "vanilla_extract",
+     "large_egg",
+     "granulated_sugar"
+    ],
+    "garlic_clove": [
+     "olive_oil",
+     "orecchiette",
+     "cumin",
+     "red_pepper_flake",
+     "dry_red_wine"
+    ],
+    "salt_and_pepper": [
+     "onion",
+     "stewed_tomato",
+     "round",
+     "celeriac",
+     "hot_cherry_pepper"
+    ],
+    "soda": [
+     "flour",
+     "powder",
+     "vanilla",
+     "all_purpose_flour",
+     "buttermilk"
+    ],
+    "large_egg": [
+     "all_purpose_flour",
+     "soda",
+     "flour",
+     "sugar",
+     "powder"
+    ],
+    "vanilla_extract": [
+     "all_purpose_flour",
+     "powder",
+     "granulated_sugar",
+     "butter",
+     "hungry_jack_biscuit"
+    ],
+    "tomato": [
+     "basil",
+     "beef",
+     "garlic",
+     "scallion",
+     "lean_beef"
+    ],
+    "vegetable_oil": [
+     "chily",
+     "ripe_plum_tomato",
+     "each_ginger",
+     "medium_carrot",
+     "dressing"
+    ],
+    "parsley": [
+     "to_c_pecan",
+     "cayenne_pepper",
+     "white_pepper",
+     "gingerroot",
+     "manicotti_shell"
+    ],
+    "sour_cream": [
+     "beau_monde",
+     "spray",
+     "cheddar_cheese",
+     "zucchini",
+     "lean_chuck"
+    ],
+    "cream_cheese": [
+     "madras_curry_paste",
+     "cool_whip",
+     "persimmon_pulp",
+     "powdered_sugar",
+     "coconut"
+    ],
+    "celery": [
+     "onion",
+     "carrot",
+     "oz_can_chicken_broth",
+     "potato",
+     "stewed_tomato"
+    ],
+    "parmesan_cheese": [
+     "mozzarella_cheese",
+     "chicken_breast",
+     "garlic_salt",
+     "roma_tomato",
+     "butterscotch_schnapp"
+    ],
+    "unsalted_butter": [
+     "all_purpose_flour",
+     "g_carrot",
+     "prepared_pesto",
+     "cake_ingredient",
+     "light_brown_sugar"
+    ],
+    "carrot": [
+     "onion",
+     "celery",
+     "garlic",
+     "olive_oil",
+     "medium_cloves_garlic"
+    ],
+    "nutmeg": [
+     "clove",
+     "cinnamon",
+     "swiss_chard",
+     "brown_lentil",
+     "duncan_hines_white_cake_mix"
+    ],
+    "green_onion": [
+     "jumbo_shrimp",
+     "hawaiian_punch",
+     "seedless_grape",
+     "salt_black_pepper",
+     "vanilla_wafer_crumb"
+    ],
+    "margarine": [
+     "flour",
+     "soda",
+     "cocoa",
+     "dry_yeast",
+     "buttermilk"
+    ],
+    "ginger": [
+     "each_basil",
+     "to_lb_chicken",
+     "doubanjiang",
+     "pita_bread",
+     "red_chily"
+    ],
+    "medium_onion": [
+     "parmigiano_reggiano_cheese",
+     "corn_on_the_cob",
+     "celery_rib",
+     "cups_vegetable_broth",
+     "california_blend_vegetable"
+    ],
+    "extra_virgin_olive_oil": [
+     "one_ounce_can_tomato",
+     "garbanzo_bean",
+     "low_sodium_beef_broth",
+     "double_cream",
+     "black_pepper"
+    ],
+    "mayonnaise": [
+     "teaspoon_red_pepper_flake",
+     "or_oil",
+     "baby_spinach",
+     "low_sodium_beef_broth",
+     "miracle_whip"
+    ],
+    "honey": [
+     "chili_flake",
+     "cornstarch",
+     "turkey",
+     "white_or_yellow_cake_mix",
+     "small_red_potato"
+    ]
+   }
+  },
+  "ComplEx": {
+   "mrr": 0.0003,
+   "hits@1": 0.0,
+   "hits@3": 0.0001,
+   "hits@10": 0.0003,
+   "epochs_trained": 40,
+   "per_relation": {
+    "containsIngredient": {
+     "n_test": 14720,
+     "mrr": 0.0003,
+     "hits@1": 0.0,
+     "hits@3": 0.0001,
+     "hits@10": 0.0004
+    },
+    "hasDietaryAttribute": {
+     "n_test": 2838,
+     "mrr": 0.0003,
+     "hits@1": 0.0,
+     "hits@3": 0.0,
+     "hits@10": 0.0
+    },
+    "recipeUsesProcess": {
+     "n_test": 13709,
+     "mrr": 0.0004,
+     "hits@1": 0.0001,
+     "hits@3": 0.0001,
+     "hits@10": 0.0003
+    }
+   },
+   "substitution_same_category@10": 0.0997,
+   "substitution_random_baseline": 0.093,
+   "neighbors_sample": {
+    "salt": [
+     "scalded_milk",
+     "cake_flour",
+     "granulated_sugar",
+     "bartlett_pear",
+     "vanilla"
+    ],
+    "sugar": [
+     "butter",
+     "chicken",
+     "pepper",
+     "oat",
+     "cornmeal"
+    ],
+    "egg": [
+     "cheese",
+     "brussels_sprout",
+     "large_thyme_sprig",
+     "butter",
+     "cornish_game_hen"
+    ],
+    "butter": [
+     "sugar",
+     "water",
+     "egg",
+     "green_onion_top",
+     "rice_flour"
+    ],
+    "water": [
+     "butter",
+     "cider",
+     "flaxseed_meal",
+     "pepper",
+     "lime_juice"
+    ],
+    "flour": [
+     "cilantro_leave",
+     "oil_for_deep_fat_frying",
+     "wheat_bread",
+     "espresso",
+     "semi_sweet_chocolate_chip"
+    ],
+    "milk": [
+     "candied_cherry",
+     "grand_marnier",
+     "tomatoes_with_juice",
+     "star_anise",
+     "kraft_caramel"
+    ],
+    "onion": [
+     "cups_or_cranberry",
+     "brown_rice_syrup",
+     "reduced_fat_cheddar_cheese",
+     "carrot",
+     "hen"
+    ],
+    "olive_oil": [
+     "ounce",
+     "white_potato",
+     "apple_butter",
+     "southern_comfort",
+     "green_pepper"
+    ],
+    "garlic": [
+     "shaved_ham",
+     "lemon_extract",
+     "french_onion_soup",
+     "grape_juice",
+     "pickle_juice"
+    ],
+    "pepper": [
+     "bacon",
+     "cups_flour",
+     "lime_juice",
+     "small_banana",
+     "sugar"
+    ],
+    "cinnamon": [
+     "red_chile_flake",
+     "turmeric",
+     "mozzarella_cheese",
+     "fine_cornmeal",
+     "salt"
+    ],
+    "vanilla": [
+     "pouch_certo_fruit_pectin",
+     "green_lentil",
+     "sweet_italian_sausage",
+     "salt",
+     "chicken"
+    ],
+    "black_pepper": [
+     "delicata_squash",
+     "hot_pepper",
+     "to_c_milk",
+     "distilled_vinegar",
+     "wheat_bread"
+    ],
+    "brown_sugar": [
+     "oz_can_tomato",
+     "container_cool_whip",
+     "low_fat_milk",
+     "corned_beef",
+     "gochujang"
+    ],
+    "lemon_juice": [
+     "loaf_bread_dough",
+     "wheat_tortilla",
+     "monterey_jack_cheese",
+     "butter_or_tablespoons_margarine",
+     "powder"
+    ],
+    "powder": [
+     "red_wine_vinegar",
+     "mix",
+     "cilantro_or_parsley",
+     "lemon_juice",
+     "water"
+    ],
+    "all_purpose_flour": [
+     "porterhouse_steak",
+     "to_teaspoon_cayenne_pepper",
+     "wide_noodle",
+     "cumin",
+     "wine"
+    ],
+    "garlic_clove": [
+     "small_can_mandarin_orange",
+     "monosodium_glutamate",
+     "apple",
+     "low_fat_milk",
+     "small_bunch_green_onion"
+    ],
+    "salt_and_pepper": [
+     "powdered_sugar",
+     "basil_or_teaspoon_basil",
+     "cream",
+     "chocolate_shaving",
+     "apple_juice_concentrate"
+    ],
+    "soda": [
+     "hershey_s_cocoa",
+     "hot_chili_pepper",
+     "medium_green_pepper",
+     "italian_seasoned_bread_crumb",
+     "lime_jello"
+    ],
+    "large_egg": [
+     "squeezed_grapefruit_juice",
+     "candied_cherry",
+     "wheat_germ",
+     "liquid_honey",
+     "water"
+    ],
+    "vanilla_extract": [
+     "wheat_bread_crumb",
+     "plum_tomato",
+     "light_corn_syrup",
+     "durkee_french_fried_onion",
+     "cardamom"
+    ],
+    "tomato": [
+     "maraschino_cherry",
+     "wheat_bread",
+     "bouquet_garni",
+     "dark_sesame_oil",
+     "broccoli_floret"
+    ],
+    "vegetable_oil": [
+     "chile_garlic_sauce",
+     "peach_juice",
+     "sugar",
+     "salt",
+     "no_salt_added_tomato_sauce"
+    ],
+    "parsley": [
+     "small_yellow_onion",
+     "unpeeled_garlic_clove",
+     "yellow_cornmeal",
+     "small_container_cool_whip",
+     "biscuit_mix"
+    ],
+    "sour_cream": [
+     "mild_goat_cheese",
+     "pkg_cream_cheese",
+     "oreo_cooky",
+     "t_unsalted_butter",
+     "onion_soup_mix"
+    ],
+    "cream_cheese": [
+     "chunky_peanut_butter",
+     "pomegranate_aril",
+     "fat_free",
+     "lg_onion",
+     "seedless_raspberry_jam"
+    ],
+    "celery": [
+     "lrg_onion",
+     "seedless_green_grape",
+     "salt",
+     "pkg_chocolate_chip",
+     "hotdog"
+    ],
+    "parmesan_cheese": [
+     "plus_tablespoons_olive_oil",
+     "ounce_box",
+     "sherry",
+     "cilantro_or_flat_leaf_parsley",
+     "red_food_coloring"
+    ],
+    "unsalted_butter": [
+     "condensed_cream_of_celery_soup",
+     "vanilla_ice_cream",
+     "lobster_meat",
+     "croissant",
+     "tea_bag"
+    ],
+    "carrot": [
+     "onion",
+     "california_blend_vegetable",
+     "fried_egg",
+     "potato",
+     "brown_rice_flour"
+    ],
+    "nutmeg": [
+     "vegetable_stock",
+     "sweet_chili_sauce",
+     "chow_mein_noodle",
+     "nonfat_sour_cream",
+     "yellow_mustard_seed"
+    ],
+    "green_onion": [
+     "japanese_leek",
+     "chicken_drumstick",
+     "chicken",
+     "thick_slices_bacon",
+     "cups_sugar"
+    ],
+    "margarine": [
+     "topping",
+     "meatless_spaghetti_sauce",
+     "fusilli",
+     "whipped_cream_or_ice_cream",
+     "egg_yolk"
+    ],
+    "ginger": [
+     "cherry_jell_o",
+     "teaspoons_tarragon",
+     "cod_fillet",
+     "pimento_stuffed_green_olive",
+     "kahlua"
+    ],
+    "medium_onion": [
+     "hot_pepper_flake",
+     "low_sodium_bacon",
+     "worchestershire_sauce",
+     "rye_flour",
+     "small_can_coconut"
+    ],
+    "extra_virgin_olive_oil": [
+     "plus_tbsp_sugar",
+     "grape_jelly",
+     "belgian_endive",
+     "dream_whip",
+     "kosher_sea_salt"
+    ],
+    "mayonnaise": [
+     "large_peach",
+     "carton_sour_cream",
+     "colored_sprinkle",
+     "lemon_grass",
+     "butter_or_margarine"
+    ],
+    "honey": [
+     "mix",
+     "mint_sprig",
+     "condensed_mushroom_soup",
+     "orange_roughy_fillet",
+     "g_firm_tofu"
+    ]
+   }
+  }
+ },
+ "popularity_baseline": {
+  "containsIngredient": {
+   "n_test": 14720,
+   "mrr": 0.1265,
+   "hits@1": 0.0719,
+   "hits@3": 0.1274,
+   "hits@10": 0.2374
+  },
+  "hasDietaryAttribute": {
+   "n_test": 2838,
+   "mrr": 0.9057,
+   "hits@1": 0.8115,
+   "hits@3": 1.0,
+   "hits@10": 1.0
+  },
+  "recipeUsesProcess": {
+   "n_test": 13709,
+   "mrr": 0.2712,
+   "hits@1": 0.1239,
+   "hits@3": 0.3085,
+   "hits@10": 0.601
+  }
+ }
+}

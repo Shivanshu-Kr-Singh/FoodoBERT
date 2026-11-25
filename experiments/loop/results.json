@@ -1,0 +1,419 @@
+{
+ "model": "models/foodobert_v1_ner_small",
+ "n": 2000,
+ "iters": 2,
+ "device": "cpu",
+ "pool_seed": 7,
+ "detection_iter0": {
+  "n_sentences": 2000,
+  "n_violations": 166,
+  "n_sentences_with_violation": 154,
+  "n_high_conf_violations": 38,
+  "by_rule": {
+   "R3_process_vocab": 141,
+   "R2_state_vocab": 23,
+   "R1_ingredient_disjoint": 2
+  },
+  "high_conf_by_rule": {
+   "R3_process_vocab": 38
+  },
+  "top_violating_surfaces": [
+   [
+    "PROCESS:stir in",
+    31
+   ],
+   [
+    "PROCESS:slices",
+    19
+   ],
+   [
+    "STATE:temperature",
+    10
+   ],
+   [
+    "PROCESS:reserve",
+    9
+   ],
+   [
+    "PROCESS:servings",
+    8
+   ],
+   [
+    "STATE:room",
+    7
+   ],
+   [
+    "PROCESS:mix in",
+    6
+   ],
+   [
+    "PROCESS:chops",
+    5
+   ],
+   [
+    "PROCESS:seasonings",
+    5
+   ],
+   [
+    "PROCESS:plates",
+    5
+   ]
+  ],
+  "violation_examples": [
+   {
+    "sentence": 1072,
+    "start": 4,
+    "end": 5,
+    "label": "PROCESS",
+    "surface": "stirringn",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9832,
+    "repair": "O"
+   },
+   {
+    "sentence": 93,
+    "start": 4,
+    "end": 5,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.979,
+    "repair": "O"
+   },
+   {
+    "sentence": 465,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9783,
+    "repair": "O"
+   },
+   {
+    "sentence": 323,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9782,
+    "repair": "O"
+   },
+   {
+    "sentence": 222,
+    "start": 0,
+    "end": 1,
+    "label": "PROCESS",
+    "surface": "serves",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9779,
+    "repair": "O"
+   },
+   {
+    "sentence": 719,
+    "start": 7,
+    "end": 8,
+    "label": "PROCESS",
+    "surface": "saute'",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9774,
+    "repair": "O"
+   },
+   {
+    "sentence": 63,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9766,
+    "repair": "O"
+   },
+   {
+    "sentence": 1044,
+    "start": 32,
+    "end": 33,
+    "label": "PROCESS",
+    "surface": "blends",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9765,
+    "repair": "O"
+   },
+   {
+    "sentence": 573,
+    "start": 2,
+    "end": 3,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.9763,
+    "repair": "O"
+   },
+   {
+    "sentence": 16,
+    "start": 5,
+    "end": 6,
+    "label": "PROCESS",
+    "surface": "servings",
+    "rule": "R3_process_vocab",
+    "confidence": 0.975,
+    "repair": "O"
+   }
+  ]
+ },
+ "shacl_iter0": {
+  "n_graphs": 40,
+  "n_nonconforming": 40,
+  "n_violations": 59,
+  "by_shape_path": {
+   "ndb1d3cd1d8c54f1a83c68b3c0f498465b1|hasIngredient": 40,
+   "ndb1d3cd1d8c54f1a83c68b3c0f498465b11|usesUtensil": 19
+  }
+ },
+ "detect_seconds": 17.5,
+ "gold_f1": {
+  "iter0": 0.6114
+ },
+ "constrained": {
+  "gold_f1": {
+   "iter0": 0.6114,
+   "iter1": 0.6262,
+   "iter2": 0.6341
+  },
+  "violations_in_pool_before_training": {
+   "iter1": {
+    "n_sentences": 2000,
+    "n_violations": 166,
+    "n_sentences_with_violation": 154,
+    "n_high_conf_violations": 38,
+    "by_rule": {
+     "R3_process_vocab": 141,
+     "R2_state_vocab": 23,
+     "R1_ingredient_disjoint": 2
+    },
+    "high_conf_by_rule": {
+     "R3_process_vocab": 38
+    },
+    "top_violating_surfaces": [
+     [
+      "PROCESS:stir in",
+      31
+     ],
+     [
+      "PROCESS:slices",
+      19
+     ],
+     [
+      "STATE:temperature",
+      10
+     ],
+     [
+      "PROCESS:reserve",
+      9
+     ],
+     [
+      "PROCESS:servings",
+      8
+     ],
+     [
+      "STATE:room",
+      7
+     ],
+     [
+      "PROCESS:mix in",
+      6
+     ],
+     [
+      "PROCESS:chops",
+      5
+     ],
+     [
+      "PROCESS:seasonings",
+      5
+     ],
+     [
+      "PROCESS:plates",
+      5
+     ]
+    ]
+   },
+   "iter2": {
+    "n_sentences": 2000,
+    "n_violations": 14,
+    "n_sentences_with_violation": 14,
+    "n_high_conf_violations": 4,
+    "by_rule": {
+     "R2_state_vocab": 3,
+     "R3_process_vocab": 11
+    },
+    "high_conf_by_rule": {
+     "R3_process_vocab": 4
+    },
+    "top_violating_surfaces": [
+     [
+      "STATE:pounded",
+      2
+     ],
+     [
+      "PROCESS:plates",
+      2
+     ],
+     [
+      "PROCESS:sautee",
+      1
+     ],
+     [
+      "PROCESS:garnishes",
+      1
+     ],
+     [
+      "PROCESS:blends",
+      1
+     ],
+     [
+      "PROCESS:stirringn",
+      1
+     ],
+     [
+      "STATE:smashed",
+      1
+     ],
+     [
+      "PROCESS:pureed",
+      1
+     ],
+     [
+      "PROCESS:cooked",
+      1
+     ],
+     [
+      "PROCESS:mincemeat",
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "plain": {
+  "gold_f1": {
+   "iter0": 0.6114,
+   "iter1": 0.6137,
+   "iter2": 0.6259
+  },
+  "violations_in_pool_before_training": {
+   "iter1": {
+    "n_sentences": 2000,
+    "n_violations": 166,
+    "n_sentences_with_violation": 154,
+    "n_high_conf_violations": 38,
+    "by_rule": {
+     "R3_process_vocab": 141,
+     "R2_state_vocab": 23,
+     "R1_ingredient_disjoint": 2
+    },
+    "high_conf_by_rule": {
+     "R3_process_vocab": 38
+    },
+    "top_violating_surfaces": [
+     [
+      "PROCESS:stir in",
+      31
+     ],
+     [
+      "PROCESS:slices",
+      19
+     ],
+     [
+      "STATE:temperature",
+      10
+     ],
+     [
+      "PROCESS:reserve",
+      9
+     ],
+     [
+      "PROCESS:servings",
+      8
+     ],
+     [
+      "STATE:room",
+      7
+     ],
+     [
+      "PROCESS:mix in",
+      6
+     ],
+     [
+      "PROCESS:chops",
+      5
+     ],
+     [
+      "PROCESS:seasonings",
+      5
+     ],
+     [
+      "PROCESS:plates",
+      5
+     ]
+    ]
+   },
+   "iter2": {
+    "n_sentences": 2000,
+    "n_violations": 168,
+    "n_sentences_with_violation": 155,
+    "n_high_conf_violations": 133,
+    "by_rule": {
+     "R3_process_vocab": 153,
+     "R2_state_vocab": 15
+    },
+    "high_conf_by_rule": {
+     "R3_process_vocab": 132,
+     "R2_state_vocab": 1
+    },
+    "top_violating_surfaces": [
+     [
+      "PROCESS:stir in",
+      35
+     ],
+     [
+      "PROCESS:slices",
+      21
+     ],
+     [
+      "PROCESS:temperature",
+      8
+     ],
+     [
+      "PROCESS:seasonings",
+      8
+     ],
+     [
+      "PROCESS:servings",
+      7
+     ],
+     [
+      "PROCESS:cubes",
+      7
+     ],
+     [
+      "STATE:room",
+      6
+     ],
+     [
+      "PROCESS:plates",
+      6
+     ],
+     [
+      "PROCESS:serves",
+      5
+     ],
+     [
+      "PROCESS:mix in",
+      5
+     ]
+    ]
+   }
+  }
+ }
+}

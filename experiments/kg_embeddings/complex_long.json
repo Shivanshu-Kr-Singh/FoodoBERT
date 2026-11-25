@@ -1,0 +1,356 @@
+{
+ "graph": {
+  "triples": 312670,
+  "entities": 24157,
+  "relations": 5,
+  "relation_counts": {
+   "containsIngredient": 149013,
+   "recipeUsesProcess": 126449,
+   "hasDietaryAttribute": 26287,
+   "belongsToCuisine": 6878,
+   "hasCategory": 4043
+  },
+  "train": 250136,
+  "val": 31267,
+  "test": 31267
+ },
+ "models": {
+  "ComplEx": {
+   "mrr": 0.0876,
+   "hits@1": 0.0472,
+   "hits@3": 0.0903,
+   "hits@10": 0.172,
+   "epochs_trained": 150,
+   "per_relation": {
+    "containsIngredient": {
+     "n_test": 14720,
+     "mrr": 0.0347,
+     "hits@1": 0.0142,
+     "hits@3": 0.0331,
+     "hits@10": 0.0744
+    },
+    "hasDietaryAttribute": {
+     "n_test": 2838,
+     "mrr": 0.3136,
+     "hits@1": 0.2611,
+     "hits@3": 0.3543,
+     "hits@10": 0.3927
+    },
+    "recipeUsesProcess": {
+     "n_test": 13709,
+     "mrr": 0.0975,
+     "hits@1": 0.0385,
+     "hits@3": 0.0971,
+     "hits@10": 0.2312
+    }
+   },
+   "substitution_same_category@10": 0.2227,
+   "substitution_random_baseline": 0.0917,
+   "neighbors_sample": {
+    "salt": [
+     "sugar",
+     "flour",
+     "butter",
+     "vinegar",
+     "pepper"
+    ],
+    "sugar": [
+     "salt",
+     "butter",
+     "vanilla",
+     "flour",
+     "water"
+    ],
+    "egg": [
+     "vanilla",
+     "butter",
+     "flour",
+     "sugar",
+     "cinnamon"
+    ],
+    "butter": [
+     "sugar",
+     "egg",
+     "salt",
+     "milk",
+     "vanilla"
+    ],
+    "water": [
+     "sugar",
+     "salt",
+     "milk",
+     "butter",
+     "brown_sugar"
+    ],
+    "flour": [
+     "salt",
+     "sugar",
+     "vanilla",
+     "egg",
+     "butter"
+    ],
+    "milk": [
+     "sugar",
+     "butter",
+     "egg",
+     "water",
+     "large_egg"
+    ],
+    "onion": [
+     "salt",
+     "pepper",
+     "salt_and_pepper",
+     "black_pepper",
+     "garlic"
+    ],
+    "olive_oil": [
+     "salt",
+     "balsamic_vinegar",
+     "tomato",
+     "garlic",
+     "pepper"
+    ],
+    "garlic": [
+     "salt",
+     "sugar",
+     "black_pepper",
+     "water",
+     "celery"
+    ],
+    "pepper": [
+     "salt",
+     "onion",
+     "sugar",
+     "butter",
+     "thyme"
+    ],
+    "cinnamon": [
+     "egg",
+     "sugar",
+     "all_purpose_flour",
+     "salt",
+     "margarine"
+    ],
+    "vanilla": [
+     "egg",
+     "sugar",
+     "flour",
+     "butter",
+     "salt"
+    ],
+    "black_pepper": [
+     "garlic",
+     "salt",
+     "pepper",
+     "onion",
+     "thyme"
+    ],
+    "brown_sugar": [
+     "sugar",
+     "salt",
+     "water",
+     "granulated_sugar",
+     "pecan"
+    ],
+    "lemon_juice": [
+     "granulated_sugar",
+     "sugar",
+     "salt",
+     "egg",
+     "soda"
+    ],
+    "powder": [
+     "sugar",
+     "flour",
+     "butter",
+     "egg",
+     "salt"
+    ],
+    "all_purpose_flour": [
+     "sugar",
+     "cinnamon",
+     "milk",
+     "flour",
+     "salt"
+    ],
+    "garlic_clove": [
+     "margarine",
+     "water",
+     "basil",
+     "salt",
+     "tomato"
+    ],
+    "salt_and_pepper": [
+     "onion",
+     "salt",
+     "black_pepper",
+     "tomato",
+     "cheddar_cheese"
+    ],
+    "soda": [
+     "salt",
+     "sugar",
+     "flour",
+     "powder",
+     "milk"
+    ],
+    "large_egg": [
+     "milk",
+     "sugar",
+     "egg",
+     "butter",
+     "powder"
+    ],
+    "vanilla_extract": [
+     "butter",
+     "salt",
+     "flour",
+     "cinnamon",
+     "all_purpose_flour"
+    ],
+    "tomato": [
+     "olive_oil",
+     "black_pepper",
+     "salt_and_pepper",
+     "onion",
+     "garlic_clove"
+    ],
+    "vegetable_oil": [
+     "cranberry_bean",
+     "salt_and_pepper",
+     "sea_salt",
+     "garlic",
+     "lemon_juice"
+    ],
+    "parsley": [
+     "pepper",
+     "salt",
+     "soy_sauce",
+     "water",
+     "tomato_sauce"
+    ],
+    "sour_cream": [
+     "sugar",
+     "butter",
+     "cheddar_cheese",
+     "pecan",
+     "cream_cheese"
+    ],
+    "cream_cheese": [
+     "light_brown_sugar",
+     "peanut_butter",
+     "salt_and_black_pepper",
+     "salt",
+     "milk"
+    ],
+    "celery": [
+     "garlic",
+     "large_onion",
+     "black_pepper",
+     "carrot",
+     "onion"
+    ],
+    "parmesan_cheese": [
+     "parmesan",
+     "green_pepper",
+     "extra_virgin_olive_oil",
+     "corn_kernel",
+     "cheddar_cheese"
+    ],
+    "unsalted_butter": [
+     "sugar",
+     "powder",
+     "soda",
+     "all_purpose_flour",
+     "evaporated_milk"
+    ],
+    "carrot": [
+     "salt",
+     "black_pepper",
+     "turmeric",
+     "celery",
+     "large_potato"
+    ],
+    "nutmeg": [
+     "soy_sauce",
+     "all_purpose_flour",
+     "powder",
+     "basil",
+     "cheese"
+    ],
+    "green_onion": [
+     "cucumber",
+     "salt",
+     "cinnamon",
+     "tomato",
+     "firm_tofu"
+    ],
+    "margarine": [
+     "cinnamon",
+     "garlic_clove",
+     "salt",
+     "thyme",
+     "sugar"
+    ],
+    "ginger": [
+     "soy_sauce",
+     "cinnamon",
+     "ice",
+     "black_pepper",
+     "large_potato"
+    ],
+    "medium_onion": [
+     "mushroom",
+     "water",
+     "salad",
+     "sugar",
+     "almond"
+    ],
+    "extra_virgin_olive_oil": [
+     "salt_and_black_pepper",
+     "cream_of_chicken_soup",
+     "garlic",
+     "eagle_brand_sweetened_condensed_milk",
+     "pepper"
+    ],
+    "mayonnaise": [
+     "basil",
+     "green_bell_pepper",
+     "onion",
+     "tomato",
+     "red_bell_pepper"
+    ],
+    "honey": [
+     "salt",
+     "butter",
+     "garlic",
+     "soda",
+     "sugar"
+    ]
+   }
+  }
+ },
+ "popularity_baseline": {
+  "containsIngredient": {
+   "n_test": 14720,
+   "mrr": 0.1265,
+   "hits@1": 0.0719,
+   "hits@3": 0.1274,
+   "hits@10": 0.2374
+  },
+  "hasDietaryAttribute": {
+   "n_test": 2838,
+   "mrr": 0.9057,
+   "hits@1": 0.8115,
+   "hits@3": 1.0,
+   "hits@10": 1.0
+  },
+  "recipeUsesProcess": {
+   "n_test": 13709,
+   "mrr": 0.2712,
+   "hits@1": 0.1239,
+   "hits@3": 0.3085,
+   "hits@10": 0.601
+  }
+ }
+}

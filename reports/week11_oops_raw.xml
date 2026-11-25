@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oops:OOPSResponse xmlns:oops="http://www.oeg-upm.net/oops">
+<oops:Pitfall>
+<oops:Code>P08</oops:Code><oops:Name>Missing annotations</oops:Name>
+<oops:Description>This pitfall consists in creating an ontology element and failing to provide human readable annotations attached to it. Consequently, ontology elements lack annotation properties that label them (e.g. rdfs:label, lemon:LexicalEntry, skos:prefLabel or skos:altLabel) or that define them (e.g. rdfs:comment or dc:description). This pitfall is related to the guidelines provided in [5].	</oops:Description>
+<oops:Importance>Minor</oops:Importance>
+<oops:NumberAffectedElements>1</oops:NumberAffectedElements>
+<oops:Affects>
+<oops:AffectedElement>http://foodobert.org/ontology#ingredientOf</oops:AffectedElement>
+</oops:Affects>
+</oops:Pitfall>
+<oops:Pitfall>
+<oops:Code>P13</oops:Code><oops:Name>Inverse relationships not explicitly declared</oops:Name>
+<oops:Description>This pitfall appears when any relationship (except for those that are defined as symmetric properties using owl:SymmetricProperty) does not have an inverse relationship (owl:inverseOf) defined within the ontology.	</oops:Description>
+<oops:Importance>Minor</oops:Importance>
+<oops:NumberAffectedElements>9</oops:NumberAffectedElements>
+<oops:Affects>
+<oops:NoInverseSuggestion>
+<oops:AffectedElement>http://foodobert.org/ontology#hasUnit</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#resultsInState</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#toState</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#precedes</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#ofNutrient</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#viaProcess</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#refersToIngredient</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#fromState</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#transformsTo</oops:AffectedElement>
+</oops:NoInverseSuggestion>
+</oops:Affects>
+</oops:Pitfall>
+<oops:Pitfall>
+<oops:Code>P21</oops:Code><oops:Name>Using a miscellaneous class</oops:Name>
+<oops:Description>This pitfall refers to the creation of a class with the only goal of classifying the instances that do not belong to any of its sibling classes (classes with which the miscellaneous problematic class shares a common direct ancestor).	</oops:Description>
+<oops:Importance>Minor</oops:Importance>
+<oops:NumberAffectedElements>2</oops:NumberAffectedElements>
+<oops:Affects>
+<oops:AffectedElement>http://foodobert.org/ontology#AnimalDerivedOther</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#OtherFood</oops:AffectedElement>
+</oops:Affects>
+</oops:Pitfall>
+<oops:Suggestion>
+<oops:Name>SUGGESTION: symmetric or transitive object properties.</oops:Name>
+<oops:Description>The domain and range axioms are equal for each of the following object properties. Could they be symmetric or transitive?</oops:Description>
+<oops:NumberAffectedElements>2</oops:NumberAffectedElements>
+<oops:Affects>
+<oops:AffectedElement>http://foodobert.org/ontology#previousStep</oops:AffectedElement>
+<oops:AffectedElement>http://foodobert.org/ontology#transformsTo</oops:AffectedElement>
+</oops:Affects>
+</oops:Suggestion>
+</oops:OOPSResponse>

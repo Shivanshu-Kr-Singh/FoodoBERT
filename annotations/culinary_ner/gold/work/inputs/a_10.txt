@@ -1,0 +1,202 @@
+# Batch a_10: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 500 ---
+text:   Drain pineapple, reserving juice; set pineapple aside.
+tokens: [0]Drain [1]pineapple [2], [3]reserving [4]juice [5]; [6]set [7]pineapple [8]aside [9].
+
+--- gold_id 501 ---
+text:   Preheat oven to 350°.
+tokens: [0]Preheat [1]oven [2]to [3]350 [4]° [5].
+
+--- gold_id 502 ---
+text:   Refrigerate leftover dressing.
+tokens: [0]Refrigerate [1]leftover [2]dressing [3].
+
+--- gold_id 503 ---
+text:   Uncover; bake until golden brown, 10-15 minutes longer.
+tokens: [0]Uncover [1]; [2]bake [3]until [4]golden [5]brown [6], [7]10-15 [8]minutes [9]longer [10].
+
+--- gold_id 504 ---
+text:   Bake at 350° for 5-7 minutes or until set.
+tokens: [0]Bake [1]at [2]350 [3]° [4]for [5]5-7 [6]minutes [7]or [8]until [9]set [10].
+
+--- gold_id 505 ---
+text:   Spread 1-1/2 cups olive mixture over bottom bread shell.
+tokens: [0]Spread [1]1-1 [2]/ [3]2 [4]cups [5]olive [6]mixture [7]over [8]bottom [9]bread [10]shell [11].
+
+--- gold_id 506 ---
+text:   Spread each with 1/2 teaspoon butter; sprinkle with salt, pepper and remaining dill.
+tokens: [0]Spread [1]each [2]with [3]1 [4]/ [5]2 [6]teaspoon [7]butter [8]; [9]sprinkle [10]with [11]salt [12], [13]pepper [14]and [15]remaining [16]dill [17].
+
+--- gold_id 507 ---
+text:   Snip a very small corner (1/8 in.) from bag.
+tokens: [0]Snip [1]a [2]very [3]small [4]corner [5]( [6]1 [7]/ [8]8 [9]in [10]. [11]) [12]from [13]bag [14].
+
+--- gold_id 508 ---
+text:   It will be soft set immediately, but improves in flavour and texture if it is allowed to rest (with a piece of plastic wrap directly on the surface) for at least 30 minutes.
+tokens: [0]It [1]will [2]be [3]soft [4]set [5]immediately [6], [7]but [8]improves [9]in [10]flavour [11]and [12]texture [13]if [14]it [15]is [16]allowed [17]to [18]rest [19]( [20]with [21]a [22]piece [23]of [24]plastic [25]wrap [26]directly [27]on [28]the [29]surface [30]) [31]for [32]at [33]least [34]30 [35]minutes [36].
+
+--- gold_id 509 ---
+text:   Store cookies in an airtight container.
+tokens: [0]Store [1]cookies [2]in [3]an [4]airtight [5]container [6].
+
+--- gold_id 510 ---
+text:   Pour the coconut oil mixture over the sunflower seed mixture and stir to combine.
+tokens: [0]Pour [1]the [2]coconut [3]oil [4]mixture [5]over [6]the [7]sunflower [8]seed [9]mixture [10]and [11]stir [12]to [13]combine [14].
+
+--- gold_id 511 ---
+text:   Continue baking the potatoes, turning them every 20 minutes or so, until they're golden brown and tender.
+tokens: [0]Continue [1]baking [2]the [3]potatoes [4], [5]turning [6]them [7]every [8]20 [9]minutes [10]or [11]so [12], [13]until [14]they're [15]golden [16]brown [17]and [18]tender [19].
+
+--- gold_id 512 ---
+text:   Add the onion, bell pepper, tomatoes, chicken broth, tomato paste, chipotle, and black beans.
+tokens: [0]Add [1]the [2]onion [3], [4]bell [5]pepper [6], [7]tomatoes [8], [9]chicken [10]broth [11], [12]tomato [13]paste [14], [15]chipotle [16], [17]and [18]black [19]beans [20].
+
+--- gold_id 513 ---
+text:   Put lid back on, then return container to the freezer.
+tokens: [0]Put [1]lid [2]back [3]on [4], [5]then [6]return [7]container [8]to [9]the [10]freezer [11].
+
+--- gold_id 514 ---
+text:   Remove from oven, set skillet on a rack and let biscuits rest for a couple of minutes before serving.
+tokens: [0]Remove [1]from [2]oven [3], [4]set [5]skillet [6]on [7]a [8]rack [9]and [10]let [11]biscuits [12]rest [13]for [14]a [15]couple [16]of [17]minutes [18]before [19]serving [20].
+
+--- gold_id 515 ---
+text:   Transfer bacon to a sheet of parchment paper to cool and harden.
+tokens: [0]Transfer [1]bacon [2]to [3]a [4]sheet [5]of [6]parchment [7]paper [8]to [9]cool [10]and [11]harden [12].
+
+--- gold_id 516 ---
+text:   Pour the prepared Jell-O into the can of pineapple until it covers the top ring.
+tokens: [0]Pour [1]the [2]prepared [3]Jell-O [4]into [5]the [6]can [7]of [8]pineapple [9]until [10]it [11]covers [12]the [13]top [14]ring [15].
+
+--- gold_id 517 ---
+text:   Remove the potatoes and allow them to cool on the sheet 5 minutes.
+tokens: [0]Remove [1]the [2]potatoes [3]and [4]allow [5]them [6]to [7]cool [8]on [9]the [10]sheet [11]5 [12]minutes [13].
+
+--- gold_id 518 ---
+text:   Bake at 350°F for 8 minutes, or until cookies appear set on the edges, but still a little soft in the middle.
+tokens: [0]Bake [1]at [2]350 [3]° [4]F [5]for [6]8 [7]minutes [8], [9]or [10]until [11]cookies [12]appear [13]set [14]on [15]the [16]edges [17], [18]but [19]still [20]a [21]little [22]soft [23]in [24]the [25]middle [26].
+
+--- gold_id 519 ---
+text:   Let set up.
+tokens: [0]Let [1]set [2]up [3].
+
+--- gold_id 520 ---
+text:   Feel free to use homemade sugar cookies or homemade frosting.
+tokens: [0]Feel [1]free [2]to [3]use [4]homemade [5]sugar [6]cookies [7]or [8]homemade [9]frosting [10].
+
+--- gold_id 521 ---
+text:   Let cool completely.
+tokens: [0]Let [1]cool [2]completely [3].
+
+--- gold_id 522 ---
+text:   Combine raspberries, lemon and sugar into a saucepan, bring to a boil.
+tokens: [0]Combine [1]raspberries [2], [3]lemon [4]and [5]sugar [6]into [7]a [8]saucepan [9], [10]bring [11]to [12]a [13]boil [14].
+
+--- gold_id 523 ---
+text:   Next, beat in the egg yolks, vanilla extract, and rum.
+tokens: [0]Next [1], [2]beat [3]in [4]the [5]egg [6]yolks [7], [8]vanilla [9]extract [10], [11]and [12]rum [13].
+
+--- gold_id 524 ---
+text:   For the cheesecake layer: In the bowl of a stand mixer cream together, cream cheese, maple syrup, cocoa, egg and vanilla until smooth.
+tokens: [0]For [1]the [2]cheesecake [3]layer [4]: [5]In [6]the [7]bowl [8]of [9]a [10]stand [11]mixer [12]cream [13]together [14], [15]cream [16]cheese [17], [18]maple [19]syrup [20], [21]cocoa [22], [23]egg [24]and [25]vanilla [26]until [27]smooth [28].
+
+--- gold_id 525 ---
+text:   In a large skillet with high sides over medium heat add vegetable oil.
+tokens: [0]In [1]a [2]large [3]skillet [4]with [5]high [6]sides [7]over [8]medium [9]heat [10]add [11]vegetable [12]oil [13].
+
+--- gold_id 526 ---
+text:   Bake until crisp, about 10 to 15 minutes.
+tokens: [0]Bake [1]until [2]crisp [3], [4]about [5]10 [6]to [7]15 [8]minutes [9].
+
+--- gold_id 527 ---
+text:   Flip and finish cooking.
+tokens: [0]Flip [1]and [2]finish [3]cooking [4].
+
+--- gold_id 528 ---
+text:   Freeze for up to 3 months.
+tokens: [0]Freeze [1]for [2]up [3]to [4]3 [5]months [6].
+
+--- gold_id 529 ---
+text:   Bake for 20-25 minutes.
+tokens: [0]Bake [1]for [2]20-25 [3]minutes [4].
+
+--- gold_id 530 ---
+text:   Place two slices of bread, sandwiched together, into one slot of your toaster.
+tokens: [0]Place [1]two [2]slices [3]of [4]bread [5], [6]sandwiched [7]together [8], [9]into [10]one [11]slot [12]of [13]your [14]toaster [15].
+
+--- gold_id 531 ---
+text:   Bake for about 15 minutes or until the top pastry is golden brown.
+tokens: [0]Bake [1]for [2]about [3]15 [4]minutes [5]or [6]until [7]the [8]top [9]pastry [10]is [11]golden [12]brown [13].
+
+--- gold_id 532 ---
+text:   Peel and remove the seeds from the apples, cut the apples in half, and cut each half into thin slices.
+tokens: [0]Peel [1]and [2]remove [3]the [4]seeds [5]from [6]the [7]apples [8], [9]cut [10]the [11]apples [12]in [13]half [14], [15]and [16]cut [17]each [18]half [19]into [20]thin [21]slices [22].
+
+--- gold_id 533 ---
+text:   Add the liquid ingredients and beat.
+tokens: [0]Add [1]the [2]liquid [3]ingredients [4]and [5]beat [6].
+
+--- gold_id 534 ---
+text:   Add the solid ingredients and mix for 2 minutes.
+tokens: [0]Add [1]the [2]solid [3]ingredients [4]and [5]mix [6]for [7]2 [8]minutes [9].
+
+--- gold_id 535 ---
+text:   Cut muffins into quarters.
+tokens: [0]Cut [1]muffins [2]into [3]quarters [4].
+
+--- gold_id 536 ---
+text:   Season with salt and pepper.
+tokens: [0]Season [1]with [2]salt [3]and [4]pepper [5].
+
+--- gold_id 537 ---
+text:   Arrange fish, prawns, leek and sweetcorn in a greased ovenproof dish and pour over sauce.
+tokens: [0]Arrange [1]fish [2], [3]prawns [4], [5]leek [6]and [7]sweetcorn [8]in [9]a [10]greased [11]ovenproof [12]dish [13]and [14]pour [15]over [16]sauce [17].
+
+--- gold_id 538 ---
+text:   Toss and allow to cook for about 5 minutes.
+tokens: [0]Toss [1]and [2]allow [3]to [4]cook [5]for [6]about [7]5 [8]minutes [9].
+
+--- gold_id 539 ---
+text:   Using a spatula, stir gently the whisked cream into this mixture .
+tokens: [0]Using [1]a [2]spatula [3], [4]stir [5]gently [6]the [7]whisked [8]cream [9]into [10]this [11]mixture [12].
+
+--- gold_id 540 ---
+text:   Place ramekins in baking pan or casserole dish.
+tokens: [0]Place [1]ramekins [2]in [3]baking [4]pan [5]or [6]casserole [7]dish [8].
+
+--- gold_id 541 ---
+text:   Remove from heat.
+tokens: [0]Remove [1]from [2]heat [3].
+
+--- gold_id 542 ---
+text:   Add garlic.
+tokens: [0]Add [1]garlic [2].
+
+--- gold_id 543 ---
+text:   Dish out and serve.
+tokens: [0]Dish [1]out [2]and [3]serve [4].
+
+--- gold_id 544 ---
+text:   Peel the carrot and cut into medium pieces.
+tokens: [0]Peel [1]the [2]carrot [3]and [4]cut [5]into [6]medium [7]pieces [8].
+
+--- gold_id 545 ---
+text:   Combine avocado and lemon juice then add to bowl.
+tokens: [0]Combine [1]avocado [2]and [3]lemon [4]juice [5]then [6]add [7]to [8]bowl [9].
+
+--- gold_id 546 ---
+text:   Add the tomato puree, increase the heat, and add the wine when the mixture begins to bubble.
+tokens: [0]Add [1]the [2]tomato [3]puree [4], [5]increase [6]the [7]heat [8], [9]and [10]add [11]the [12]wine [13]when [14]the [15]mixture [16]begins [17]to [18]bubble [19].
+
+--- gold_id 547 ---
+text:   Return chicken mixture to wok.
+tokens: [0]Return [1]chicken [2]mixture [3]to [4]wok [5].
+
+--- gold_id 548 ---
+text:   Remove to a large dish of cold water and peel when cool.
+tokens: [0]Remove [1]to [2]a [3]large [4]dish [5]of [6]cold [7]water [8]and [9]peel [10]when [11]cool [12].
+
+--- gold_id 549 ---
+text:   Use immediately in any recipes calling for pumpkin puree or freeze for future use.
+tokens: [0]Use [1]immediately [2]in [3]any [4]recipes [5]calling [6]for [7]pumpkin [8]puree [9]or [10]freeze [11]for [12]future [13]use [14].

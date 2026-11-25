@@ -1,0 +1,381 @@
+{
+ "model": "models/foodobert_v1_ner_small",
+ "n_sentences": 1000,
+ "base_micro_f1": 0.6114,
+ "cuisine": {
+  "(no weak label)": {
+   "n_sentences": 640,
+   "n_gold_spans": 1828,
+   "f1": 0.6193
+  },
+  "Italian": {
+   "n_sentences": 95,
+   "n_gold_spans": 306,
+   "f1": 0.5736
+  },
+  "Greek": {
+   "n_sentences": 82,
+   "n_gold_spans": 248,
+   "f1": 0.5986
+  },
+  "American": {
+   "n_sentences": 64,
+   "n_gold_spans": 168,
+   "f1": 0.6531
+  },
+  "Chinese": {
+   "n_sentences": 55,
+   "n_gold_spans": 191,
+   "f1": 0.5959
+  },
+  "Mexican": {
+   "n_sentences": 32,
+   "n_gold_spans": 110,
+   "f1": 0.6105
+  },
+  "Indian": {
+   "n_sentences": 21,
+   "n_gold_spans": 71,
+   "f1": 0.5714
+  },
+  "Thai": {
+   "n_sentences": 5,
+   "n_gold_spans": 23,
+   "f1": 0.5556
+  },
+  "French": {
+   "n_sentences": 4,
+   "n_gold_spans": 16,
+   "f1": 0.6154
+  },
+  "Japanese": {
+   "n_sentences": 2,
+   "n_gold_spans": 0,
+   "f1": 0.0
+  }
+ },
+ "ece": {
+  "all_tokens": 0.09786099599333137,
+  "n_tokens": 11988,
+  "gold_entity_tokens": 0.291221254350712,
+  "n_entity_tokens": 3472,
+  "mean_conf": 0.9433426662973754,
+  "token_acc": 0.84668001334668,
+  "reliability": [
+   {
+    "bin": "(0.0,0.1]",
+    "n": 0,
+    "confidence": null,
+    "accuracy": null
+   },
+   {
+    "bin": "(0.1,0.2]",
+    "n": 0,
+    "confidence": null,
+    "accuracy": null
+   },
+   {
+    "bin": "(0.2,0.3]",
+    "n": 5,
+    "confidence": 0.2697,
+    "accuracy": 0.4
+   },
+   {
+    "bin": "(0.3,0.4]",
+    "n": 49,
+    "confidence": 0.3597,
+    "accuracy": 0.3265
+   },
+   {
+    "bin": "(0.4,0.5]",
+    "n": 161,
+    "confidence": 0.4625,
+    "accuracy": 0.5031
+   },
+   {
+    "bin": "(0.5,0.6]",
+    "n": 330,
+    "confidence": 0.5494,
+    "accuracy": 0.5061
+   },
+   {
+    "bin": "(0.6,0.7]",
+    "n": 365,
+    "confidence": 0.6504,
+    "accuracy": 0.5233
+   },
+   {
+    "bin": "(0.7,0.8]",
+    "n": 454,
+    "confidence": 0.7529,
+    "accuracy": 0.6982
+   },
+   {
+    "bin": "(0.8,0.9]",
+    "n": 658,
+    "confidence": 0.8539,
+    "accuracy": 0.6869
+   },
+   {
+    "bin": "(0.9,1.0]",
+    "n": 9966,
+    "confidence": 0.9927,
+    "accuracy": 0.8954
+   }
+  ]
+ },
+ "robustness": {
+  "lowercase": {
+   "f1": 0.6114,
+   "delta": 0.0
+  },
+  "uppercase": {
+   "f1": 0.6114,
+   "delta": 0.0
+  },
+  "typos_15pct": {
+   "f1": 0.5598,
+   "delta": -0.0516
+  },
+  "quantity_unit_noise": {
+   "f1": 0.6058,
+   "delta": -0.0056
+  },
+  "punctuation_removed": {
+   "f1": 0.576,
+   "delta": -0.0354
+  }
+ },
+ "taxonomy": {
+  "counts": {
+   "missed": 1127,
+   "correct": 1559,
+   "boundary_and_type": 28,
+   "spurious": 228,
+   "boundary_error": 178,
+   "type_confusion": 69
+  },
+  "examples": {
+   "missed": [
+    {
+     "text": "Let stand in fridge for at least 1 week .",
+     "gold": [
+      "UTENSIL",
+      3,
+      3
+     ],
+     "pred": []
+    },
+    {
+     "text": "Pour melted butter on top of cake mix .",
+     "gold": [
+      "PROCESS",
+      0,
+      0
+     ],
+     "pred": []
+    },
+    {
+     "text": "Thaw , wash and remove giblets from hens .",
+     "gold": [
+      "PROCESS",
+      0,
+      0
+     ],
+     "pred": []
+    }
+   ],
+   "boundary_and_type": [
+    {
+     "text": "Pour melted butter on top of cake mix .",
+     "gold": [
+      "INGREDIENT",
+      6,
+      7
+     ],
+     "pred": [
+      [
+       "PROCESS",
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "text": "Pour into prepared pie shell .",
+     "gold": [
+      "INGREDIENT",
+      3,
+      4
+     ],
+     "pred": [
+      [
+       "UTENSIL",
+       3,
+       3
+      ],
+      [
+       "UTENSIL",
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "text": "Spread cool whip on top .",
+     "gold": [
+      "INGREDIENT",
+      1,
+      2
+     ],
+     "pred": [
+      [
+       "PROCESS",
+       1,
+       1
+      ],
+      [
+       "PROCESS",
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "spurious": [
+    {
+     "text": "Sprinkle lightly with more cheese .",
+     "gold": null,
+     "pred": [
+      [
+       "PROCESS",
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "text": "Bake at 350 \u00b0 for 30 minutes or until brown .",
+     "gold": null,
+     "pred": [
+      [
+       "PROCESS",
+       9,
+       9
+      ]
+     ]
+    },
+    {
+     "text": "Keep the surface lightly dusted with flour if the dough is too sticky to handle .",
+     "gold": null,
+     "pred": [
+      [
+       "STATE",
+       3,
+       3
+      ]
+     ]
+    }
+   ],
+   "boundary_error": [
+    {
+     "text": "Sprinkle with lettuce , black olives and cheese .",
+     "gold": [
+      "INGREDIENT",
+      4,
+      5
+     ],
+     "pred": [
+      [
+       "INGREDIENT",
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "text": "Stir in tomato sauce , Italian seasoning and Tabasco .",
+     "gold": [
+      "PROCESS",
+      0,
+      0
+     ],
+     "pred": [
+      [
+       "PROCESS",
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "text": "Stir in tomato sauce , Italian seasoning and Tabasco .",
+     "gold": [
+      "INGREDIENT",
+      5,
+      6
+     ],
+     "pred": [
+      [
+       "INGREDIENT",
+       5,
+       5
+      ],
+      [
+       "PROCESS",
+       6,
+       6
+      ]
+     ]
+    }
+   ],
+   "type_confusion": [
+    {
+     "text": "Dissolve Jell-O in boiling water ; stir in remaining ingredients .",
+     "gold": [
+      "STATE",
+      3,
+      3
+     ],
+     "pred": [
+      [
+       "PROCESS",
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "text": "Add to creamed mixture .",
+     "gold": [
+      "STATE",
+      2,
+      2
+     ],
+     "pred": [
+      [
+       "PROCESS",
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "text": "Salt and pepper chicken .",
+     "gold": [
+      "PROCESS",
+      0,
+      0
+     ],
+     "pred": [
+      [
+       "INGREDIENT",
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,202 @@
+# Batch a_07: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 350 ---
+text:   Toss to coat.
+tokens: [0]Toss [1]to [2]coat [3].
+
+--- gold_id 351 ---
+text:   Preheat oven to 425°F.
+tokens: [0]Preheat [1]oven [2]to [3]425 [4]° [5]F [6].
+
+--- gold_id 352 ---
+text:   DRAIN potatoes on paper towels; SPRINKLE with fine sea salt to taste, tossing potatoes to distribute seasoning evenly.
+tokens: [0]DRAIN [1]potatoes [2]on [3]paper [4]towels [5]; [6]SPRINKLE [7]with [8]fine [9]sea [10]salt [11]to [12]taste [13], [14]tossing [15]potatoes [16]to [17]distribute [18]seasoning [19]evenly [20].
+
+--- gold_id 353 ---
+text:   Meanwhile mix all ingredients for filling and place in the fridge.
+tokens: [0]Meanwhile [1]mix [2]all [3]ingredients [4]for [5]filling [6]and [7]place [8]in [9]the [10]fridge [11].
+
+--- gold_id 354 ---
+text:   dry beef cubes with a paper towel and season generously with salt and pepper. let sit 15-20 minutes at room temperature.
+tokens: [0]dry [1]beef [2]cubes [3]with [4]a [5]paper [6]towel [7]and [8]season [9]generously [10]with [11]salt [12]and [13]pepper [14]. [15]let [16]sit [17]15-20 [18]minutes [19]at [20]room [21]temperature [22].
+
+--- gold_id 355 ---
+text:   Spread 1/3 of icing on first cake.
+tokens: [0]Spread [1]1 [2]/ [3]3 [4]of [5]icing [6]on [7]first [8]cake [9].
+
+--- gold_id 356 ---
+text:   Cook rice according to package directions and keep warm.
+tokens: [0]Cook [1]rice [2]according [3]to [4]package [5]directions [6]and [7]keep [8]warm [9].
+
+--- gold_id 357 ---
+text:   As all microwaves vary keep an eye that it doesn't burn.
+tokens: [0]As [1]all [2]microwaves [3]vary [4]keep [5]an [6]eye [7]that [8]it [9]doesn't [10]burn [11].
+
+--- gold_id 358 ---
+text:   Place aside.
+tokens: [0]Place [1]aside [2].
+
+--- gold_id 359 ---
+text:   Steam the mixture for 45 minutes.
+tokens: [0]Steam [1]the [2]mixture [3]for [4]45 [5]minutes [6].
+
+--- gold_id 360 ---
+text:   Toss all ingredients together and chill until ready to serve.
+tokens: [0]Toss [1]all [2]ingredients [3]together [4]and [5]chill [6]until [7]ready [8]to [9]serve [10].
+
+--- gold_id 361 ---
+text:   The author quotes in Japanese "Don't feel to rushed, but if you spend oto much time, it will quickly solidfy and become really funny looking.
+tokens: [0]The [1]author [2]quotes [3]in [4]Japanese [5]" [6]Don't [7]feel [8]to [9]rushed [10], [11]but [12]if [13]you [14]spend [15]oto [16]much [17]time [18], [19]it [20]will [21]quickly [22]solidfy [23]and [24]become [25]really [26]funny [27]looking [28].
+
+--- gold_id 362 ---
+text:   Heat oil in Dutch oven over medium heat until hot.
+tokens: [0]Heat [1]oil [2]in [3]Dutch [4]oven [5]over [6]medium [7]heat [8]until [9]hot [10].
+
+--- gold_id 363 ---
+text:   Stir the shredded lettuce into the salad.
+tokens: [0]Stir [1]the [2]shredded [3]lettuce [4]into [5]the [6]salad [7].
+
+--- gold_id 364 ---
+text:   Add butter and process until combined.
+tokens: [0]Add [1]butter [2]and [3]process [4]until [5]combined [6].
+
+--- gold_id 365 ---
+text:   Cook ravioli, a few at a time, in a large saucepan of simmering salted water for 3 mins, or until they rise to the surface.
+tokens: [0]Cook [1]ravioli [2], [3]a [4]few [5]at [6]a [7]time [8], [9]in [10]a [11]large [12]saucepan [13]of [14]simmering [15]salted [16]water [17]for [18]3 [19]mins [20], [21]or [22]until [23]they [24]rise [25]to [26]the [27]surface [28].
+
+--- gold_id 366 ---
+text:   Add cream.
+tokens: [0]Add [1]cream [2].
+
+--- gold_id 367 ---
+text:   Reduce heat to medium and cook, stirring constantly, for 3-5 mins, until cheese melts.
+tokens: [0]Reduce [1]heat [2]to [3]medium [4]and [5]cook [6], [7]stirring [8]constantly [9], [10]for [11]3-5 [12]mins [13], [14]until [15]cheese [16]melts [17].
+
+--- gold_id 368 ---
+text:   Repeat with remaining lime strips.
+tokens: [0]Repeat [1]with [2]remaining [3]lime [4]strips [5].
+
+--- gold_id 369 ---
+text:   Heat the remaining oil in a large skillet on medium heat.
+tokens: [0]Heat [1]the [2]remaining [3]oil [4]in [5]a [6]large [7]skillet [8]on [9]medium [10]heat [11].
+
+--- gold_id 370 ---
+text:   To make the dressing, whisk together all ingredients.
+tokens: [0]To [1]make [2]the [3]dressing [4], [5]whisk [6]together [7]all [8]ingredients [9].
+
+--- gold_id 371 ---
+text:   Add taco seasoning mix and tomatoes.
+tokens: [0]Add [1]taco [2]seasoning [3]mix [4]and [5]tomatoes [6].
+
+--- gold_id 372 ---
+text:   Cook the leeks for 3-5 mins, turning once until beginning to soften.
+tokens: [0]Cook [1]the [2]leeks [3]for [4]3-5 [5]mins [6], [7]turning [8]once [9]until [10]beginning [11]to [12]soften [13].
+
+--- gold_id 373 ---
+text:   Add chopped chocolate and stir until melted.
+tokens: [0]Add [1]chopped [2]chocolate [3]and [4]stir [5]until [6]melted [7].
+
+--- gold_id 374 ---
+text:   Add the milk, cocoa and salt to the mixture.
+tokens: [0]Add [1]the [2]milk [3], [4]cocoa [5]and [6]salt [7]to [8]the [9]mixture [10].
+
+--- gold_id 375 ---
+text:   Then the next third and the next third.
+tokens: [0]Then [1]the [2]next [3]third [4]and [5]the [6]next [7]third [8].
+
+--- gold_id 376 ---
+text:   Preheat the oven to 200c/425 degrees.
+tokens: [0]Preheat [1]the [2]oven [3]to [4]200c [5]/ [6]425 [7]degrees [8].
+
+--- gold_id 377 ---
+text:   Cover and refrigerate 12-24 hours
+tokens: [0]Cover [1]and [2]refrigerate [3]12-24 [4]hours
+
+--- gold_id 378 ---
+text:   Braise lamb until tender, turning every 30 minutes, about 2 1/2 hours.
+tokens: [0]Braise [1]lamb [2]until [3]tender [4], [5]turning [6]every [7]30 [8]minutes [9], [10]about [11]2 [12]1 [13]/ [14]2 [15]hours [16].
+
+--- gold_id 379 ---
+text:   Melt together 5 oz. semisweet chocolate, 3 oz. unsweetened chocolate and butter.
+tokens: [0]Melt [1]together [2]5 [3]oz [4]. [5]semisweet [6]chocolate [7], [8]3 [9]oz [10]. [11]unsweetened [12]chocolate [13]and [14]butter [15].
+
+--- gold_id 380 ---
+text:   Combine in a fondue pot or bake in layers in 9" pie plate for 30 minutes at 350 degrees.
+tokens: [0]Combine [1]in [2]a [3]fondue [4]pot [5]or [6]bake [7]in [8]layers [9]in [10]9 [11]" [12]pie [13]plate [14]for [15]30 [16]minutes [17]at [18]350 [19]degrees [20].
+
+--- gold_id 381 ---
+text:   Mix in pumpkin.
+tokens: [0]Mix [1]in [2]pumpkin [3].
+
+--- gold_id 382 ---
+text:   Tear the leaves into large bite-size pieces and toss them with the olive oil and a good pinch of salt.
+tokens: [0]Tear [1]the [2]leaves [3]into [4]large [5]bite-size [6]pieces [7]and [8]toss [9]them [10]with [11]the [12]olive [13]oil [14]and [15]a [16]good [17]pinch [18]of [19]salt [20].
+
+--- gold_id 383 ---
+text:   Season with salt and pepper and sage.
+tokens: [0]Season [1]with [2]salt [3]and [4]pepper [5]and [6]sage [7].
+
+--- gold_id 384 ---
+text:   Broil until brown and serve hot, topped with extra thyme.
+tokens: [0]Broil [1]until [2]brown [3]and [4]serve [5]hot [6], [7]topped [8]with [9]extra [10]thyme [11].
+
+--- gold_id 385 ---
+text:   Add butter; using fingertips, rub in butter until coarse meal forms.
+tokens: [0]Add [1]butter [2]; [3]using [4]fingertips [5], [6]rub [7]in [8]butter [9]until [10]coarse [11]meal [12]forms [13].
+
+--- gold_id 386 ---
+text:   In a small bowl, combine powdered sugar and enough lemon juice for desired glaze consistency; blend until smooth.
+tokens: [0]In [1]a [2]small [3]bowl [4], [5]combine [6]powdered [7]sugar [8]and [9]enough [10]lemon [11]juice [12]for [13]desired [14]glaze [15]consistency [16]; [17]blend [18]until [19]smooth [20].
+
+--- gold_id 387 ---
+text:   Sprinkle with reserved scallions and season with more salt, if desired.
+tokens: [0]Sprinkle [1]with [2]reserved [3]scallions [4]and [5]season [6]with [7]more [8]salt [9], [10]if [11]desired [12].
+
+--- gold_id 388 ---
+text:   Remove from heat.
+tokens: [0]Remove [1]from [2]heat [3].
+
+--- gold_id 389 ---
+text:   FOR THE CAKE:
+tokens: [0]FOR [1]THE [2]CAKE [3]:
+
+--- gold_id 390 ---
+text:   Remove plastic wrap and bake for 15-20 minutes or until golden.
+tokens: [0]Remove [1]plastic [2]wrap [3]and [4]bake [5]for [6]15-20 [7]minutes [8]or [9]until [10]golden [11].
+
+--- gold_id 391 ---
+text:   In a second bowl, toss onions with 2 teaspoons vinegar and remaining 1 teaspoon oil.
+tokens: [0]In [1]a [2]second [3]bowl [4], [5]toss [6]onions [7]with [8]2 [9]teaspoons [10]vinegar [11]and [12]remaining [13]1 [14]teaspoon [15]oil [16].
+
+--- gold_id 392 ---
+text:   USE back of spatula to flatten potatoes to 1/2-inch thickness.
+tokens: [0]USE [1]back [2]of [3]spatula [4]to [5]flatten [6]potatoes [7]to [8]1 [9]/ [10]2-inch [11]thickness [12].
+
+--- gold_id 393 ---
+text:   Melt chocolate chips with cream until almost melted (about 1 min.) stir until smooth.
+tokens: [0]Melt [1]chocolate [2]chips [3]with [4]cream [5]until [6]almost [7]melted [8]( [9]about [10]1 [11]min [12]. [13]) [14]stir [15]until [16]smooth [17].
+
+--- gold_id 394 ---
+text:   Serve with the pan juices spooned over each sandwich.
+tokens: [0]Serve [1]with [2]the [3]pan [4]juices [5]spooned [6]over [7]each [8]sandwich [9].
+
+--- gold_id 395 ---
+text:   Beat eggs with half and half and place in a third dish.
+tokens: [0]Beat [1]eggs [2]with [3]half [4]and [5]half [6]and [7]place [8]in [9]a [10]third [11]dish [12].
+
+--- gold_id 396 ---
+text:   Transfer 1 phyllo round to prepared pan pressing phyllo into pan and allowing sides to extend above rim of pan (cover remaining rounds with kithen towel).
+tokens: [0]Transfer [1]1 [2]phyllo [3]round [4]to [5]prepared [6]pan [7]pressing [8]phyllo [9]into [10]pan [11]and [12]allowing [13]sides [14]to [15]extend [16]above [17]rim [18]of [19]pan [20]( [21]cover [22]remaining [23]rounds [24]with [25]kithen [26]towel [27]) [28].
+
+--- gold_id 397 ---
+text:   Remove from skillet; sprinkle with Parmesan cheese.
+tokens: [0]Remove [1]from [2]skillet [3]; [4]sprinkle [5]with [6]Parmesan [7]cheese [8].
+
+--- gold_id 398 ---
+text:   Serve with rice or naan alongside.
+tokens: [0]Serve [1]with [2]rice [3]or [4]naan [5]alongside [6].
+
+--- gold_id 399 ---
+text:   Cut a lengthwise slit down the center of each tenderloin to within 1/2" of bottom.
+tokens: [0]Cut [1]a [2]lengthwise [3]slit [4]down [5]the [6]center [7]of [8]each [9]tenderloin [10]to [11]within [12]1 [13]/ [14]2 [15]" [16]of [17]bottom [18].

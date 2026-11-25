@@ -1,0 +1,175 @@
+{
+ "gate": "week10_harness_runs_end_to_end_per_model_per_task",
+ "passed": true,
+ "models_requested": [
+  "bert_base",
+  "foodobert_v1",
+  "recipebert",
+  "cookbert"
+ ],
+ "models_tested": [
+  "bert_base",
+  "foodobert_v1",
+  "recipebert",
+  "cookbert"
+ ],
+ "models_skipped": [],
+ "sizes": {
+  "n_silver_sentences": 40,
+  "n_train_recipes": 40,
+  "n_eval_recipes": 20,
+  "n_mlm_docs": 20
+ },
+ "stages": {
+  "bert_base.ner": {
+   "passed": true,
+   "seconds": 23.74,
+   "error": null
+  },
+  "bert_base.cuisine": {
+   "passed": true,
+   "seconds": 103.27,
+   "error": null
+  },
+  "bert_base.mlm": {
+   "passed": true,
+   "seconds": 7.55,
+   "error": null
+  },
+  "foodobert_v1.ner": {
+   "passed": true,
+   "seconds": 14.56,
+   "error": null
+  },
+  "foodobert_v1.cuisine": {
+   "passed": true,
+   "seconds": 11.64,
+   "error": null
+  },
+  "foodobert_v1.mlm": {
+   "passed": true,
+   "seconds": 5.68,
+   "error": null
+  },
+  "recipebert.ner": {
+   "passed": true,
+   "seconds": 16.45,
+   "error": null
+  },
+  "recipebert.cuisine": {
+   "passed": true,
+   "seconds": 13.56,
+   "error": null
+  },
+  "recipebert.mlm": {
+   "passed": true,
+   "seconds": 6.07,
+   "error": null
+  },
+  "cookbert.ner": {
+   "passed": true,
+   "seconds": 15.16,
+   "error": null
+  },
+  "cookbert.cuisine": {
+   "passed": true,
+   "seconds": 11.89,
+   "error": null
+  },
+  "cookbert.mlm": {
+   "passed": true,
+   "seconds": 5.46,
+   "error": null
+  }
+ },
+ "numbers": {
+  "bert_base.ner": {
+   "micro_f1": 0.0007,
+   "macro_f1": 0.0005,
+   "process_f1": 0.0019,
+   "n_train_sentences": 40,
+   "n_gold_eval_sentences": 1000,
+   "wall_clock_seconds": 7.8
+  },
+  "bert_base.cuisine": {
+   "accuracy": 0.25,
+   "macro_f1": 0.05,
+   "n_train_recipes": 40,
+   "n_eval_recipes": 20,
+   "wall_clock_seconds": 11.2
+  },
+  "bert_base.mlm": {
+   "eval_loss": 6.0096,
+   "perplexity": 407.3143,
+   "top1_accuracy": 0.1649,
+   "n_docs": 20,
+   "wall_clock_seconds": 1.6
+  },
+  "foodobert_v1.ner": {
+   "micro_f1": 0.0094,
+   "macro_f1": 0.0065,
+   "process_f1": 0.0261,
+   "n_train_sentences": 40,
+   "n_gold_eval_sentences": 1000,
+   "wall_clock_seconds": 4.3
+  },
+  "foodobert_v1.cuisine": {
+   "accuracy": 0.25,
+   "macro_f1": 0.0568,
+   "n_train_recipes": 40,
+   "n_eval_recipes": 20,
+   "wall_clock_seconds": 8.3
+  },
+  "foodobert_v1.mlm": {
+   "eval_loss": 0.9846,
+   "perplexity": 2.6766,
+   "top1_accuracy": 0.7636,
+   "n_docs": 20,
+   "wall_clock_seconds": 2.1
+  },
+  "recipebert.ner": {
+   "micro_f1": 0.0,
+   "macro_f1": 0.0,
+   "process_f1": 0.0,
+   "n_train_sentences": 40,
+   "n_gold_eval_sentences": 1000,
+   "wall_clock_seconds": 4.7
+  },
+  "recipebert.cuisine": {
+   "accuracy": 0.1,
+   "macro_f1": 0.0263,
+   "n_train_recipes": 40,
+   "n_eval_recipes": 20,
+   "wall_clock_seconds": 9.1
+  },
+  "recipebert.mlm": {
+   "eval_loss": 2.5909,
+   "perplexity": 13.3412,
+   "top1_accuracy": 0.5503,
+   "n_docs": 20,
+   "wall_clock_seconds": 1.8
+  },
+  "cookbert.ner": {
+   "micro_f1": 0.0,
+   "macro_f1": 0.0,
+   "process_f1": 0.0,
+   "n_train_sentences": 40,
+   "n_gold_eval_sentences": 1000,
+   "wall_clock_seconds": 5.2
+  },
+  "cookbert.cuisine": {
+   "accuracy": 0.25,
+   "macro_f1": 0.05,
+   "n_train_recipes": 40,
+   "n_eval_recipes": 20,
+   "wall_clock_seconds": 8.5
+  },
+  "cookbert.mlm": {
+   "eval_loss": 2.893,
+   "perplexity": 18.0482,
+   "top1_accuracy": 0.5085,
+   "n_docs": 20,
+   "wall_clock_seconds": 1.8
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "run": {
+    "mode": "full_corpus_streaming",
+    "rows_processed": 2231142,
+    "full_corpus": true,
+    "chunksize": 100000,
+    "seed": 42,
+    "near_dup_computed": true
+  },
+  "dataset": {
+    "total_recipes": 2231142,
+    "unique_titles": 1290942,
+    "duplicate_title_pct": 49.286,
+    "source_counts": {
+      "Gathered": 1643098,
+      "Recipes1M": 588044
+    },
+    "avg_ingredients_per_recipe": 8.727,
+    "avg_steps_per_recipe": 6.614
+  },
+  "exact_duplicates": {
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "unique_dup_hash_groups": 0,
+    "largest_dup_group": 1,
+    "cross_source_hashes": 0
+  },
+  "near_duplicates": {
+    "lsh_pairs_ge_050": 12349,
+    "computed": true,
+    "scope": "sample_500000"
+  },
+  "ingredient_parsing": {
+    "total_analysed": 19471271,
+    "has_quantity_pct": 92.13,
+    "has_unit_pct": 73.48,
+    "has_state_pct": 28.33,
+    "fully_parsed_pct": 19.43
+  },
+  "process_vocabulary": {
+    "total_terms": 85,
+    "categories": 9,
+    "saved_to": "<PROJECT_ROOT>/data/processed/cooking_process_vocab.csv"
+  },
+  "ner_validation": {
+    "recipes_checked": 2230569,
+    "total_ner_terms": 18921250,
+    "grounded_pct": 99.63,
+    "ungrounded_pct": 0.37,
+    "usable_as_gazetteer": true
+  },
+  "source_comparison": {
+    "Gathered": {
+      "recipes": 1643098,
+      "avg_ingredients": 8.55,
+      "avg_steps": 5.22,
+      "avg_words": 75.8,
+      "avg_ner": 8.32,
+      "unique_titles": 867187
+    },
+    "Recipes1M": {
+      "recipes": 588044,
+      "avg_ingredients": 9.22,
+      "avg_steps": 10.51,
+      "avg_words": 114.0,
+      "avg_ner": 8.92,
+      "unique_titles": 476714
+    }
+  },
+  "splits": {
+    "train": 1786259,
+    "val": 222952,
+    "test": 221931,
+    "unique_hashes": 2231142,
+    "leaking_hashes": 0,
+    "passed": true,
+    "saved_to": "<PROJECT_ROOT>/data/processed/splits.csv"
+  }
+}

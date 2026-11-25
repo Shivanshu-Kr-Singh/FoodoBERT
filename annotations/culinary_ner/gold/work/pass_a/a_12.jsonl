@@ -1,0 +1,50 @@
+{"gold_id": 600, "spans": [[2, 2, "UTENSIL", "container"]], "notes": "turn into = transfer (P2)"}
+{"gold_id": 601, "spans": [[12, 12, "STATE", "whole"], [14, 15, "INGREDIENT", "pork tenderloin"]], "notes": "(2 whole) = uncut tenderloins (S1, S1b)"}
+{"gold_id": 602, "spans": [[0, 0, "PROCESS", "Cook"], [1, 1, "INGREDIENT", "rice"], [9, 9, "INGREDIENT", "salsa"], [14, 14, "INGREDIENT", "water"]], "notes": "substituting = recipe planning, O (P2d)"}
+{"gold_id": 603, "spans": [[0, 0, "PROCESS", "Stir"], [1, 1, "INGREDIENT", "tomatoes"], [3, 3, "INGREDIENT", "broth"], [5, 5, "INGREDIENT", "wine"], [8, 9, "INGREDIENT", "bay leaves"], [11, 12, "UTENSIL", "slow cooker"]]}
+{"gold_id": 604, "spans": [[3, 3, "UTENSIL", "bowl"], [5, 5, "PROCESS", "combine"], [6, 7, "INGREDIENT", "sour cream"], [9, 10, "INGREDIENT", "lemon juice"], [12, 13, "INGREDIENT", "worcestershire sauce"], [15, 15, "INGREDIENT", "paprika"], [17, 18, "INGREDIENT", "celery salt"], [20, 20, "INGREDIENT", "pepper"]]}
+{"gold_id": 605, "spans": [[0, 0, "PROCESS", "Cook"], [3, 3, "UTENSIL", "knife"], [7, 7, "INGREDIENT", "potato"]], "notes": "pierces = doneness test (S9b); potato stays INGREDIENT (I12)"}
+{"gold_id": 606, "spans": [[0, 0, "PROCESS", "Combine"], [1, 1, "INGREDIENT", "butter"], [3, 4, "INGREDIENT", "garlic salt"], [7, 7, "UTENSIL", "dish"]]}
+{"gold_id": 607, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "mushrooms"], [3, 3, "PROCESS", "cook"], [8, 8, "PROCESS", "stirring"], [10, 10, "PROCESS", "shaking"], [11, 11, "UTENSIL", "pan"], [13, 13, "INGREDIENT", "mushrooms"]], "notes": "shaking the pan to toss the food = PROCESS (P18); browned / evaporated = targets (S3, P8); liquid = O (I4)"}
+{"gold_id": 608, "spans": [[0, 0, "PROCESS", "Fill"], [2, 2, "UTENSIL", "cup"], [7, 9, "INGREDIENT", "semi-sweet chocolate chips"]], "notes": "fill a vessel with food = PROCESS (P21); layer of = portion noun (I7d)"}
+{"gold_id": 609, "spans": [[0, 0, "PROCESS", "Scrub"], [1, 1, "INGREDIENT", "beets"], [3, 3, "PROCESS", "pare"], [5, 5, "PROCESS", "cut"]], "notes": "scrub = cleaning food, pare = peel (P1d); quarters = shape target (I7)"}
+{"gold_id": 610, "spans": [[2, 2, "PROCESS", "add"], [4, 4, "INGREDIENT", "garlic"], [6, 6, "INGREDIENT", "peppers"], [8, 8, "INGREDIENT", "onions"], [10, 10, "PROCESS", "cook"], [12, 12, "PROCESS", "stirring"], [17, 17, "INGREDIENT", "peppers"], [19, 19, "INGREDIENT", "onions"], [21, 21, "STATE", "softened"]]}
+{"gold_id": 611, "spans": [[3, 3, "UTENSIL", "rack"], [5, 5, "PROCESS", "cold"]], "notes": "'to cold' = typo for 'to cool' (G7), purpose infinitive (P10b)"}
+{"gold_id": 612, "spans": [[0, 0, "PROCESS", "Add"], [1, 2, "INGREDIENT", "beef stock"], [4, 4, "UTENSIL", "pot"]]}
+{"gold_id": 613, "spans": [[0, 0, "PROCESS", "Toss"], [2, 3, "INGREDIENT", "green pepper"], [5, 5, "INGREDIENT", "garlic"], [7, 7, "PROCESS", "saute"]], "notes": "toss in = add (P18)"}
+{"gold_id": 614, "spans": [[0, 0, "PROCESS", "Add"], [3, 3, "INGREDIENT", "fish"], [6, 6, "PROCESS", "stir"], [14, 14, "INGREDIENT", "spice"], [18, 18, "PROCESS", "add"], [20, 20, "INGREDIENT", "stock"]], "notes": "to get coated = passive result state, O (S9d); spice mixture (I4)"}
+{"gold_id": 615, "spans": [[0, 0, "PROCESS", "Stir"], [2, 2, "INGREDIENT", "almonds"]]}
+{"gold_id": 616, "spans": [[3, 4, "UTENSIL", "mixing bowl"], [6, 6, "PROCESS", "stir"], [11, 11, "INGREDIENT", "buns"]]}
+{"gold_id": 617, "spans": [[6, 6, "INGREDIENT", "chocolate"], [8, 8, "PROCESS", "cool"], [12, 12, "PROCESS", "pipe"], [17, 17, "PROCESS", "refrigerate"]], "notes": "wait for the chocolate to cool = let cool (P10c)"}
+{"gold_id": 618, "spans": [[2, 3, "UTENSIL", "electric mixer"], [5, 5, "PROCESS", "beat"], [7, 8, "INGREDIENT", "egg whites"], [13, 13, "INGREDIENT", "sugar"], [17, 17, "UTENSIL", "bowl"]], "notes": "frothy = target (S3); forming peaks = texture target (I7e)"}
+{"gold_id": 619, "spans": []}
+{"gold_id": 620, "spans": [[1, 1, "INGREDIENT", "biscuits"], [7, 7, "UTENSIL", "oven"], [10, 10, "PROCESS", "brush"], [13, 13, "INGREDIENT", "biscuits"], [15, 16, "INGREDIENT", "garlic butter"]], "notes": "tops of = food part (I7d, I9b); garlic butter mixture (I4); repeating = O (P2)"}
+{"gold_id": 621, "spans": [[0, 0, "PROCESS", "Sprinkle"], [2, 2, "STATE", "crushed"], [3, 4, "INGREDIENT", "Ritz crackers"]]}
+{"gold_id": 622, "spans": [[2, 2, "INGREDIENT", "marinade"], [8, 8, "UTENSIL", "saucepan"], [10, 10, "PROCESS", "boil"]], "notes": "until it reduces = result with the food as subject (P8)"}
+{"gold_id": 623, "spans": [[0, 0, "PROCESS", "Season"], [2, 3, "INGREDIENT", "new potato"], [5, 5, "INGREDIENT", "salt"], [7, 7, "INGREDIENT", "pepper"]], "notes": "new potato = variety (I2, as gold 470)"}
+{"gold_id": 624, "spans": [[0, 0, "PROCESS", "Add"], [2, 2, "INGREDIENT", "tomato"], [4, 4, "INGREDIENT", "epazote"], [6, 6, "INGREDIENT", "marjoram"], [8, 8, "INGREDIENT", "basil"], [13, 13, "INGREDIENT", "green"], [15, 15, "INGREDIENT", "poblano"], [17, 17, "INGREDIENT", "jalapeno"], [20, 21, "INGREDIENT", "serrano chiles"], [23, 23, "PROCESS", "stirring"], [25, 25, "PROCESS", "mix"]], "notes": "elliptical coordination of chiles (G3b); prepared = O (I3)"}
+{"gold_id": 625, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 626, "spans": [[0, 0, "PROCESS", "Bake"], [8, 8, "PROCESS", "freeze"], [11, 12, "UTENSIL", "baking sheet"], [17, 17, "UTENSIL", "bag"], [19, 19, "STATE", "frozen"]], "notes": "storage bag = UTENSIL (U1, U11); once frozen = phase-change state (S2d)"}
+{"gold_id": 627, "spans": [[0, 0, "PROCESS", "Beat"]], "notes": "truncated sentence; pkg = packaging unit (U4)"}
+{"gold_id": 628, "spans": [[0, 0, "PROCESS", "Beat"], [1, 1, "INGREDIENT", "butter"], [7, 8, "UTENSIL", "electric mixer"]]}
+{"gold_id": 629, "spans": [[0, 0, "PROCESS", "Combine"], [1, 1, "INGREDIENT", "chicken"], [3, 5, "INGREDIENT", "pico de gallo"], [7, 7, "INGREDIENT", "corn"], [9, 9, "PROCESS", "spoon"], [11, 12, "INGREDIENT", "cream cheese"]]}
+{"gold_id": 630, "spans": [[1, 1, "PROCESS", "rub"], [2, 3, "INGREDIENT", "olive oil"], [5, 5, "INGREDIENT", "zucchini"], [9, 11, "UTENSIL", "cookie sheet pan"], [15, 16, "UTENSIL", "casserole dish"], [19, 19, "UTENSIL", "cover"]], "notes": "rub oil on food (P14); set = placed (P2); noun cover = lid (U10b)"}
+{"gold_id": 631, "spans": [[2, 2, "UTENSIL", "bowl"]]}
+{"gold_id": 632, "spans": [[0, 0, "PROCESS", "Heat"], [1, 2, "INGREDIENT", "orange juice"], [5, 5, "UTENSIL", "saucepan"], [7, 7, "INGREDIENT", "zest"]]}
+{"gold_id": 633, "spans": [[6, 6, "INGREDIENT", "rice"]], "notes": "make = O (P2); ball of = portion noun (I7d)"}
+{"gold_id": 634, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "salt"], [3, 3, "INGREDIENT", "pepper"], [7, 7, "PROCESS", "garnish"], [9, 9, "INGREDIENT", "lemon"]]}
+{"gold_id": 635, "spans": [[1, 1, "INGREDIENT", "dough"], [4, 4, "INGREDIENT", "buscuits"], [7, 7, "PROCESS", "roll"]], "notes": "separate canned dough into biscuits = portioning like divide, O (P2d); buscuits = typo (G7)"}
+{"gold_id": 636, "spans": [[0, 0, "PROCESS", "Mix"], [5, 5, "PROCESS", "beat"], [8, 8, "UTENSIL", "mixer"], [11, 12, "UTENSIL", "food processor"]]}
+{"gold_id": 637, "spans": [[0, 0, "PROCESS", "Add"], [2, 2, "STATE", "melted"], [3, 3, "INGREDIENT", "butter"], [6, 6, "INGREDIENT", "flour"]]}
+{"gold_id": 638, "spans": [[0, 0, "INGREDIENT", "SALAD"], [2, 2, "PROCESS", "Wash"], [4, 4, "PROCESS", "dry"], [12, 12, "INGREDIENT", "spinach"], [17, 17, "PROCESS", "toss"], [20, 20, "INGREDIENT", "dressing"], [22, 22, "PROCESS", "coat"], [24, 24, "INGREDIENT", "leaf"], [27, 27, "PROCESS", "over-dress"], [29, 29, "INGREDIENT", "salad"]], "notes": "header (G6c); leaf = the edible greens (I7c); over-dress = over- compound of dress (P16b)"}
+{"gold_id": 639, "spans": []}
+{"gold_id": 640, "spans": [[0, 0, "PROCESS", "Whisk"], [2, 2, "INGREDIENT", "oil"], [4, 5, "INGREDIENT", "lime juice"], [7, 7, "INGREDIENT", "garlic"], [11, 11, "INGREDIENT", "dressing"]]}
+{"gold_id": 641, "spans": [[0, 0, "PROCESS", "Drain"], [2, 3, "UTENSIL", "paper towels"]], "notes": "keep warm = holding temperature (S9)"}
+{"gold_id": 642, "spans": [[10, 10, "PROCESS", "fluff"], [12, 12, "INGREDIENT", "rice"]], "notes": "fluff rice = light mixing technique (P1d); covered = O (S9)"}
+{"gold_id": 643, "spans": [[4, 4, "UTENSIL", "refrigerator"], [6, 6, "PROCESS", "chill"]]}
+{"gold_id": 644, "spans": [[2, 2, "UTENSIL", "pot"], [4, 5, "STATE", "lightly salted"], [6, 6, "INGREDIENT", "water"]]}
+{"gold_id": 645, "spans": [[3, 3, "UTENSIL", "refrigerator"]], "notes": "leftovers = anaphoric reference (I4e)"}
+{"gold_id": 646, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "shrimp"]]}
+{"gold_id": 647, "spans": [[0, 0, "PROCESS", "Cool"], [5, 5, "PROCESS", "skim"]], "notes": "film on top = like scum (I9e)"}
+{"gold_id": 648, "spans": [[0, 0, "PROCESS", "Cover"], [1, 1, "INGREDIENT", "mushrooms"], [3, 4, "INGREDIENT", "cheese slices"], [6, 6, "PROCESS", "top"], [9, 9, "INGREDIENT", "mushrooms"]], "notes": "cover with a food (P9)"}
+{"gold_id": 649, "spans": [[0, 0, "PROCESS", "Preheat"], [1, 1, "UTENSIL", "oven"]]}

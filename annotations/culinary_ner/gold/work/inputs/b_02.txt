@@ -1,0 +1,202 @@
+# Batch b_02: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 146 ---
+text:   Bake at 425° for 25 minutes.
+tokens: [0]Bake [1]at [2]425 [3]° [4]for [5]25 [6]minutes [7].
+
+--- gold_id 47 ---
+text:   Grease 9 x 13-inch pan lightly.
+tokens: [0]Grease [1]9 [2]x [3]13-inch [4]pan [5]lightly [6].
+
+--- gold_id 143 ---
+text:   Grease rectangular pan with butter.
+tokens: [0]Grease [1]rectangular [2]pan [3]with [4]butter [5].
+
+--- gold_id 81 ---
+text:   Mix all ingredients until well blended.
+tokens: [0]Mix [1]all [2]ingredients [3]until [4]well [5]blended [6].
+
+--- gold_id 112 ---
+text:   Mix in baking dish and spread.
+tokens: [0]Mix [1]in [2]baking [3]dish [4]and [5]spread [6].
+
+--- gold_id 125 ---
+text:   Cover with cracker crumbs.
+tokens: [0]Cover [1]with [2]cracker [3]crumbs [4].
+
+--- gold_id 13 ---
+text:   Bake at 350° for 30 minutes or until brown.
+tokens: [0]Bake [1]at [2]350 [3]° [4]for [5]30 [6]minutes [7]or [8]until [9]brown [10].
+
+--- gold_id 132 ---
+text:   Transfer squares to generously buttered baking sheet, placing squares at least 2-inches apart.
+tokens: [0]Transfer [1]squares [2]to [3]generously [4]buttered [5]baking [6]sheet [7], [8]placing [9]squares [10]at [11]least [12]2-inches [13]apart [14].
+
+--- gold_id 87 ---
+text:   Arrange beef on bottom of baking dish.
+tokens: [0]Arrange [1]beef [2]on [3]bottom [4]of [5]baking [6]dish [7].
+
+--- gold_id 104 ---
+text:   Pour into prepared pastry shell.
+tokens: [0]Pour [1]into [2]prepared [3]pastry [4]shell [5].
+
+--- gold_id 120 ---
+text:   Blend chocolate and water; add 5 dry ingredients.
+tokens: [0]Blend [1]chocolate [2]and [3]water [4]; [5]add [6]5 [7]dry [8]ingredients [9].
+
+--- gold_id 39 ---
+text:   Sprinkle roast with salt, pepper and cinnamon.
+tokens: [0]Sprinkle [1]roast [2]with [3]salt [4], [5]pepper [6]and [7]cinnamon [8].
+
+--- gold_id 126 ---
+text:   Tear chicken into thin pieces.
+tokens: [0]Tear [1]chicken [2]into [3]thin [4]pieces [5].
+
+--- gold_id 127 ---
+text:   Add 1/2 to 3/4 mixture.
+tokens: [0]Add [1]1 [2]/ [3]2 [4]to [5]3 [6]/ [7]4 [8]mixture [9].
+
+--- gold_id 69 ---
+text:   Bake 55 minutes at 300°.
+tokens: [0]Bake [1]55 [2]minutes [3]at [4]300 [5]° [6].
+
+--- gold_id 145 ---
+text:   Cool 3 to 5 minutes, then invert onto plate, using spatula to remove edge and around cone.
+tokens: [0]Cool [1]3 [2]to [3]5 [4]minutes [5], [6]then [7]invert [8]onto [9]plate [10], [11]using [12]spatula [13]to [14]remove [15]edge [16]and [17]around [18]cone [19].
+
+--- gold_id 53 ---
+text:   Blend all filling ingredients.
+tokens: [0]Blend [1]all [2]filling [3]ingredients [4].
+
+--- gold_id 37 ---
+text:   Spread cool whip on top.
+tokens: [0]Spread [1]cool [2]whip [3]on [4]top [5].
+
+--- gold_id 134 ---
+text:   Mix together Worcestershire sauce, soy sauce, garlic salt, pepper, onion salt and liquid smoke.
+tokens: [0]Mix [1]together [2]Worcestershire [3]sauce [4], [5]soy [6]sauce [7], [8]garlic [9]salt [10], [11]pepper [12], [13]onion [14]salt [15]and [16]liquid [17]smoke [18].
+
+--- gold_id 109 ---
+text:   Mix cake mix, margarine
+tokens: [0]Mix [1]cake [2]mix [3], [4]margarine
+
+--- gold_id 71 ---
+text:   Mix to coat well.
+tokens: [0]Mix [1]to [2]coat [3]well [4].
+
+--- gold_id 5 ---
+text:   Sprinkle lightly with more cheese.
+tokens: [0]Sprinkle [1]lightly [2]with [3]more [4]cheese [5].
+
+--- gold_id 28 ---
+text:   Place turkey in bottom of ungreased 9 x 13-inch casserole.
+tokens: [0]Place [1]turkey [2]in [3]bottom [4]of [5]ungreased [6]9 [7]x [8]13-inch [9]casserole [10].
+
+--- gold_id 6 ---
+text:   She could not read or write, so it was difficult to get a recipe from her.
+tokens: [0]She [1]could [2]not [3]read [4]or [5]write [6], [7]so [8]it [9]was [10]difficult [11]to [12]get [13]a [14]recipe [15]from [16]her [17].
+
+--- gold_id 50 ---
+text:   Stir every 10 minutes to form course crumbs - cool - divide in half.
+tokens: [0]Stir [1]every [2]10 [3]minutes [4]to [5]form [6]course [7]crumbs [8]- [9]cool [10]- [11]divide [12]in [13]half [14].
+
+--- gold_id 74 ---
+text:   Pour into pie shell.
+tokens: [0]Pour [1]into [2]pie [3]shell [4].
+
+--- gold_id 73 ---
+text:   Spoon into 2 greased and floured 9 x 5 x 3-inch loaf pans.
+tokens: [0]Spoon [1]into [2]2 [3]greased [4]and [5]floured [6]9 [7]x [8]5 [9]x [10]3-inch [11]loaf [12]pans [13].
+
+--- gold_id 130 ---
+text:   Set aside.
+tokens: [0]Set [1]aside [2].
+
+--- gold_id 57 ---
+text:   The longer you soak them, the better, but at least 15 minutes before frying.
+tokens: [0]The [1]longer [2]you [3]soak [4]them [5], [6]the [7]better [8], [9]but [10]at [11]least [12]15 [13]minutes [14]before [15]frying [16].
+
+--- gold_id 31 ---
+text:   Chill until firm.
+tokens: [0]Chill [1]until [2]firm [3].
+
+--- gold_id 15 ---
+text:   Stir in tomato sauce, Italian seasoning and Tabasco.
+tokens: [0]Stir [1]in [2]tomato [3]sauce [4], [5]Italian [6]seasoning [7]and [8]Tabasco [9].
+
+--- gold_id 108 ---
+text:   Lightly grease a 10-inch pie plate.
+tokens: [0]Lightly [1]grease [2]a [3]10-inch [4]pie [5]plate [6].
+
+--- gold_id 23 ---
+text:   Add eggs and vanilla.
+tokens: [0]Add [1]eggs [2]and [3]vanilla [4].
+
+--- gold_id 61 ---
+text:   In a bowl, beat together eggs, cream, milk, mustard, salt and pepper.
+tokens: [0]In [1]a [2]bowl [3], [4]beat [5]together [6]eggs [7], [8]cream [9], [10]milk [11], [12]mustard [13], [14]salt [15]and [16]pepper [17].
+
+--- gold_id 17 ---
+text:   Will store in refrigerator for 3 to 4 days.
+tokens: [0]Will [1]store [2]in [3]refrigerator [4]for [5]3 [6]to [7]4 [8]days [9].
+
+--- gold_id 107 ---
+text:   Combine cooled scalded milk and beaten eggs.
+tokens: [0]Combine [1]cooled [2]scalded [3]milk [4]and [5]beaten [6]eggs [7].
+
+--- gold_id 111 ---
+text:   Cook until transparent.
+tokens: [0]Cook [1]until [2]transparent [3].
+
+--- gold_id 22 ---
+text:   Keep the surface lightly dusted with flour if the dough is too sticky to handle.
+tokens: [0]Keep [1]the [2]surface [3]lightly [4]dusted [5]with [6]flour [7]if [8]the [9]dough [10]is [11]too [12]sticky [13]to [14]handle [15].
+
+--- gold_id 9 ---
+text:   Sprinkle with lettuce, black olives and cheese.
+tokens: [0]Sprinkle [1]with [2]lettuce [3], [4]black [5]olives [6]and [7]cheese [8].
+
+--- gold_id 54 ---
+text:   pieces are tender and well browned.
+tokens: [0]pieces [1]are [2]tender [3]and [4]well [5]browned [6].
+
+--- gold_id 129 ---
+text:   Dip balls into chocolate with toothpick and place on wax paper or cookie sheet until dry.
+tokens: [0]Dip [1]balls [2]into [3]chocolate [4]with [5]toothpick [6]and [7]place [8]on [9]wax [10]paper [11]or [12]cookie [13]sheet [14]until [15]dry [16].
+
+--- gold_id 14 ---
+text:   Add to other ingredients and stir well.
+tokens: [0]Add [1]to [2]other [3]ingredients [4]and [5]stir [6]well [7].
+
+--- gold_id 93 ---
+text:   Add 1/2 cup butter and 1 small onion to the potatoes.
+tokens: [0]Add [1]1 [2]/ [3]2 [4]cup [5]butter [6]and [7]1 [8]small [9]onion [10]to [11]the [12]potatoes [13].
+
+--- gold_id 24 ---
+text:   Boil sugar and water and pour over jello.
+tokens: [0]Boil [1]sugar [2]and [3]water [4]and [5]pour [6]over [7]jello [8].
+
+--- gold_id 137 ---
+text:   Heat broth and water.
+tokens: [0]Heat [1]broth [2]and [3]water [4].
+
+--- gold_id 18 ---
+text:   While hot, cover with milk chocolate pieces and allow to melt before icing.
+tokens: [0]While [1]hot [2], [3]cover [4]with [5]milk [6]chocolate [7]pieces [8]and [9]allow [10]to [11]melt [12]before [13]icing [14].
+
+--- gold_id 12 ---
+text:   Mix all ingredients well.
+tokens: [0]Mix [1]all [2]ingredients [3]well [4].
+
+--- gold_id 101 ---
+text:   Lift out with pancake turner.
+tokens: [0]Lift [1]out [2]with [3]pancake [4]turner [5].
+
+--- gold_id 38 ---
+text:   Cream butter and sugar until fluffy.
+tokens: [0]Cream [1]butter [2]and [3]sugar [4]until [5]fluffy [6].
+
+--- gold_id 82 ---
+text:   Make pie mix as directed.
+tokens: [0]Make [1]pie [2]mix [3]as [4]directed [5].

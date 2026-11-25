@@ -1,0 +1,161 @@
+{
+ "all_labels": {
+  "per_label": {
+   "INGREDIENT": {
+    "precision": 0.8887,
+    "recall": 0.4602,
+    "f1": 0.6064,
+    "tp": 631,
+    "fp": 79,
+    "fn": 740,
+    "support": 1371
+   },
+   "PROCESS": {
+    "precision": 0.6055,
+    "recall": 0.5223,
+    "f1": 0.5608,
+    "tp": 551,
+    "fp": 359,
+    "fn": 504,
+    "support": 1055
+   },
+   "STATE": {
+    "precision": 0.4273,
+    "recall": 0.4087,
+    "f1": 0.4178,
+    "tp": 47,
+    "fp": 63,
+    "fn": 68,
+    "support": 115
+   },
+   "UTENSIL": {
+    "precision": 0.8708,
+    "recall": 0.6738,
+    "f1": 0.7597,
+    "tp": 283,
+    "fp": 42,
+    "fn": 137,
+    "support": 420
+   },
+   "CUISINE": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "support": 0
+   }
+  },
+  "micro": {
+   "precision": 0.7358,
+   "recall": 0.5106,
+   "f1": 0.6029,
+   "tp": 1512,
+   "fp": 543,
+   "fn": 1449,
+   "support": 2961
+  },
+  "macro": {
+   "precision": 0.6981,
+   "recall": 0.5162,
+   "f1": 0.5862,
+   "labels": [
+    "INGREDIENT",
+    "PROCESS",
+    "STATE",
+    "UTENSIL"
+   ]
+  },
+  "n_sentences": 1000
+ },
+ "silver_labels": {
+  "per_label": {
+   "INGREDIENT": {
+    "precision": 0.8887,
+    "recall": 0.4602,
+    "f1": 0.6064,
+    "tp": 631,
+    "fp": 79,
+    "fn": 740,
+    "support": 1371
+   },
+   "PROCESS": {
+    "precision": 0.6055,
+    "recall": 0.5223,
+    "f1": 0.5608,
+    "tp": 551,
+    "fp": 359,
+    "fn": 504,
+    "support": 1055
+   },
+   "STATE": {
+    "precision": 0.4273,
+    "recall": 0.4087,
+    "f1": 0.4178,
+    "tp": 47,
+    "fp": 63,
+    "fn": 68,
+    "support": 115
+   },
+   "UTENSIL": {
+    "precision": 0.8708,
+    "recall": 0.6738,
+    "f1": 0.7597,
+    "tp": 283,
+    "fp": 42,
+    "fn": 137,
+    "support": 420
+   }
+  },
+  "micro": {
+   "precision": 0.7358,
+   "recall": 0.5106,
+   "f1": 0.6029,
+   "tp": 1512,
+   "fp": 543,
+   "fn": 1449,
+   "support": 2961
+  },
+  "macro": {
+   "precision": 0.6981,
+   "recall": 0.5162,
+   "f1": 0.5862,
+   "labels": [
+    "INGREDIENT",
+    "PROCESS",
+    "STATE",
+    "UTENSIL"
+   ]
+  },
+  "n_sentences": 1000
+ },
+ "token_accuracy": 0.8348,
+ "silver_label_distribution": {
+  "INGREDIENT": {
+   "spans": 710,
+   "sentences": 414,
+   "tokens": 864
+  },
+  "PROCESS": {
+   "spans": 910,
+   "sentences": 659,
+   "tokens": 951
+  },
+  "STATE": {
+   "spans": 110,
+   "sentences": 100,
+   "tokens": 117
+  },
+  "UTENSIL": {
+   "spans": 325,
+   "sentences": 276,
+   "tokens": 392
+  },
+  "CUISINE": {
+   "spans": 0,
+   "sentences": 0,
+   "tokens": 0
+  }
+ }
+}

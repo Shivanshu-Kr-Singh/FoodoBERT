@@ -1,0 +1,202 @@
+# Batch a_19: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 950 ---
+text:   Refrigerate for at least 1 hour before serving.
+tokens: [0]Refrigerate [1]for [2]at [3]least [4]1 [5]hour [6]before [7]serving [8].
+
+--- gold_id 951 ---
+text:   Arrange chicken on the baking pan, and coat with the butter mixture, reserving some of the mixture for basting.
+tokens: [0]Arrange [1]chicken [2]on [3]the [4]baking [5]pan [6], [7]and [8]coat [9]with [10]the [11]butter [12]mixture [13], [14]reserving [15]some [16]of [17]the [18]mixture [19]for [20]basting [21].
+
+--- gold_id 952 ---
+text:   Set aside to cool completely, and then break up into pieces.
+tokens: [0]Set [1]aside [2]to [3]cool [4]completely [5], [6]and [7]then [8]break [9]up [10]into [11]pieces [12].
+
+--- gold_id 953 ---
+text:   Using your hands, pat the dough into a 1/2-inch thick disk about 8 inches in diameter.
+tokens: [0]Using [1]your [2]hands [3], [4]pat [5]the [6]dough [7]into [8]a [9]1 [10]/ [11]2-inch [12]thick [13]disk [14]about [15]8 [16]inches [17]in [18]diameter [19].
+
+--- gold_id 954 ---
+text:   If you cant find this stuff, use 1 1/4 cups of rolled oats, and 1/4 cup each of wheat bran, oat bran and flax seed.
+tokens: [0]If [1]you [2]cant [3]find [4]this [5]stuff [6], [7]use [8]1 [9]1 [10]/ [11]4 [12]cups [13]of [14]rolled [15]oats [16], [17]and [18]1 [19]/ [20]4 [21]cup [22]each [23]of [24]wheat [25]bran [26], [27]oat [28]bran [29]and [30]flax [31]seed [32].
+
+--- gold_id 955 ---
+text:   Wash roast and dry with paper towels.
+tokens: [0]Wash [1]roast [2]and [3]dry [4]with [5]paper [6]towels [7].
+
+--- gold_id 956 ---
+text:   Cook until the onions begin to brown, about 10 to 15 minutes.
+tokens: [0]Cook [1]until [2]the [3]onions [4]begin [5]to [6]brown [7], [8]about [9]10 [10]to [11]15 [12]minutes [13].
+
+--- gold_id 957 ---
+text:   In a small mixing bowl, combine cream cheese, mayonnaise, garlic powder and dry Ranch dressing mix.
+tokens: [0]In [1]a [2]small [3]mixing [4]bowl [5], [6]combine [7]cream [8]cheese [9], [10]mayonnaise [11], [12]garlic [13]powder [14]and [15]dry [16]Ranch [17]dressing [18]mix [19].
+
+--- gold_id 958 ---
+text:   Add the egg yolk, mixing well.
+tokens: [0]Add [1]the [2]egg [3]yolk [4], [5]mixing [6]well [7].
+
+--- gold_id 959 ---
+text:   If it comes out clean -- done.
+tokens: [0]If [1]it [2]comes [3]out [4]clean [5]- [6]- [7]done [8].
+
+--- gold_id 960 ---
+text:   Heat oil in a large frying pan.
+tokens: [0]Heat [1]oil [2]in [3]a [4]large [5]frying [6]pan [7].
+
+--- gold_id 961 ---
+text:   Add the sugar snaps, baby peas and parsley to the blender and puree until smooth, adding a few tablespoons of the broth to loosen the mixture.
+tokens: [0]Add [1]the [2]sugar [3]snaps [4], [5]baby [6]peas [7]and [8]parsley [9]to [10]the [11]blender [12]and [13]puree [14]until [15]smooth [16], [17]adding [18]a [19]few [20]tablespoons [21]of [22]the [23]broth [24]to [25]loosen [26]the [27]mixture [28].
+
+--- gold_id 962 ---
+text:   Scatter the corn on top of the potatoes, followed by the fennel and avocado slices, lightly seasoning each layer with salt and pepper.
+tokens: [0]Scatter [1]the [2]corn [3]on [4]top [5]of [6]the [7]potatoes [8], [9]followed [10]by [11]the [12]fennel [13]and [14]avocado [15]slices [16], [17]lightly [18]seasoning [19]each [20]layer [21]with [22]salt [23]and [24]pepper [25].
+
+--- gold_id 963 ---
+text:   Drain on towels.
+tokens: [0]Drain [1]on [2]towels [3].
+
+--- gold_id 964 ---
+text:   When oil begins to heat, add garlic, ginger, and black beans.
+tokens: [0]When [1]oil [2]begins [3]to [4]heat [5], [6]add [7]garlic [8], [9]ginger [10], [11]and [12]black [13]beans [14].
+
+--- gold_id 965 ---
+text:   Stir in chicken and liquid removed peas.
+tokens: [0]Stir [1]in [2]chicken [3]and [4]liquid [5]removed [6]peas [7].
+
+--- gold_id 966 ---
+text:   Discard the bones and return the meat to the casserole.
+tokens: [0]Discard [1]the [2]bones [3]and [4]return [5]the [6]meat [7]to [8]the [9]casserole [10].
+
+--- gold_id 967 ---
+text:   Wrap jalapeno with half of bacon slice.
+tokens: [0]Wrap [1]jalapeno [2]with [3]half [4]of [5]bacon [6]slice [7].
+
+--- gold_id 968 ---
+text:   Place the flours, sugar, baking powder and soda, salt and cinnamon in a small bowl.
+tokens: [0]Place [1]the [2]flours [3], [4]sugar [5], [6]baking [7]powder [8]and [9]soda [10], [11]salt [12]and [13]cinnamon [14]in [15]a [16]small [17]bowl [18].
+
+--- gold_id 969 ---
+text:   Set your dumpling wrappers on a work surface.
+tokens: [0]Set [1]your [2]dumpling [3]wrappers [4]on [5]a [6]work [7]surface [8].
+
+--- gold_id 970 ---
+text:   10 minutes until tender.
+tokens: [0]10 [1]minutes [2]until [3]tender [4].
+
+--- gold_id 971 ---
+text:   Add the butter, 1/4 cup Parmesan cheese and shredded basil and toss to blend.
+tokens: [0]Add [1]the [2]butter [3], [4]1 [5]/ [6]4 [7]cup [8]Parmesan [9]cheese [10]and [11]shredded [12]basil [13]and [14]toss [15]to [16]blend [17].
+
+--- gold_id 972 ---
+text:   Bake until the tenders are firm to the touch, about 30 minutes.
+tokens: [0]Bake [1]until [2]the [3]tenders [4]are [5]firm [6]to [7]the [8]touch [9], [10]about [11]30 [12]minutes [13].
+
+--- gold_id 973 ---
+text:   Put in a serving dish and it's done.
+tokens: [0]Put [1]in [2]a [3]serving [4]dish [5]and [6]it's [7]done [8].
+
+--- gold_id 974 ---
+text:   Sprinkle with chives.
+tokens: [0]Sprinkle [1]with [2]chives [3].
+
+--- gold_id 975 ---
+text:   Add the flour and mix well with a wooden spoon until the dough comes away from the sides of the bowl.
+tokens: [0]Add [1]the [2]flour [3]and [4]mix [5]well [6]with [7]a [8]wooden [9]spoon [10]until [11]the [12]dough [13]comes [14]away [15]from [16]the [17]sides [18]of [19]the [20]bowl [21].
+
+--- gold_id 976 ---
+text:   Pulse to coarse paste.
+tokens: [0]Pulse [1]to [2]coarse [3]paste [4].
+
+--- gold_id 977 ---
+text:   Heat oil (1/4 inch) in large, heavy skillet.
+tokens: [0]Heat [1]oil [2]( [3]1 [4]/ [5]4 [6]inch [7]) [8]in [9]large [10], [11]heavy [12]skillet [13].
+
+--- gold_id 978 ---
+text:   Cook on roast (70%) for 2 to 3 minutes, or until mixture begins to boil.
+tokens: [0]Cook [1]on [2]roast [3]( [4]70 [5]% [6]) [7]for [8]2 [9]to [10]3 [11]minutes [12], [13]or [14]until [15]mixture [16]begins [17]to [18]boil [19].
+
+--- gold_id 979 ---
+text:   LEMON CURD:.
+tokens: [0]LEMON [1]CURD [2]: [3].
+
+--- gold_id 980 ---
+text:   Sprinkle flour over the top and stir lightly for 1 minute.
+tokens: [0]Sprinkle [1]flour [2]over [3]the [4]top [5]and [6]stir [7]lightly [8]for [9]1 [10]minute [11].
+
+--- gold_id 981 ---
+text:   Finally, top each loaf with 1/2 of a strip of bacon.
+tokens: [0]Finally [1], [2]top [3]each [4]loaf [5]with [6]1 [7]/ [8]2 [9]of [10]a [11]strip [12]of [13]bacon [14].
+
+--- gold_id 982 ---
+text:   Blend- If does not blend correctly add in some more juice.
+tokens: [0]Blend- [1]If [2]does [3]not [4]blend [5]correctly [6]add [7]in [8]some [9]more [10]juice [11].
+
+--- gold_id 983 ---
+text:   Stir in the tomatoes (incl.
+tokens: [0]Stir [1]in [2]the [3]tomatoes [4]( [5]incl [6].
+
+--- gold_id 984 ---
+text:   It is made of silicone resists heat up to of 300C.
+tokens: [0]It [1]is [2]made [3]of [4]silicone [5]resists [6]heat [7]up [8]to [9]of [10]300C [11].
+
+--- gold_id 985 ---
+text:   Rinse the cod again and place in a saucepan.
+tokens: [0]Rinse [1]the [2]cod [3]again [4]and [5]place [6]in [7]a [8]saucepan [9].
+
+--- gold_id 986 ---
+text:   Remove the bowl from the pan of water and stir the chocolate until smooth.
+tokens: [0]Remove [1]the [2]bowl [3]from [4]the [5]pan [6]of [7]water [8]and [9]stir [10]the [11]chocolate [12]until [13]smooth [14].
+
+--- gold_id 987 ---
+text:   Heat the oil in a large pot or dutch oven; over high heat fry the onions and green peppers for a few minutes, stirring constantly; stir in the minced garlic and fry for a minute longer; add the spices and salt and mix well.
+tokens: [0]Heat [1]the [2]oil [3]in [4]a [5]large [6]pot [7]or [8]dutch [9]oven [10]; [11]over [12]high [13]heat [14]fry [15]the [16]onions [17]and [18]green [19]peppers [20]for [21]a [22]few [23]minutes [24], [25]stirring [26]constantly [27]; [28]stir [29]in [30]the [31]minced [32]garlic [33]and [34]fry [35]for [36]a [37]minute [38]longer [39]; [40]add [41]the [42]spices [43]and [44]salt [45]and [46]mix [47]well [48].
+
+--- gold_id 988 ---
+text:   When tender, put in the coarsely ground masala and give it one boil.
+tokens: [0]When [1]tender [2], [3]put [4]in [5]the [6]coarsely [7]ground [8]masala [9]and [10]give [11]it [12]one [13]boil [14].
+
+--- gold_id 989 ---
+text:   Cut the ropes into 1-inch lengths and transfer the gnocchi to a lightly floured baking sheet.
+tokens: [0]Cut [1]the [2]ropes [3]into [4]1-inch [5]lengths [6]and [7]transfer [8]the [9]gnocchi [10]to [11]a [12]lightly [13]floured [14]baking [15]sheet [16].
+
+--- gold_id 990 ---
+text:   Gather scraps into a round and stamp out more rounds.
+tokens: [0]Gather [1]scraps [2]into [3]a [4]round [5]and [6]stamp [7]out [8]more [9]rounds [10].
+
+--- gold_id 991 ---
+text:   Meanwhile, in a bowl, whisk the egg yolks with the granulated sugar until thick and pale.
+tokens: [0]Meanwhile [1], [2]in [3]a [4]bowl [5], [6]whisk [7]the [8]egg [9]yolks [10]with [11]the [12]granulated [13]sugar [14]until [15]thick [16]and [17]pale [18].
+
+--- gold_id 992 ---
+text:   Add the jalapeno, cilantro stems, garlic, chili powder, Southwest Essence, cumin, oregano, and 1 1/2 teaspoons of the salt and cook, stirring, until fragrant, about 2 minutes.
+tokens: [0]Add [1]the [2]jalapeno [3], [4]cilantro [5]stems [6], [7]garlic [8], [9]chili [10]powder [11], [12]Southwest [13]Essence [14], [15]cumin [16], [17]oregano [18], [19]and [20]1 [21]1 [22]/ [23]2 [24]teaspoons [25]of [26]the [27]salt [28]and [29]cook [30], [31]stirring [32], [33]until [34]fragrant [35], [36]about [37]2 [38]minutes [39].
+
+--- gold_id 993 ---
+text:   Add cream(may need to add additional cream--some flours have more gluten than others.
+tokens: [0]Add [1]cream [2]( [3]may [4]need [5]to [6]add [7]additional [8]cream--some [9]flours [10]have [11]more [12]gluten [13]than [14]others [15].
+
+--- gold_id 994 ---
+text:   In a large saucepan, add the celery root and turnips and just enough cold water to cover; bring to a boil.
+tokens: [0]In [1]a [2]large [3]saucepan [4], [5]add [6]the [7]celery [8]root [9]and [10]turnips [11]and [12]just [13]enough [14]cold [15]water [16]to [17]cover [18]; [19]bring [20]to [21]a [22]boil [23].
+
+--- gold_id 995 ---
+text:   This could take up to 2 hours.
+tokens: [0]This [1]could [2]take [3]up [4]to [5]2 [6]hours [7].
+
+--- gold_id 996 ---
+text:   This has a"watery" consistency.
+tokens: [0]This [1]has [2]a [3]" [4]watery [5]" [6]consistency [7].
+
+--- gold_id 997 ---
+text:   Combine the flour, baking powder, and salt.
+tokens: [0]Combine [1]the [2]flour [3], [4]baking [5]powder [6], [7]and [8]salt [9].
+
+--- gold_id 998 ---
+text:   Be careful with the salt as the soy sauce is already salty enough.
+tokens: [0]Be [1]careful [2]with [3]the [4]salt [5]as [6]the [7]soy [8]sauce [9]is [10]already [11]salty [12]enough [13].
+
+--- gold_id 999 ---
+text:   Meanwhile, prepare the glaze: Stir together the corn syrup and water.
+tokens: [0]Meanwhile [1], [2]prepare [3]the [4]glaze [5]: [6]Stir [7]together [8]the [9]corn [10]syrup [11]and [12]water [13].

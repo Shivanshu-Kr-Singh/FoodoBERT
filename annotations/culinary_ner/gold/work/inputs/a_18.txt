@@ -1,0 +1,202 @@
+# Batch a_18: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 900 ---
+text:   When the pan is warm, ladle about 1 1/2 tablespoons of batter into the pan for each pancake.
+tokens: [0]When [1]the [2]pan [3]is [4]warm [5], [6]ladle [7]about [8]1 [9]1 [10]/ [11]2 [12]tablespoons [13]of [14]batter [15]into [16]the [17]pan [18]for [19]each [20]pancake [21].
+
+--- gold_id 901 ---
+text:   In a heavy 5 or 6 Qt Dutch Oven, fry the bacon over medium heat. then remove and allow to cool and dry on some paper towels.
+tokens: [0]In [1]a [2]heavy [3]5 [4]or [5]6 [6]Qt [7]Dutch [8]Oven [9], [10]fry [11]the [12]bacon [13]over [14]medium [15]heat [16]. [17]then [18]remove [19]and [20]allow [21]to [22]cool [23]and [24]dry [25]on [26]some [27]paper [28]towels [29].
+
+--- gold_id 902 ---
+text:   fold in the carrots.
+tokens: [0]fold [1]in [2]the [3]carrots [4].
+
+--- gold_id 903 ---
+text:   Mix ingredients in a large bowl.
+tokens: [0]Mix [1]ingredients [2]in [3]a [4]large [5]bowl [6].
+
+--- gold_id 904 ---
+text:   Flip zucchini circles over, and return to the oven for about 10 more minutes, or until outsides are crispy and zucchini is cooked through.
+tokens: [0]Flip [1]zucchini [2]circles [3]over [4], [5]and [6]return [7]to [8]the [9]oven [10]for [11]about [12]10 [13]more [14]minutes [15], [16]or [17]until [18]outsides [19]are [20]crispy [21]and [22]zucchini [23]is [24]cooked [25]through [26].
+
+--- gold_id 905 ---
+text:   Once the mixture reaches 240° F, remove it from the heat, and immediately stir in the flour and black food gel.
+tokens: [0]Once [1]the [2]mixture [3]reaches [4]240 [5]° [6]F [7], [8]remove [9]it [10]from [11]the [12]heat [13], [14]and [15]immediately [16]stir [17]in [18]the [19]flour [20]and [21]black [22]food [23]gel [24].
+
+--- gold_id 906 ---
+text:   Boil the carrot for 10 min until soft but still have some bite to it.
+tokens: [0]Boil [1]the [2]carrot [3]for [4]10 [5]min [6]until [7]soft [8]but [9]still [10]have [11]some [12]bite [13]to [14]it [15].
+
+--- gold_id 907 ---
+text:   Let "Season" for at least 3 hours, if possible, to allow flavors to mellow.
+tokens: [0]Let [1]" [2]Season [3]" [4]for [5]at [6]least [7]3 [8]hours [9], [10]if [11]possible [12], [13]to [14]allow [15]flavors [16]to [17]mellow [18].
+
+--- gold_id 908 ---
+text:   Using a toothpick, dab a dot of vanilla frosting on the candy piece to define the eye.
+tokens: [0]Using [1]a [2]toothpick [3], [4]dab [5]a [6]dot [7]of [8]vanilla [9]frosting [10]on [11]the [12]candy [13]piece [14]to [15]define [16]the [17]eye [18].
+
+--- gold_id 909 ---
+text:   Whisk together all ingredients until blended.
+tokens: [0]Whisk [1]together [2]all [3]ingredients [4]until [5]blended [6].
+
+--- gold_id 910 ---
+text:   MyRecipes is working with
+tokens: [0]MyRecipes [1]is [2]working [3]with
+
+--- gold_id 911 ---
+text:   Bring to a boil, reduce heat, and cook, uncovered, 1 hour or until tender.
+tokens: [0]Bring [1]to [2]a [3]boil [4], [5]reduce [6]heat [7], [8]and [9]cook [10], [11]uncovered [12], [13]1 [14]hour [15]or [16]until [17]tender [18].
+
+--- gold_id 912 ---
+text:   Store cookies in an airtight container for up to 3 days.
+tokens: [0]Store [1]cookies [2]in [3]an [4]airtight [5]container [6]for [7]up [8]to [9]3 [10]days [11].
+
+--- gold_id 913 ---
+text:   Note: You'll want to ask your local butcher to french the racks of lamb for you, trimming them down to clean bones and small succulent eyes of meat that will be easy to cut apart after roasting.
+tokens: [0]Note [1]: [2]You'll [3]want [4]to [5]ask [6]your [7]local [8]butcher [9]to [10]french [11]the [12]racks [13]of [14]lamb [15]for [16]you [17], [18]trimming [19]them [20]down [21]to [22]clean [23]bones [24]and [25]small [26]succulent [27]eyes [28]of [29]meat [30]that [31]will [32]be [33]easy [34]to [35]cut [36]apart [37]after [38]roasting [39].
+
+--- gold_id 914 ---
+text:   Heat oil in a large saucepan over medium-high heat.
+tokens: [0]Heat [1]oil [2]in [3]a [4]large [5]saucepan [6]over [7]medium-high [8]heat [9].
+
+--- gold_id 915 ---
+text:   Sprinkle with thyme and pepper.
+tokens: [0]Sprinkle [1]with [2]thyme [3]and [4]pepper [5].
+
+--- gold_id 916 ---
+text:   Melt 2 Tbsp. butter in a Dutch oven over medium-high heat.
+tokens: [0]Melt [1]2 [2]Tbsp [3]. [4]butter [5]in [6]a [7]Dutch [8]oven [9]over [10]medium-high [11]heat [12].
+
+--- gold_id 917 ---
+text:   Bake on pizza stone until crust is deeply caramelized and cheese is bubbly and lightly browned, about 5 minutes at 550°F.
+tokens: [0]Bake [1]on [2]pizza [3]stone [4]until [5]crust [6]is [7]deeply [8]caramelized [9]and [10]cheese [11]is [12]bubbly [13]and [14]lightly [15]browned [16], [17]about [18]5 [19]minutes [20]at [21]550 [22]° [23]F [24].
+
+--- gold_id 918 ---
+text:   Add onions and garlic and cook, stirring, until completely softened but not browned, about 4 minutes.
+tokens: [0]Add [1]onions [2]and [3]garlic [4]and [5]cook [6], [7]stirring [8], [9]until [10]completely [11]softened [12]but [13]not [14]browned [15], [16]about [17]4 [18]minutes [19].
+
+--- gold_id 919 ---
+text:   For ladder, cut licorice into two 4-in. pieces; gently press 1-1/4 in. apart into frosting, looping top ends for handles.
+tokens: [0]For [1]ladder [2], [3]cut [4]licorice [5]into [6]two [7]4-in [8]. [9]pieces [10]; [11]gently [12]press [13]1-1 [14]/ [15]4 [16]in [17]. [18]apart [19]into [20]frosting [21], [22]looping [23]top [24]ends [25]for [26]handles [27].
+
+--- gold_id 920 ---
+text:   Serve immediately.
+tokens: [0]Serve [1]immediately [2].
+
+--- gold_id 921 ---
+text:   Refrigerate 8 hours or overnight.
+tokens: [0]Refrigerate [1]8 [2]hours [3]or [4]overnight [5].
+
+--- gold_id 922 ---
+text:   Just before serving, stir in bananas.
+tokens: [0]Just [1]before [2]serving [3], [4]stir [5]in [6]bananas [7].
+
+--- gold_id 923 ---
+text:   Add to the sugar and egg mixture.
+tokens: [0]Add [1]to [2]the [3]sugar [4]and [5]egg [6]mixture [7].
+
+--- gold_id 924 ---
+text:   Preheat oven to 450°F.
+tokens: [0]Preheat [1]oven [2]to [3]450 [4]° [5]F [6].
+
+--- gold_id 925 ---
+text:   Then trim off the ends with a sharp knife and slice into 2-inch-wide rolls.
+tokens: [0]Then [1]trim [2]off [3]the [4]ends [5]with [6]a [7]sharp [8]knife [9]and [10]slice [11]into [12]2-inch-wide [13]rolls [14].
+
+--- gold_id 926 ---
+text:   Mix together dry ingredients.
+tokens: [0]Mix [1]together [2]dry [3]ingredients [4].
+
+--- gold_id 927 ---
+text:   Mix all ingredients.
+tokens: [0]Mix [1]all [2]ingredients [3].
+
+--- gold_id 928 ---
+text:   Cool to room temperature, then refrigerate to chill.
+tokens: [0]Cool [1]to [2]room [3]temperature [4], [5]then [6]refrigerate [7]to [8]chill [9].
+
+--- gold_id 929 ---
+text:   Whisk the egg whites with the remaining 3/4 cup of confectioners' sugar.
+tokens: [0]Whisk [1]the [2]egg [3]whites [4]with [5]the [6]remaining [7]3 [8]/ [9]4 [10]cup [11]of [12]confectioners' [13]sugar [14].
+
+--- gold_id 930 ---
+text:   Raise the heat to medium-high and add the clam juice and 1/2 cup wine.
+tokens: [0]Raise [1]the [2]heat [3]to [4]medium-high [5]and [6]add [7]the [8]clam [9]juice [10]and [11]1 [12]/ [13]2 [14]cup [15]wine [16].
+
+--- gold_id 931 ---
+text:   In a large saucepan over low heat, melt 1/2 c butter and 1 oz. chocolate.
+tokens: [0]In [1]a [2]large [3]saucepan [4]over [5]low [6]heat [7], [8]melt [9]1 [10]/ [11]2 [12]c [13]butter [14]and [15]1 [16]oz [17]. [18]chocolate [19].
+
+--- gold_id 932 ---
+text:   The ratio for the vinaigrette is 1 part vinegar to 3 parts oil.
+tokens: [0]The [1]ratio [2]for [3]the [4]vinaigrette [5]is [6]1 [7]part [8]vinegar [9]to [10]3 [11]parts [12]oil [13].
+
+--- gold_id 933 ---
+text:   Melt the butter in a small skillet over medium-low heat; add the onions and cook, stirring frequently, until they are soft and translucent but not brown, about 7 - 8 minutes.
+tokens: [0]Melt [1]the [2]butter [3]in [4]a [5]small [6]skillet [7]over [8]medium-low [9]heat [10]; [11]add [12]the [13]onions [14]and [15]cook [16], [17]stirring [18]frequently [19], [20]until [21]they [22]are [23]soft [24]and [25]translucent [26]but [27]not [28]brown [29], [30]about [31]7 [32]- [33]8 [34]minutes [35].
+
+--- gold_id 934 ---
+text:   Heat oil and sauteed garlic till fragrant.
+tokens: [0]Heat [1]oil [2]and [3]sauteed [4]garlic [5]till [6]fragrant [7].
+
+--- gold_id 935 ---
+text:   Place the gilt-head bream and season it with herbs and a pinch of salt.
+tokens: [0]Place [1]the [2]gilt-head [3]bream [4]and [5]season [6]it [7]with [8]herbs [9]and [10]a [11]pinch [12]of [13]salt [14].
+
+--- gold_id 936 ---
+text:   Place a heavy object, such as a pan or plate weighed down with cans, on top of the sandwich to press.
+tokens: [0]Place [1]a [2]heavy [3]object [4], [5]such [6]as [7]a [8]pan [9]or [10]plate [11]weighed [12]down [13]with [14]cans [15], [16]on [17]top [18]of [19]the [20]sandwich [21]to [22]press [23].
+
+--- gold_id 937 ---
+text:   Puree again.
+tokens: [0]Puree [1]again [2].
+
+--- gold_id 938 ---
+text:   Turn off the heat, and leave as-is to cool down.
+tokens: [0]Turn [1]off [2]the [3]heat [4], [5]and [6]leave [7]as-is [8]to [9]cool [10]down [11].
+
+--- gold_id 939 ---
+text:   Drain fat.
+tokens: [0]Drain [1]fat [2].
+
+--- gold_id 940 ---
+text:   Place the sauteed onion mixture on the greens, but do not stir it inches Season to taste with salt and pepper.
+tokens: [0]Place [1]the [2]sauteed [3]onion [4]mixture [5]on [6]the [7]greens [8], [9]but [10]do [11]not [12]stir [13]it [14]inches [15]Season [16]to [17]taste [18]with [19]salt [20]and [21]pepper [22].
+
+--- gold_id 941 ---
+text:   Blend well.
+tokens: [0]Blend [1]well [2].
+
+--- gold_id 942 ---
+text:   Discard the fat, and transfer the pork into a pot.
+tokens: [0]Discard [1]the [2]fat [3], [4]and [5]transfer [6]the [7]pork [8]into [9]a [10]pot [11].
+
+--- gold_id 943 ---
+text:   If the sauce reduces too much, add more water.
+tokens: [0]If [1]the [2]sauce [3]reduces [4]too [5]much [6], [7]add [8]more [9]water [10].
+
+--- gold_id 944 ---
+text:   Sprinkle with 1/4 cup sugar and let stand 30 minutes, stirring occasionally.
+tokens: [0]Sprinkle [1]with [2]1 [3]/ [4]4 [5]cup [6]sugar [7]and [8]let [9]stand [10]30 [11]minutes [12], [13]stirring [14]occasionally [15].
+
+--- gold_id 945 ---
+text:   It'll make a cute stigma.
+tokens: [0]It'll [1]make [2]a [3]cute [4]stigma [5].
+
+--- gold_id 946 ---
+text:   bring to a slow rolling boil stirring often.
+tokens: [0]bring [1]to [2]a [3]slow [4]rolling [5]boil [6]stirring [7]often [8].
+
+--- gold_id 947 ---
+text:   1) Grease a 1litre microwave proof dish and melt the butter on high for 30sec - 1min until melted.
+tokens: [0]1 [1]) [2]Grease [3]a [4]1litre [5]microwave [6]proof [7]dish [8]and [9]melt [10]the [11]butter [12]on [13]high [14]for [15]30sec [16]- [17]1min [18]until [19]melted [20].
+
+--- gold_id 948 ---
+text:   u may have to add another tbs or two of mao.
+tokens: [0]u [1]may [2]have [3]to [4]add [5]another [6]tbs [7]or [8]two [9]of [10]mao [11].
+
+--- gold_id 949 ---
+text:   Cool 15 minutes before removing from pan.
+tokens: [0]Cool [1]15 [2]minutes [3]before [4]removing [5]from [6]pan [7].

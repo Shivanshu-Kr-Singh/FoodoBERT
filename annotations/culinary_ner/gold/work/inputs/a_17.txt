@@ -1,0 +1,202 @@
+# Batch a_17: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 850 ---
+text:   Hold berry by hull; dip the berry halfway into the chocolate.
+tokens: [0]Hold [1]berry [2]by [3]hull [4]; [5]dip [6]the [7]berry [8]halfway [9]into [10]the [11]chocolate [12].
+
+--- gold_id 851 ---
+text:   Dissolve bouillon cube in boiling water.
+tokens: [0]Dissolve [1]bouillon [2]cube [3]in [4]boiling [5]water [6].
+
+--- gold_id 852 ---
+text:   Turn into a greased 2-quart casserole.
+tokens: [0]Turn [1]into [2]a [3]greased [4]2-quart [5]casserole [6].
+
+--- gold_id 853 ---
+text:   Serve over noodles or rice.
+tokens: [0]Serve [1]over [2]noodles [3]or [4]rice [5].
+
+--- gold_id 854 ---
+text:   Add shrimp, sun-dried tomatoes, parsley, and lemon juice.
+tokens: [0]Add [1]shrimp [2], [3]sun-dried [4]tomatoes [5], [6]parsley [7], [8]and [9]lemon [10]juice [11].
+
+--- gold_id 855 ---
+text:   Sprinkle with nutmeg, brown sugar, and pecans.
+tokens: [0]Sprinkle [1]with [2]nutmeg [3], [4]brown [5]sugar [6], [7]and [8]pecans [9].
+
+--- gold_id 856 ---
+text:   Stir in avocado.
+tokens: [0]Stir [1]in [2]avocado [3].
+
+--- gold_id 857 ---
+text:   Sprinkle the top with a little paprika.
+tokens: [0]Sprinkle [1]the [2]top [3]with [4]a [5]little [6]paprika [7].
+
+--- gold_id 858 ---
+text:   Mix well-Mixture will be sticky.
+tokens: [0]Mix [1]well-Mixture [2]will [3]be [4]sticky [5].
+
+--- gold_id 859 ---
+text:   Add remaining ingredients.
+tokens: [0]Add [1]remaining [2]ingredients [3].
+
+--- gold_id 860 ---
+text:   Add brown rice and black beans (reserving half for later) to boiling broth.
+tokens: [0]Add [1]brown [2]rice [3]and [4]black [5]beans [6]( [7]reserving [8]half [9]for [10]later [11]) [12]to [13]boiling [14]broth [15].
+
+--- gold_id 861 ---
+text:   Run a sharp knife around the sides, then slowly release the spring.
+tokens: [0]Run [1]a [2]sharp [3]knife [4]around [5]the [6]sides [7], [8]then [9]slowly [10]release [11]the [12]spring [13].
+
+--- gold_id 862 ---
+text:   Combine the cream and sugar in a saucepan over medium heat.
+tokens: [0]Combine [1]the [2]cream [3]and [4]sugar [5]in [6]a [7]saucepan [8]over [9]medium [10]heat [11].
+
+--- gold_id 863 ---
+text:   Store leftover cupcakes in refrigerator.
+tokens: [0]Store [1]leftover [2]cupcakes [3]in [4]refrigerator [5].
+
+--- gold_id 864 ---
+text:   This recipe will serve 10-12 people it can be made ahead and frozen in pan.
+tokens: [0]This [1]recipe [2]will [3]serve [4]10-12 [5]people [6]it [7]can [8]be [9]made [10]ahead [11]and [12]frozen [13]in [14]pan [15].
+
+--- gold_id 865 ---
+text:   Cool to lukewarm.
+tokens: [0]Cool [1]to [2]lukewarm [3].
+
+--- gold_id 866 ---
+text:   Add wine- cook till reduced by 1/2.
+tokens: [0]Add [1]wine- [2]cook [3]till [4]reduced [5]by [6]1 [7]/ [8]2 [9].
+
+--- gold_id 867 ---
+text:   Place the thinly sliced tomatoes across the entire pizza.
+tokens: [0]Place [1]the [2]thinly [3]sliced [4]tomatoes [5]across [6]the [7]entire [8]pizza [9].
+
+--- gold_id 868 ---
+text:   Beat together the eggs, cream, most of the parmesan and plenty of ground black pepper.
+tokens: [0]Beat [1]together [2]the [3]eggs [4], [5]cream [6], [7]most [8]of [9]the [10]parmesan [11]and [12]plenty [13]of [14]ground [15]black [16]pepper [17].
+
+--- gold_id 869 ---
+text:   Set aside.
+tokens: [0]Set [1]aside [2].
+
+--- gold_id 870 ---
+text:   Beat the butter until smooth in bowl of an electric mixer at medium speed.
+tokens: [0]Beat [1]the [2]butter [3]until [4]smooth [5]in [6]bowl [7]of [8]an [9]electric [10]mixer [11]at [12]medium [13]speed [14].
+
+--- gold_id 871 ---
+text:   When thick, remove from heat.
+tokens: [0]When [1]thick [2], [3]remove [4]from [5]heat [6].
+
+--- gold_id 872 ---
+text:   Add ginger, garlic curry paste, and soy sauce to the orange juice and mix well.
+tokens: [0]Add [1]ginger [2], [3]garlic [4]curry [5]paste [6], [7]and [8]soy [9]sauce [10]to [11]the [12]orange [13]juice [14]and [15]mix [16]well [17].
+
+--- gold_id 873 ---
+text:   Cook on low 8-10 hours or on high 3 1/2-4 1/2 hours.
+tokens: [0]Cook [1]on [2]low [3]8-10 [4]hours [5]or [6]on [7]high [8]3 [9]1 [10]/ [11]2-4 [12]1 [13]/ [14]2 [15]hours [16].
+
+--- gold_id 874 ---
+text:   Heat oven to 325 degrees.
+tokens: [0]Heat [1]oven [2]to [3]325 [4]degrees [5].
+
+--- gold_id 875 ---
+text:   Heat oven to 325°F.
+tokens: [0]Heat [1]oven [2]to [3]325 [4]° [5]F [6].
+
+--- gold_id 876 ---
+text:   Add onion; cook, stirring occasionally, until starting to brown, 7-10 minutes.
+tokens: [0]Add [1]onion [2]; [3]cook [4], [5]stirring [6]occasionally [7], [8]until [9]starting [10]to [11]brown [12], [13]7-10 [14]minutes [15].
+
+--- gold_id 877 ---
+text:   Stir in chocolate chips.
+tokens: [0]Stir [1]in [2]chocolate [3]chips [4].
+
+--- gold_id 878 ---
+text:   Serve with either vermicelli or rice.
+tokens: [0]Serve [1]with [2]either [3]vermicelli [4]or [5]rice [6].
+
+--- gold_id 879 ---
+text:   Blend in melted chocolate and vanilla.
+tokens: [0]Blend [1]in [2]melted [3]chocolate [4]and [5]vanilla [6].
+
+--- gold_id 880 ---
+text:   On a flat surface, cut the cookie into small bites sized pieces while it is still hot.
+tokens: [0]On [1]a [2]flat [3]surface [4], [5]cut [6]the [7]cookie [8]into [9]small [10]bites [11]sized [12]pieces [13]while [14]it [15]is [16]still [17]hot [18].
+
+--- gold_id 881 ---
+text:   If consistency is too thick, add water or chicken stock.
+tokens: [0]If [1]consistency [2]is [3]too [4]thick [5], [6]add [7]water [8]or [9]chicken [10]stock [11].
+
+--- gold_id 882 ---
+text:   Melt 1/2 cup butter in a large skillet over medium heat.
+tokens: [0]Melt [1]1 [2]/ [3]2 [4]cup [5]butter [6]in [7]a [8]large [9]skillet [10]over [11]medium [12]heat [13].
+
+--- gold_id 883 ---
+text:   Gently press the edges of the tofu mixture together and smooth over.
+tokens: [0]Gently [1]press [2]the [3]edges [4]of [5]the [6]tofu [7]mixture [8]together [9]and [10]smooth [11]over [12].
+
+--- gold_id 884 ---
+text:   Melt in microwave on high for about 3 minutes, or until cheese is completely melted on top.
+tokens: [0]Melt [1]in [2]microwave [3]on [4]high [5]for [6]about [7]3 [8]minutes [9], [10]or [11]until [12]cheese [13]is [14]completely [15]melted [16]on [17]top [18].
+
+--- gold_id 885 ---
+text:   Remove chicken and carrots from frypan; set aside and keep warm.
+tokens: [0]Remove [1]chicken [2]and [3]carrots [4]from [5]frypan [6]; [7]set [8]aside [9]and [10]keep [11]warm [12].
+
+--- gold_id 886 ---
+text:   Mix into the wet ingredients.
+tokens: [0]Mix [1]into [2]the [3]wet [4]ingredients [5].
+
+--- gold_id 887 ---
+text:   Preheat oven to 350F and grease and line an 8x8 inch square pan.
+tokens: [0]Preheat [1]oven [2]to [3]350F [4]and [5]grease [6]and [7]line [8]an [9]8x8 [10]inch [11]square [12]pan [13].
+
+--- gold_id 888 ---
+text:   Cover and chill 2 hours.
+tokens: [0]Cover [1]and [2]chill [3]2 [4]hours [5].
+
+--- gold_id 889 ---
+text:   *cooking times may vary -- everytime I ever made this I was distracted in one way or another so you might be able to make this more quickly than I did.
+tokens: [0]* [1]cooking [2]times [3]may [4]vary [5]- [6]- [7]everytime [8]I [9]ever [10]made [11]this [12]I [13]was [14]distracted [15]in [16]one [17]way [18]or [19]another [20]so [21]you [22]might [23]be [24]able [25]to [26]make [27]this [28]more [29]quickly [30]than [31]I [32]did [33].
+
+--- gold_id 890 ---
+text:   Carefully pour cooled sauce over the sliced peaches.
+tokens: [0]Carefully [1]pour [2]cooled [3]sauce [4]over [5]the [6]sliced [7]peaches [8].
+
+--- gold_id 891 ---
+text:   Whisk in the salt and pepper.
+tokens: [0]Whisk [1]in [2]the [3]salt [4]and [5]pepper [6].
+
+--- gold_id 892 ---
+text:   Don't forget to make my 5 Minute Guacamole to go with it.
+tokens: [0]Don't [1]forget [2]to [3]make [4]my [5]5 [6]Minute [7]Guacamole [8]to [9]go [10]with [11]it [12].
+
+--- gold_id 893 ---
+text:   Serve with salad.
+tokens: [0]Serve [1]with [2]salad [3].
+
+--- gold_id 894 ---
+text:   Drain and set aside.
+tokens: [0]Drain [1]and [2]set [3]aside [4].
+
+--- gold_id 895 ---
+text:   -In small bowl mix garlic, black beans, soy sauce, sesame oil, and crushed red pepper.
+tokens: [0]- [1]In [2]small [3]bowl [4]mix [5]garlic [6], [7]black [8]beans [9], [10]soy [11]sauce [12], [13]sesame [14]oil [15], [16]and [17]crushed [18]red [19]pepper [20].
+
+--- gold_id 896 ---
+text:   In a food processor, blend together all the ingredients but the chicken until smooth.
+tokens: [0]In [1]a [2]food [3]processor [4], [5]blend [6]together [7]all [8]the [9]ingredients [10]but [11]the [12]chicken [13]until [14]smooth [15].
+
+--- gold_id 897 ---
+text:   It may take 2-3 minutes for the mixture to come together.
+tokens: [0]It [1]may [2]take [3]2-3 [4]minutes [5]for [6]the [7]mixture [8]to [9]come [10]together [11].
+
+--- gold_id 898 ---
+text:   Layer watermelon, tomato mixture, and cheese in alternating layers on a platter, draining any extra liquid from tomatoes before using.
+tokens: [0]Layer [1]watermelon [2], [3]tomato [4]mixture [5], [6]and [7]cheese [8]in [9]alternating [10]layers [11]on [12]a [13]platter [14], [15]draining [16]any [17]extra [18]liquid [19]from [20]tomatoes [21]before [22]using [23].
+
+--- gold_id 899 ---
+text:   Add sliced squash and zucchini.
+tokens: [0]Add [1]sliced [2]squash [3]and [4]zucchini [5].

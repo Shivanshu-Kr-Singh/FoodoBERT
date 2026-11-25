@@ -1,0 +1,202 @@
+# Batch a_14: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 700 ---
+text:   Trim and slice the zucchini.
+tokens: [0]Trim [1]and [2]slice [3]the [4]zucchini [5].
+
+--- gold_id 701 ---
+text:   Cream: In a small bowl, mix together the cheese, sugar and vanilla until smooth.
+tokens: [0]Cream [1]: [2]In [3]a [4]small [5]bowl [6], [7]mix [8]together [9]the [10]cheese [11], [12]sugar [13]and [14]vanilla [15]until [16]smooth [17].
+
+--- gold_id 702 ---
+text:   Simmer mixture until reduced by two thirds.
+tokens: [0]Simmer [1]mixture [2]until [3]reduced [4]by [5]two [6]thirds [7].
+
+--- gold_id 703 ---
+text:   Whisk in the flour for 1 minute.
+tokens: [0]Whisk [1]in [2]the [3]flour [4]for [5]1 [6]minute [7].
+
+--- gold_id 704 ---
+text:   Stir in basil and serve.
+tokens: [0]Stir [1]in [2]basil [3]and [4]serve [5].
+
+--- gold_id 705 ---
+text:   transfer to a food processor or blendar and puree until smooth.
+tokens: [0]transfer [1]to [2]a [3]food [4]processor [5]or [6]blendar [7]and [8]puree [9]until [10]smooth [11].
+
+--- gold_id 706 ---
+text:   Preheat broiler.
+tokens: [0]Preheat [1]broiler [2].
+
+--- gold_id 707 ---
+text:   Lift tail to remove bones in one piece and expose other side.
+tokens: [0]Lift [1]tail [2]to [3]remove [4]bones [5]in [6]one [7]piece [8]and [9]expose [10]other [11]side [12].
+
+--- gold_id 708 ---
+text:   Spoon remaining sauce over.
+tokens: [0]Spoon [1]remaining [2]sauce [3]over [4].
+
+--- gold_id 709 ---
+text:   Bake for 20 to 25 minutes, until the top is lightly colored.
+tokens: [0]Bake [1]for [2]20 [3]to [4]25 [5]minutes [6], [7]until [8]the [9]top [10]is [11]lightly [12]colored [13].
+
+--- gold_id 710 ---
+text:   sprinkle cheese onto each.
+tokens: [0]sprinkle [1]cheese [2]onto [3]each [4].
+
+--- gold_id 711 ---
+text:   Meanwhile, beat cream cheese, dressing and flour in medium saucepan with whisk until well blended.
+tokens: [0]Meanwhile [1], [2]beat [3]cream [4]cheese [5], [6]dressing [7]and [8]flour [9]in [10]medium [11]saucepan [12]with [13]whisk [14]until [15]well [16]blended [17].
+
+--- gold_id 712 ---
+text:   Season scallopini with salt and pepper.
+tokens: [0]Season [1]scallopini [2]with [3]salt [4]and [5]pepper [6].
+
+--- gold_id 713 ---
+text:   Set the chili and broth mixture aside.
+tokens: [0]Set [1]the [2]chili [3]and [4]broth [5]mixture [6]aside [7].
+
+--- gold_id 714 ---
+text:   Add onion, pepper, garlic, cilantro, parsley, mustard, salt and pepper.
+tokens: [0]Add [1]onion [2], [3]pepper [4], [5]garlic [6], [7]cilantro [8], [9]parsley [10], [11]mustard [12], [13]salt [14]and [15]pepper [16].
+
+--- gold_id 715 ---
+text:   Stir constantly.
+tokens: [0]Stir [1]constantly [2].
+
+--- gold_id 716 ---
+text:   Grate the cheese and stir it in along with the thyme, a pinch of black pepper, and the beaten egg.
+tokens: [0]Grate [1]the [2]cheese [3]and [4]stir [5]it [6]in [7]along [8]with [9]the [10]thyme [11], [12]a [13]pinch [14]of [15]black [16]pepper [17], [18]and [19]the [20]beaten [21]egg [22].
+
+--- gold_id 717 ---
+text:   Add the honey, and oil to the oat mixture and then the flour mixture.
+tokens: [0]Add [1]the [2]honey [3], [4]and [5]oil [6]to [7]the [8]oat [9]mixture [10]and [11]then [12]the [13]flour [14]mixture [15].
+
+--- gold_id 718 ---
+text:   Season with salt.
+tokens: [0]Season [1]with [2]salt [3].
+
+--- gold_id 719 ---
+text:   While the vegetables are cooking, heat the oil in a small skillet over medium-high heat.
+tokens: [0]While [1]the [2]vegetables [3]are [4]cooking [5], [6]heat [7]the [8]oil [9]in [10]a [11]small [12]skillet [13]over [14]medium-high [15]heat [16].
+
+--- gold_id 720 ---
+text:   During last hour slide a foil oven protector below to be sure it doesn't overbrown.
+tokens: [0]During [1]last [2]hour [3]slide [4]a [5]foil [6]oven [7]protector [8]below [9]to [10]be [11]sure [12]it [13]doesn't [14]overbrown [15].
+
+--- gold_id 721 ---
+text:   After assembled, heat oil in a deep fryer and deep fry the little darlings till they are crispy but yet not burnt!
+tokens: [0]After [1]assembled [2], [3]heat [4]oil [5]in [6]a [7]deep [8]fryer [9]and [10]deep [11]fry [12]the [13]little [14]darlings [15]till [16]they [17]are [18]crispy [19]but [20]yet [21]not [22]burnt [23]!
+
+--- gold_id 722 ---
+text:   Beat with electric mixer on medium speed until smooth.
+tokens: [0]Beat [1]with [2]electric [3]mixer [4]on [5]medium [6]speed [7]until [8]smooth [9].
+
+--- gold_id 723 ---
+text:   Drizzle with truffle oil, optional.
+tokens: [0]Drizzle [1]with [2]truffle [3]oil [4], [5]optional [6].
+
+--- gold_id 724 ---
+text:   If youve never had real homemade mac and cheese you wont believe how good this stuff is.
+tokens: [0]If [1]youve [2]never [3]had [4]real [5]homemade [6]mac [7]and [8]cheese [9]you [10]wont [11]believe [12]how [13]good [14]this [15]stuff [16]is [17].
+
+--- gold_id 725 ---
+text:   Scatter with some parsley for color and serve.
+tokens: [0]Scatter [1]with [2]some [3]parsley [4]for [5]color [6]and [7]serve [8].
+
+--- gold_id 726 ---
+text:   Either BBQ or pan fry.
+tokens: [0]Either [1]BBQ [2]or [3]pan [4]fry [5].
+
+--- gold_id 727 ---
+text:   Add more water if it look goey.
+tokens: [0]Add [1]more [2]water [3]if [4]it [5]look [6]goey [7].
+
+--- gold_id 728 ---
+text:   Make the Piecrust In a bowl, whisk the flour with the brown sugar and salt.
+tokens: [0]Make [1]the [2]Piecrust [3]In [4]a [5]bowl [6], [7]whisk [8]the [9]flour [10]with [11]the [12]brown [13]sugar [14]and [15]salt [16].
+
+--- gold_id 729 ---
+text:   Makes 7 dozen.
+tokens: [0]Makes [1]7 [2]dozen [3].
+
+--- gold_id 730 ---
+text:   Stir it all together and let it slow cook all day.
+tokens: [0]Stir [1]it [2]all [3]together [4]and [5]let [6]it [7]slow [8]cook [9]all [10]day [11].
+
+--- gold_id 731 ---
+text:   Spoon mixture into prepared baking pan.
+tokens: [0]Spoon [1]mixture [2]into [3]prepared [4]baking [5]pan [6].
+
+--- gold_id 732 ---
+text:   Bake 25 min or possibly till toothpick inserted in center comes out just clean.
+tokens: [0]Bake [1]25 [2]min [3]or [4]possibly [5]till [6]toothpick [7]inserted [8]in [9]center [10]comes [11]out [12]just [13]clean [14].
+
+--- gold_id 733 ---
+text:   Serve with tortillas; can eat as tacos or as stew.
+tokens: [0]Serve [1]with [2]tortillas [3]; [4]can [5]eat [6]as [7]tacos [8]or [9]as [10]stew [11].
+
+--- gold_id 734 ---
+text:   Drizzle over and toss to coat.
+tokens: [0]Drizzle [1]over [2]and [3]toss [4]to [5]coat [6].
+
+--- gold_id 735 ---
+text:   In large, deep nonstick skillet, heat oil over medium heat.
+tokens: [0]In [1]large [2], [3]deep [4]nonstick [5]skillet [6], [7]heat [8]oil [9]over [10]medium [11]heat [12].
+
+--- gold_id 736 ---
+text:   Preheat oven to 350F.
+tokens: [0]Preheat [1]oven [2]to [3]350F [4].
+
+--- gold_id 737 ---
+text:   Use enough canned milk so that mixture can be spread over dough.
+tokens: [0]Use [1]enough [2]canned [3]milk [4]so [5]that [6]mixture [7]can [8]be [9]spread [10]over [11]dough [12].
+
+--- gold_id 738 ---
+text:   Line muffin tins with foil candy liners and set aside.
+tokens: [0]Line [1]muffin [2]tins [3]with [4]foil [5]candy [6]liners [7]and [8]set [9]aside [10].
+
+--- gold_id 739 ---
+text:   Add a bit of the marinade into the bottom of a bread pan, then top with a pork chop.
+tokens: [0]Add [1]a [2]bit [3]of [4]the [5]marinade [6]into [7]the [8]bottom [9]of [10]a [11]bread [12]pan [13], [14]then [15]top [16]with [17]a [18]pork [19]chop [20].
+
+--- gold_id 740 ---
+text:   Fry till golden, about 2 min on each side.
+tokens: [0]Fry [1]till [2]golden [3], [4]about [5]2 [6]min [7]on [8]each [9]side [10].
+
+--- gold_id 741 ---
+text:   Bring enough salted water to cover the potatoes to a boil in a medium size saucepan.
+tokens: [0]Bring [1]enough [2]salted [3]water [4]to [5]cover [6]the [7]potatoes [8]to [9]a [10]boil [11]in [12]a [13]medium [14]size [15]saucepan [16].
+
+--- gold_id 742 ---
+text:   Grill for about 2 to 3 minutes per side, or until cooked through.
+tokens: [0]Grill [1]for [2]about [3]2 [4]to [5]3 [6]minutes [7]per [8]side [9], [10]or [11]until [12]cooked [13]through [14].
+
+--- gold_id 743 ---
+text:   Dissolve Jello in water.
+tokens: [0]Dissolve [1]Jello [2]in [3]water [4].
+
+--- gold_id 744 ---
+text:   Rinse the chicken and pat dry, on the chicken legs or breasts make 2 one inch light slits on each piece.
+tokens: [0]Rinse [1]the [2]chicken [3]and [4]pat [5]dry [6], [7]on [8]the [9]chicken [10]legs [11]or [12]breasts [13]make [14]2 [15]one [16]inch [17]light [18]slits [19]on [20]each [21]piece [22].
+
+--- gold_id 745 ---
+text:   Mix in the cooked ravioli just before serving.
+tokens: [0]Mix [1]in [2]the [3]cooked [4]ravioli [5]just [6]before [7]serving [8].
+
+--- gold_id 746 ---
+text:   Cut peel and white pith from oranges.
+tokens: [0]Cut [1]peel [2]and [3]white [4]pith [5]from [6]oranges [7].
+
+--- gold_id 747 ---
+text:   Top with grated cheese and serve with crisp green salad.
+tokens: [0]Top [1]with [2]grated [3]cheese [4]and [5]serve [6]with [7]crisp [8]green [9]salad [10].
+
+--- gold_id 748 ---
+text:   Combine all ingredients in a crockpot.
+tokens: [0]Combine [1]all [2]ingredients [3]in [4]a [5]crockpot [6].
+
+--- gold_id 749 ---
+text:   Cut up bacon and cook with 1 tbl minced garlic until crisp
+tokens: [0]Cut [1]up [2]bacon [3]and [4]cook [5]with [6]1 [7]tbl [8]minced [9]garlic [10]until [11]crisp

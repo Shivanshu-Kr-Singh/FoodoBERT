@@ -1,0 +1,23 @@
+{
+ "config": {
+  "n_eval_docs": 2000,
+  "max_length": 256,
+  "mask_seed": 42,
+  "mlm_probability": 0.15,
+  "whole_word_masking": true,
+  "eval_batch_size": 16
+ },
+ "results": [
+  {
+   "model_key": "foodobert_p2_grounding",
+   "eval_loss": 1.0522,
+   "perplexity": 2.864,
+   "top1_accuracy": 0.7464,
+   "n_docs": 2000,
+   "n_tokens_masked": 39266,
+   "max_length": 256,
+   "wall_clock_seconds": 6.1,
+   "peak_gpu_memory_allocated_mb": 1871.1
+  }
+ ]
+}

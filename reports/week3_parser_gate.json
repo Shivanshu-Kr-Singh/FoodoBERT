@@ -1,0 +1,467 @@
+{
+ "sample_size": 1000,
+ "n_scanned": 2231142,
+ "n_ingredient_lines": 8641,
+ "n_matched": 8330,
+ "accuracy": 0.964,
+ "threshold": 0.8,
+ "passed": true,
+ "examples_failed": [
+  {
+   "raw": "2 dashes St. Elizabeth Allspice Dram",
+   "parsed_name": "st. elizabeth allspice dram",
+   "ner": [
+    "sugar",
+    "cinnamon sticks",
+    "bonded apple brandy",
+    "lemon juice",
+    "Galliano liqueur",
+    "ground nutmeg"
+   ]
+  },
+  {
+   "raw": "2 c. Cool Whip",
+   "parsed_name": "cool whip",
+   "ner": [
+    "graham cracker pie crust",
+    "cream cheese",
+    "cold milk"
+   ]
+  },
+  {
+   "raw": "FOR THE CRULLERS:",
+   "parsed_name": "for the crullers:",
+   "ner": [
+    "Butter",
+    "Water",
+    "All-purpose",
+    "Salt",
+    "Eggs",
+    "Vegetable Oil",
+    "Powdered Sugar",
+    "Milk",
+    "Vanilla",
+    "¼"
+   ]
+  },
+  {
+   "raw": "FOR THE GLAZE:",
+   "parsed_name": "for the glaze:",
+   "ner": [
+    "Butter",
+    "Water",
+    "All-purpose",
+    "Salt",
+    "Eggs",
+    "Vegetable Oil",
+    "Powdered Sugar",
+    "Milk",
+    "Vanilla",
+    "¼"
+   ]
+  },
+  {
+   "raw": "1/4 teaspoons Lemon Extract (optional)",
+   "parsed_name": "lemon extract",
+   "ner": [
+    "Butter",
+    "Water",
+    "All-purpose",
+    "Salt",
+    "Eggs",
+    "Vegetable Oil",
+    "Powdered Sugar",
+    "Milk",
+    "Vanilla",
+    "¼"
+   ]
+  },
+  {
+   "raw": "3 ears Corn, Or Enough Kernels To Make About 2 Cups",
+   "parsed_name": "corn",
+   "ner": [
+    "Bacon",
+    "Bacon",
+    "Kernels",
+    "Salt",
+    "Pepper",
+    "Milk",
+    "Chives"
+   ]
+  },
+  {
+   "raw": "1 c. half and half",
+   "parsed_name": "half and half",
+   "ner": [
+    "butter",
+    "olive oil",
+    "shallots",
+    "shrimp",
+    "bay scallops",
+    "sweet basil",
+    "dill",
+    "white cooking wine",
+    "Parmesan cheese"
+   ]
+  },
+  {
+   "raw": "1 lb. spinach fettuccine",
+   "parsed_name": "spinach fettuccine",
+   "ner": [
+    "butter",
+    "olive oil",
+    "shallots",
+    "shrimp",
+    "bay scallops",
+    "sweet basil",
+    "dill",
+    "white cooking wine",
+    "Parmesan cheese"
+   ]
+  },
+  {
+   "raw": "4 leaves Romaine Lettuce",
+   "parsed_name": "leaves romaine lettuce",
+   "ner": [
+    "Wraps",
+    "Turkey",
+    "Red Pepper",
+    "Olive Oil",
+    "Salt",
+    "Pepper",
+    "Honey",
+    "Lemon Juice",
+    "Mayonnaise",
+    "Ground Cayenne Pepper",
+    "Salt"
+   ]
+  },
+  {
+   "raw": "24 spears Asparagus",
+   "parsed_name": "spears asparagus",
+   "ner": [
+    "Wraps",
+    "Turkey",
+    "Red Pepper",
+    "Olive Oil",
+    "Salt",
+    "Pepper",
+    "Honey",
+    "Lemon Juice",
+    "Mayonnaise",
+    "Ground Cayenne Pepper",
+    "Salt"
+   ]
+  },
+  {
+   "raw": "18 oz. 7-Up",
+   "parsed_name": "7-up",
+   "ner": [
+    "sugar",
+    "boiling water",
+    "orange juice concentrate",
+    "bananas",
+    "pineapple"
+   ]
+  },
+  {
+   "raw": "2 tablespoons half and half",
+   "parsed_name": "half and half",
+   "ner": [
+    "Grits",
+    "Chicken broth",
+    "butter",
+    "cooking grits",
+    "cream cheese",
+    "salt",
+    "shrimp",
+    "butter",
+    "pancetta",
+    "fresh shrimp",
+    "lime juice",
+    "green onion"
+   ]
+  },
+  {
+   "raw": "FOR THE PIE CRUST:",
+   "parsed_name": "for the pie crust:",
+   "ner": [
+    "Salt",
+    "All-purpose",
+    "Vegetable Shortening",
+    "Egg",
+    "Water",
+    "White Vinegar",
+    "Tomatoes",
+    "Salt",
+    "Bacon",
+    "Feta",
+    "Milk",
+    "Pepper",
+    "Egg",
+    "Egg"
+   ]
+  },
+  {
+   "raw": "FOR THE QUICHE:",
+   "parsed_name": "for the quiche:",
+   "ner": [
+    "Salt",
+    "All-purpose",
+    "Vegetable Shortening",
+    "Egg",
+    "Water",
+    "White Vinegar",
+    "Tomatoes",
+    "Salt",
+    "Bacon",
+    "Feta",
+    "Milk",
+    "Pepper",
+    "Egg",
+    "Egg"
+   ]
+  },
+  {
+   "raw": "1 cup Spinach, Chopped",
+   "parsed_name": "spinach",
+   "ner": [
+    "Salt",
+    "All-purpose",
+    "Vegetable Shortening",
+    "Egg",
+    "Water",
+    "White Vinegar",
+    "Tomatoes",
+    "Salt",
+    "Bacon",
+    "Feta",
+    "Milk",
+    "Pepper",
+    "Egg",
+    "Egg"
+   ]
+  },
+  {
+   "raw": "1/2 cups Half-and-half",
+   "parsed_name": "half-and-half",
+   "ner": [
+    "Salt",
+    "All-purpose",
+    "Vegetable Shortening",
+    "Egg",
+    "Water",
+    "White Vinegar",
+    "Tomatoes",
+    "Salt",
+    "Bacon",
+    "Feta",
+    "Milk",
+    "Pepper",
+    "Egg",
+    "Egg"
+   ]
+  },
+  {
+   "raw": "Garnish",
+   "parsed_name": "garnish",
+   "ner": [
+    "graham cracker crust",
+    "Filling",
+    "white chocolate chips",
+    "cream cheese",
+    "sugar",
+    "vanilla yogurt",
+    "fresh strawberries",
+    "white chocolate chips"
+   ]
+  },
+  {
+   "raw": "PUDDING:",
+   "parsed_name": "pudding:",
+   "ner": [
+    "cold milk",
+    "semolina",
+    "eggs",
+    "water",
+    "SYRUP",
+    "white sugar",
+    "water",
+    "lemon juice",
+    "whipping cream",
+    "white sugar",
+    "pistachio nuts"
+   ]
+  },
+  {
+   "raw": "TOPPING:",
+   "parsed_name": "topping:",
+   "ner": [
+    "cold milk",
+    "semolina",
+    "eggs",
+    "water",
+    "SYRUP",
+    "white sugar",
+    "water",
+    "lemon juice",
+    "whipping cream",
+    "white sugar",
+    "pistachio nuts"
+   ]
+  },
+  {
+   "raw": "1 -2 cup ice",
+   "parsed_name": "ice",
+   "ner": [
+    "vanilla yogurt",
+    "milk",
+    "oranges",
+    "Splenda sugar substitute",
+    "vanilla"
+   ]
+  },
+  {
+   "raw": "1 (2 liter) bottle 7-Up",
+   "parsed_name": "7-up",
+   "ner": [
+    "frozen limeade",
+    "lime sherbet"
+   ]
+  },
+  {
+   "raw": "5 drops essential oils (The oil you choose for your body scrub depends on the result you want. Lavender is relaxing, lemongr)",
+   "parsed_name": "essential oils",
+   "ner": [
+    "jojoba oil",
+    "salt",
+    "relaxing"
+   ]
+  },
+  {
+   "raw": "150 g puy French lentils",
+   "parsed_name": "g puy french lentils",
+   "ner": [
+    "vegetable stock",
+    "onion",
+    "garlic",
+    "ground cumin",
+    "light coconut cream",
+    "soy sauce",
+    "salt",
+    "baby spinach leaves"
+   ]
+  },
+  {
+   "raw": "1/2 cup turnip, peeled and cubed",
+   "parsed_name": "turnip",
+   "ner": [
+    "fat",
+    "lamb breast",
+    "thyme",
+    "water",
+    "carrot",
+    "onion",
+    "cloves",
+    "black pepper",
+    "salt"
+   ]
+  },
+  {
+   "raw": "1 dash Texas Pete",
+   "parsed_name": "texas pete",
+   "ner": [
+    "head cabbage",
+    "mustard",
+    "mayonnaise",
+    "sugar",
+    "salt",
+    "pepper",
+    "catsup"
+   ]
+  },
+  {
+   "raw": "3 Tbsp. Heinz 57 sauce",
+   "parsed_name": "heinz 57 sauce",
+   "ner": [
+    "head cabbage",
+    "mustard",
+    "mayonnaise",
+    "sugar",
+    "salt",
+    "pepper",
+    "catsup"
+   ]
+  },
+  {
+   "raw": "8 oz. spaghetti, cooked",
+   "parsed_name": "spaghetti",
+   "ner": [
+    "chicken",
+    "onion",
+    "water",
+    "milk",
+    "pepper",
+    "cream of mushroom soup",
+    "salt",
+    "poultry seasoning",
+    "pepper",
+    "Cheddar cheese"
+   ]
+  },
+  {
+   "raw": "10 dried New Mexico chiles - stemmed, seeded, and cut into strips",
+   "parsed_name": "new mexico chiles",
+   "ner": [
+    "tomato",
+    "sweet onion",
+    "garlic",
+    "mustard powder",
+    "salt",
+    "ground black pepper",
+    "ground coriander",
+    "ground cloves",
+    "pineapple juice",
+    "mango juice",
+    "cider vinegar",
+    "water"
+   ]
+  },
+  {
+   "raw": "2 dried chipotle chiles - stemmed, seeded, and cut into strips",
+   "parsed_name": "chipotle chiles",
+   "ner": [
+    "tomato",
+    "sweet onion",
+    "garlic",
+    "mustard powder",
+    "salt",
+    "ground black pepper",
+    "ground coriander",
+    "ground cloves",
+    "pineapple juice",
+    "mango juice",
+    "cider vinegar",
+    "water"
+   ]
+  },
+  {
+   "raw": "2 dried guajillo chiles - stemmed, seeded, and cut into strips",
+   "parsed_name": "guajillo chiles",
+   "ner": [
+    "tomato",
+    "sweet onion",
+    "garlic",
+    "mustard powder",
+    "salt",
+    "ground black pepper",
+    "ground coriander",
+    "ground cloves",
+    "pineapple juice",
+    "mango juice",
+    "cider vinegar",
+    "water"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{"gold_id": 200, "spans": [[0, 0, "PROCESS", "Mix"], [1, 1, "INGREDIENT", "eggs"], [3, 3, "INGREDIENT", "milk"], [6, 6, "UTENSIL", "bowl"]]}
+{"gold_id": 201, "spans": [[0, 0, "PROCESS", "Cook"], [5, 5, "PROCESS", "cool"]]}
+{"gold_id": 202, "spans": [[0, 0, "PROCESS", "Sift"], [2, 2, "INGREDIENT", "flour"], [4, 4, "INGREDIENT", "sugar"], [6, 7, "INGREDIENT", "baking powder"], [9, 9, "INGREDIENT", "cocoa"]]}
+{"gold_id": 203, "spans": [[0, 0, "PROCESS", "Mix"], [3, 3, "PROCESS", "press"], [8, 8, "UTENSIL", "pan"]]}
+{"gold_id": 204, "spans": [[5, 5, "STATE", "cooked"], [6, 6, "INGREDIENT", "spaghetti"]]}
+{"gold_id": 205, "spans": [[2, 2, "PROCESS", "pour"], [6, 7, "INGREDIENT", "nacho chips"]]}
+{"gold_id": 206, "spans": [[1, 1, "INGREDIENT", "crackers"], [5, 6, "UTENSIL", "paper bag"]], "notes": "bag used to hold/crush food = UTENSIL (U7, U9)"}
+{"gold_id": 207, "spans": [[1, 1, "INGREDIENT", "cookies"], [7, 7, "UTENSIL", "fridge"]], "notes": "to firm up = result verb, not a technique -> O (P10b)"}
+{"gold_id": 208, "spans": [[3, 3, "UTENSIL", "skillet"], [5, 5, "PROCESS", "melt"], [7, 7, "INGREDIENT", "butter"]]}
+{"gold_id": 209, "spans": [[1, 1, "INGREDIENT", "garlic"], [3, 3, "INGREDIENT", "oil"], [7, 7, "UTENSIL", "bowl"]]}
+{"gold_id": 210, "spans": [[1, 2, "INGREDIENT", "bottom crust"], [4, 5, "UTENSIL", "pie plate"]], "notes": "bottom crust = named pie component (I13)"}
+{"gold_id": 211, "spans": [[0, 0, "PROCESS", "Mix"], [3, 4, "INGREDIENT", "self-rising flour"], [6, 6, "INGREDIENT", "oil"], [9, 9, "INGREDIENT", "water"], [13, 13, "UTENSIL", "bowl"], [15, 17, "INGREDIENT", "pie crust dough"]]}
+{"gold_id": 212, "spans": [[0, 0, "PROCESS", "Pour"], [1, 1, "INGREDIENT", "dressing"], [3, 3, "STATE", "combined"], [4, 4, "INGREDIENT", "rice"], [6, 6, "INGREDIENT", "vegetable"], [9, 9, "PROCESS", "stir"], [12, 12, "PROCESS", "chill"]], "notes": "'rice and vegetable mix' read as the mixture (mix = O, I4c); attributive combined = STATE (S11)"}
+{"gold_id": 213, "spans": [[6, 9, "UTENSIL", "multi-functional electric pressure cooker"], [13, 14, "UTENSIL", "Instant Pot"]], "notes": "Saute function = appliance setting -> O (U9)"}
+{"gold_id": 214, "spans": [[0, 0, "PROCESS", "Mix"], [1, 1, "INGREDIENT", "walnuts"], [3, 4, "INGREDIENT", "goat milk"], [6, 7, "INGREDIENT", "corn syrup"], [9, 10, "INGREDIENT", "vanilla extract"], [13, 13, "INGREDIENT", "salt"], [15, 15, "INGREDIENT", "chocolate"], [17, 17, "PROCESS", "stir"]]}
+{"gold_id": 215, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 216, "spans": [[0, 0, "PROCESS", "Roast"], [4, 4, "UTENSIL", "oven"], [7, 8, "UTENSIL", "instant-read thermometer"]]}
+{"gold_id": 217, "spans": [[0, 0, "PROCESS", "Break"], [6, 7, "UTENSIL", "airtight container"]]}
+{"gold_id": 218, "spans": [[3, 3, "UTENSIL", "pot"], [5, 6, "STATE", "lightly salted"], [7, 7, "INGREDIENT", "water"]]}
+{"gold_id": 219, "spans": [[0, 0, "PROCESS", "Bake"], [4, 4, "UTENSIL", "oven"]]}
+{"gold_id": 220, "spans": [[3, 3, "PROCESS", "puree"]]}
+{"gold_id": 221, "spans": [[0, 0, "PROCESS", "Fold"], [1, 2, "INGREDIENT", "egg whites"], [4, 4, "INGREDIENT", "batter"]]}
+{"gold_id": 222, "spans": [[0, 0, "PROCESS", "Stir"], [5, 5, "INGREDIENT", "flour"]]}
+{"gold_id": 223, "spans": [[1, 2, "INGREDIENT", "squash halves"], [8, 9, "UTENSIL", "baking dish"], [12, 12, "PROCESS", "bake"], [22, 22, "UTENSIL", "knife"]], "notes": "cut side down = orientation -> O (I9b); until easily pierced = doneness test -> O (S9b)"}
+{"gold_id": 224, "spans": [[0, 0, "PROCESS", "Refrigerate"]]}
+{"gold_id": 225, "spans": []}
+{"gold_id": 226, "spans": [[5, 5, "PROCESS", "cook"]]}
+{"gold_id": 227, "spans": [[6, 8, "UTENSIL", "gelatin mold pan"]], "notes": "grease/butter with a utensil object -> O (P5)"}
+{"gold_id": 228, "spans": [[1, 1, "INGREDIENT", "stromboli"], [2, 2, "PROCESS", "cool"], [8, 8, "PROCESS", "slicing"]]}
+{"gold_id": 229, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "carrots"], [3, 3, "INGREDIENT", "onion"], [5, 6, "INGREDIENT", "green chile"], [8, 8, "INGREDIENT", "garlic"], [10, 10, "INGREDIENT", "turmeric"], [13, 13, "INGREDIENT", "ginger"]]}
+{"gold_id": 230, "spans": [[0, 0, "PROCESS", "Puree"], [1, 1, "INGREDIENT", "bean"], [5, 5, "UTENSIL", "blender"], [7, 8, "UTENSIL", "food processor"]]}
+{"gold_id": 231, "spans": [[2, 3, "INGREDIENT", "asparagus spears"], [10, 11, "UTENSIL", "paper towels"], [13, 13, "PROCESS", "dry"]], "notes": "place ... to dry = purpose infinitive of a P1 technique (P10b)"}
+{"gold_id": 232, "spans": [[3, 3, "UTENSIL", "bowl"], [5, 5, "PROCESS", "combine"], [7, 7, "INGREDIENT", "pork"], [9, 9, "INGREDIENT", "onion"], [11, 11, "INGREDIENT", "rice"], [13, 13, "INGREDIENT", "egg"], [15, 15, "INGREDIENT", "salt"], [17, 17, "STATE", "ground"], [18, 19, "INGREDIENT", "black pepper"]]}
+{"gold_id": 233, "spans": [[2, 2, "INGREDIENT", "chicken"], [3, 3, "PROCESS", "roasts"], [5, 5, "PROCESS", "paint"], [12, 13, "INGREDIENT", "ranch dressing"]], "notes": "as the chicken roasts = ongoing technique -> PROCESS (P8b); the skin = part of the named food used as a location -> O (I9b)"}
+{"gold_id": 234, "spans": [[0, 0, "PROCESS", "Blend"], [1, 1, "INGREDIENT", "apples"], [3, 3, "INGREDIENT", "milk"], [5, 6, "INGREDIENT", "orange juice"], [8, 8, "INGREDIENT", "banana"], [10, 11, "INGREDIENT", "protein powder"], [13, 14, "INGREDIENT", "flax seeds"], [17, 18, "INGREDIENT", "ice cube"], [21, 21, "UTENSIL", "blender"]]}
+{"gold_id": 235, "spans": [[1, 1, "PROCESS", "flatten"]]}
+{"gold_id": 236, "spans": [[2, 3, "UTENSIL", "mixing bowl"], [5, 5, "PROCESS", "beat"], [8, 10, "INGREDIENT", "orange cake mix"], [12, 14, "INGREDIENT", "lemon pudding mix"], [16, 16, "INGREDIENT", "eggs"], [18, 19, "INGREDIENT", "vegetable oil"], [21, 22, "INGREDIENT", "margarita mix"], [24, 25, "INGREDIENT", "lime juice"], [27, 27, "INGREDIENT", "tequila"], [30, 31, "INGREDIENT", "triple sec"]]}
+{"gold_id": 237, "spans": [[0, 0, "PROCESS", "Melt"], [1, 1, "INGREDIENT", "butter"], [4, 4, "UTENSIL", "saucepan"], [12, 12, "INGREDIENT", "flour"], [13, 13, "STATE", "sprinkled"], [16, 16, "INGREDIENT", "oil"]], "notes": "flour sprinkled into the oil = post-nominal participle of a food -> STATE (S10); begin to bubble = target -> O (P8b)"}
+{"gold_id": 238, "spans": [[2, 2, "UTENSIL", "pan"], [4, 4, "PROCESS", "add"], [5, 6, "INGREDIENT", "green onions"], [8, 8, "INGREDIENT", "wine"], [10, 10, "INGREDIENT", "boullion"]]}
+{"gold_id": 239, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "shallots"], [3, 3, "INGREDIENT", "mushrooms"], [5, 5, "PROCESS", "cook"], [9, 9, "PROCESS", "stirring"]]}
+{"gold_id": 240, "spans": [[0, 0, "PROCESS", "Stir"], [2, 2, "INGREDIENT", "buttermilk"], [4, 4, "INGREDIENT", "molasses"], [6, 6, "INGREDIENT", "oil"], [8, 8, "PROCESS", "mixing"]]}
+{"gold_id": 241, "spans": [[0, 0, "PROCESS", "Combine"]]}
+{"gold_id": 242, "spans": [[3, 4, "UTENSIL", "serving knife"], [7, 7, "PROCESS", "split"], [9, 9, "INGREDIENT", "cake"]]}
+{"gold_id": 243, "spans": [[0, 0, "PROCESS", "Drizzle"], [1, 1, "INGREDIENT", "salad"], [3, 5, "INGREDIENT", "Toasted Pecan Vinaigrette"], [7, 7, "PROCESS", "tossing"], [10, 10, "PROCESS", "coat"]], "notes": "sub-recipe name; Toasted modifies Pecan, not the vinaigrette -> one INGREDIENT span (I14)"}
+{"gold_id": 244, "spans": [[0, 0, "PROCESS", "Season"], [3, 3, "INGREDIENT", "salt"], [5, 5, "INGREDIENT", "pepper"]]}
+{"gold_id": 245, "spans": [[2, 2, "INGREDIENT", "butter"], [4, 4, "STATE", "melted"], [6, 6, "PROCESS", "add"], [8, 9, "INGREDIENT", "plain flour"]]}
+{"gold_id": 246, "spans": [[1, 1, "UTENSIL", "pan"], [5, 5, "PROCESS", "stir"], [7, 8, "STATE", "Sun Dried"], [9, 9, "INGREDIENT", "Tomatoes"], [11, 12, "INGREDIENT", "Olive oil"]]}
+{"gold_id": 247, "spans": [[0, 0, "PROCESS", "Saute"], [1, 1, "INGREDIENT", "onion"], [3, 3, "INGREDIENT", "oil"]]}
+{"gold_id": 248, "spans": [[1, 1, "INGREDIENT", "sauce"], [6, 6, "PROCESS", "stir"], [11, 12, "INGREDIENT", "red wine"]]}
+{"gold_id": 249, "spans": [[1, 1, "PROCESS", "cut"], [5, 6, "INGREDIENT", "snow peas"], [8, 10, "INGREDIENT", "sugar snap peas"], [14, 14, "PROCESS", "add"], [15, 15, "STATE", "cut"], [16, 16, "INGREDIENT", "snow"], [18, 20, "INGREDIENT", "sugar snap peas"], [22, 23, "UTENSIL", "food processor"], [27, 28, "INGREDIENT", "green peas"]], "notes": "elliptical coordination: 'snow' stands for snow peas -> own INGREDIENT span (G3b)"}

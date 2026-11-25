@@ -1,0 +1,17 @@
+{
+  "gold_partition": "test",
+  "n_existing": 800,
+  "n_new": 200,
+  "n_total": 1000,
+  "new_gold_ids": [
+    800,
+    999
+  ],
+  "n_test_sentences_scanned_excluding_existing": 1852001,
+  "seed": 43,
+  "outputs": {
+    "substrate": "annotations/culinary_ner/gold/work/substrate_1000.jsonl",
+    "silver_prefill": "annotations/culinary_ner/gold/work/silver_prefill.jsonl"
+  },
+  "wall_seconds": 79.3
+}

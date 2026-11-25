@@ -1,0 +1,202 @@
+# Batch a_09: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 450 ---
+text:   Remove from heat.
+tokens: [0]Remove [1]from [2]heat [3].
+
+--- gold_id 451 ---
+text:   Let stand 5 minutes.
+tokens: [0]Let [1]stand [2]5 [3]minutes [4].
+
+--- gold_id 452 ---
+text:   Cover, reduce heat to medium, and cook 15 minutes or until peppers are tender, stirring frequently.
+tokens: [0]Cover [1], [2]reduce [3]heat [4]to [5]medium [6], [7]and [8]cook [9]15 [10]minutes [11]or [12]until [13]peppers [14]are [15]tender [16], [17]stirring [18]frequently [19].
+
+--- gold_id 453 ---
+text:   Add fillets, and sprinkle with lemon juice, pepper, and salt.
+tokens: [0]Add [1]fillets [2], [3]and [4]sprinkle [5]with [6]lemon [7]juice [8], [9]pepper [10], [11]and [12]salt [13].
+
+--- gold_id 454 ---
+text:   Drain chops on paper towels, and pour off remaining grease in skillet.
+tokens: [0]Drain [1]chops [2]on [3]paper [4]towels [5], [6]and [7]pour [8]off [9]remaining [10]grease [11]in [12]skillet [13].
+
+--- gold_id 455 ---
+text:   Bring to a boil.
+tokens: [0]Bring [1]to [2]a [3]boil [4].
+
+--- gold_id 456 ---
+text:   Gradually add one-fourth hot mixture into yolk mixture; whisk back into remaining hot mixture.
+tokens: [0]Gradually [1]add [2]one-fourth [3]hot [4]mixture [5]into [6]yolk [7]mixture [8]; [9]whisk [10]back [11]into [12]remaining [13]hot [14]mixture [15].
+
+--- gold_id 457 ---
+text:   Tip: Chop all your vegetables and herbs in the morning so when you come home from work, the recipe is a cinch to complete.
+tokens: [0]Tip [1]: [2]Chop [3]all [4]your [5]vegetables [6]and [7]herbs [8]in [9]the [10]morning [11]so [12]when [13]you [14]come [15]home [16]from [17]work [18], [19]the [20]recipe [21]is [22]a [23]cinch [24]to [25]complete [26].
+
+--- gold_id 458 ---
+text:   Place 1 teaspoon oil in an electric skillet; heat to 375°.
+tokens: [0]Place [1]1 [2]teaspoon [3]oil [4]in [5]an [6]electric [7]skillet [8]; [9]heat [10]to [11]375 [12]° [13].
+
+--- gold_id 459 ---
+text:   Add beans; sprinkle with pepper and salt.
+tokens: [0]Add [1]beans [2]; [3]sprinkle [4]with [5]pepper [6]and [7]salt [8].
+
+--- gold_id 460 ---
+text:   Cook, uncovered and undisturbed, until oil separates from the sauce and most of the liquid has evaporated, about 30 minutes.
+tokens: [0]Cook [1], [2]uncovered [3]and [4]undisturbed [5], [6]until [7]oil [8]separates [9]from [10]the [11]sauce [12]and [13]most [14]of [15]the [16]liquid [17]has [18]evaporated [19], [20]about [21]30 [22]minutes [23].
+
+--- gold_id 461 ---
+text:   Place in plastic or wax paper sandwich bags, and freeze at least 1 hour.
+tokens: [0]Place [1]in [2]plastic [3]or [4]wax [5]paper [6]sandwich [7]bags [8], [9]and [10]freeze [11]at [12]least [13]1 [14]hour [15].
+
+--- gold_id 462 ---
+text:   Top with burger mixture; sprinkle with cheese.
+tokens: [0]Top [1]with [2]burger [3]mixture [4]; [5]sprinkle [6]with [7]cheese [8].
+
+--- gold_id 463 ---
+text:   Place sugar and remaining 3 ingredients in a small bowl; stir well.
+tokens: [0]Place [1]sugar [2]and [3]remaining [4]3 [5]ingredients [6]in [7]a [8]small [9]bowl [10]; [11]stir [12]well [13].
+
+--- gold_id 464 ---
+text:   Set aside.
+tokens: [0]Set [1]aside [2].
+
+--- gold_id 465 ---
+text:   Stir in liqueur and sugar; let stand at least 5 minutes before serving to let sugar dissolve.
+tokens: [0]Stir [1]in [2]liqueur [3]and [4]sugar [5]; [6]let [7]stand [8]at [9]least [10]5 [11]minutes [12]before [13]serving [14]to [15]let [16]sugar [17]dissolve [18].
+
+--- gold_id 466 ---
+text:   Turn oven off; cool meringues in closed oven for at least 2 hours or until completely dry.
+tokens: [0]Turn [1]oven [2]off [3]; [4]cool [5]meringues [6]in [7]closed [8]oven [9]for [10]at [11]least [12]2 [13]hours [14]or [15]until [16]completely [17]dry [18].
+
+--- gold_id 467 ---
+text:   Cook ground beef in a large skillet over medium-high heat, stirring until it crumbles and is no longer pink.
+tokens: [0]Cook [1]ground [2]beef [3]in [4]a [5]large [6]skillet [7]over [8]medium-high [9]heat [10], [11]stirring [12]until [13]it [14]crumbles [15]and [16]is [17]no [18]longer [19]pink [20].
+
+--- gold_id 468 ---
+text:   Braise at 300° for 15 minutes.
+tokens: [0]Braise [1]at [2]300 [3]° [4]for [5]15 [6]minutes [7].
+
+--- gold_id 469 ---
+text:   Add flour mixture and buttermilk alternately to sugar mixture, beginning and ending with flour mixture; beat well after each addition.
+tokens: [0]Add [1]flour [2]mixture [3]and [4]buttermilk [5]alternately [6]to [7]sugar [8]mixture [9], [10]beginning [11]and [12]ending [13]with [14]flour [15]mixture [16]; [17]beat [18]well [19]after [20]each [21]addition [22].
+
+--- gold_id 470 ---
+text:   Garnish with lemon and lime slices and serve with sides of roasted new potatoes and steamed broccoli, if desired.
+tokens: [0]Garnish [1]with [2]lemon [3]and [4]lime [5]slices [6]and [7]serve [8]with [9]sides [10]of [11]roasted [12]new [13]potatoes [14]and [15]steamed [16]broccoli [17], [18]if [19]desired [20].
+
+--- gold_id 471 ---
+text:   Add lamb and onion, and cook 5 minutes over medium-high heat or until the lamb is browned.
+tokens: [0]Add [1]lamb [2]and [3]onion [4], [5]and [6]cook [7]5 [8]minutes [9]over [10]medium-high [11]heat [12]or [13]until [14]the [15]lamb [16]is [17]browned [18].
+
+--- gold_id 472 ---
+text:   Let the cake return to cool room temperature before serving.
+tokens: [0]Let [1]the [2]cake [3]return [4]to [5]cool [6]room [7]temperature [8]before [9]serving [10].
+
+--- gold_id 473 ---
+text:   Reduce the heat to low, cover the pot, and cook for 45 minutes, stirring occasionally.
+tokens: [0]Reduce [1]the [2]heat [3]to [4]low [5], [6]cover [7]the [8]pot [9], [10]and [11]cook [12]for [13]45 [14]minutes [15], [16]stirring [17]occasionally [18].
+
+--- gold_id 474 ---
+text:   Cook potatoes in batches until they are all used up.
+tokens: [0]Cook [1]potatoes [2]in [3]batches [4]until [5]they [6]are [7]all [8]used [9]up [10].
+
+--- gold_id 475 ---
+text:   Preheat the oven to 375 degrees F.
+tokens: [0]Preheat [1]the [2]oven [3]to [4]375 [5]degrees [6]F [7].
+
+--- gold_id 476 ---
+text:   Strain vodka into bottle and discard chilis.
+tokens: [0]Strain [1]vodka [2]into [3]bottle [4]and [5]discard [6]chilis [7].
+
+--- gold_id 477 ---
+text:   Brush the grilled side with extra-virgin olive oil and tomato sauce and put the pizzas back on the grill for 3 minutes.
+tokens: [0]Brush [1]the [2]grilled [3]side [4]with [5]extra-virgin [6]olive [7]oil [8]and [9]tomato [10]sauce [11]and [12]put [13]the [14]pizzas [15]back [16]on [17]the [18]grill [19]for [20]3 [21]minutes [22].
+
+--- gold_id 478 ---
+text:   Meanwhile, drain mushrooms through a strainer.
+tokens: [0]Meanwhile [1], [2]drain [3]mushrooms [4]through [5]a [6]strainer [7].
+
+--- gold_id 479 ---
+text:   Cover, turn heat to low, and simmer gently for 60 to 75 minutes or until the meat is tender.
+tokens: [0]Cover [1], [2]turn [3]heat [4]to [5]low [6], [7]and [8]simmer [9]gently [10]for [11]60 [12]to [13]75 [14]minutes [15]or [16]until [17]the [18]meat [19]is [20]tender [21].
+
+--- gold_id 480 ---
+text:   Evenly drizzle condensed milk on top.
+tokens: [0]Evenly [1]drizzle [2]condensed [3]milk [4]on [5]top [6].
+
+--- gold_id 481 ---
+text:   Whisk to combine and season to taste with salt and pepper.
+tokens: [0]Whisk [1]to [2]combine [3]and [4]season [5]to [6]taste [7]with [8]salt [9]and [10]pepper [11].
+
+--- gold_id 482 ---
+text:   Adjust oven rack to center position and preheat oven to 350°F
+tokens: [0]Adjust [1]oven [2]rack [3]to [4]center [5]position [6]and [7]preheat [8]oven [9]to [10]350 [11]° [12]F
+
+--- gold_id 483 ---
+text:   Set aside.
+tokens: [0]Set [1]aside [2].
+
+--- gold_id 484 ---
+text:   Let stand, covered, for 5 minutes.
+tokens: [0]Let [1]stand [2], [3]covered [4], [5]for [6]5 [7]minutes [8].
+
+--- gold_id 485 ---
+text:   Bake at 350° for 30-35 minutes or until a toothpick inserted in the center comes out clean.
+tokens: [0]Bake [1]at [2]350 [3]° [4]for [5]30-35 [6]minutes [7]or [8]until [9]a [10]toothpick [11]inserted [12]in [13]the [14]center [15]comes [16]out [17]clean [18].
+
+--- gold_id 486 ---
+text:   Sprinkle over squash mixture.
+tokens: [0]Sprinkle [1]over [2]squash [3]mixture [4].
+
+--- gold_id 487 ---
+text:   over medium heat; add a portion of dough.
+tokens: [0]over [1]medium [2]heat [3]; [4]add [5]a [6]portion [7]of [8]dough [9].
+
+--- gold_id 488 ---
+text:   Stir in the spinach; heat through.
+tokens: [0]Stir [1]in [2]the [3]spinach [4]; [5]heat [6]through [7].
+
+--- gold_id 489 ---
+text:   Fold in nuts.
+tokens: [0]Fold [1]in [2]nuts [3].
+
+--- gold_id 490 ---
+text:   Cut ice cream into 16 slices, each 3x2-1/2x1 in. Place ice cream slice between two chocolate cookies; wrap in plastic.
+tokens: [0]Cut [1]ice [2]cream [3]into [4]16 [5]slices [6], [7]each [8]3x2-1 [9]/ [10]2x1 [11]in [12]. [13]Place [14]ice [15]cream [16]slice [17]between [18]two [19]chocolate [20]cookies [21]; [22]wrap [23]in [24]plastic [25].
+
+--- gold_id 491 ---
+text:   In a 1-qt. glass container, layer flour mixture, brown sugar, 1/2 cup chocolate chips, cranberries, walnuts, oats and remaining chips.
+tokens: [0]In [1]a [2]1-qt [3]. [4]glass [5]container [6], [7]layer [8]flour [9]mixture [10], [11]brown [12]sugar [13], [14]1 [15]/ [16]2 [17]cup [18]chocolate [19]chips [20], [21]cranberries [22], [23]walnuts [24], [25]oats [26]and [27]remaining [28]chips [29].
+
+--- gold_id 492 ---
+text:   Remove from heat; stir in extracts and salt.
+tokens: [0]Remove [1]from [2]heat [3]; [4]stir [5]in [6]extracts [7]and [8]salt [9].
+
+--- gold_id 493 ---
+text:   Beat in the sour cream, chocolate and extract.
+tokens: [0]Beat [1]in [2]the [3]sour [4]cream [5], [6]chocolate [7]and [8]extract [9].
+
+--- gold_id 494 ---
+text:   Place the basil, cheese and garlic in a food processor; cover and pulse until chopped.
+tokens: [0]Place [1]the [2]basil [3], [4]cheese [5]and [6]garlic [7]in [8]a [9]food [10]processor [11]; [12]cover [13]and [14]pulse [15]until [16]chopped [17].
+
+--- gold_id 495 ---
+text:   Drain meatballs on paper towels; transfer to a serving dish.
+tokens: [0]Drain [1]meatballs [2]on [3]paper [4]towels [5]; [6]transfer [7]to [8]a [9]serving [10]dish [11].
+
+--- gold_id 496 ---
+text:   Remove from heat; stir in extracts.
+tokens: [0]Remove [1]from [2]heat [3]; [4]stir [5]in [6]extracts [7].
+
+--- gold_id 497 ---
+text:   Arrange on a covered cake board, forming a mummy.
+tokens: [0]Arrange [1]on [2]a [3]covered [4]cake [5]board [6], [7]forming [8]a [9]mummy [10].
+
+--- gold_id 498 ---
+text:   Turn and baste with some of the reserved vinaigrette.
+tokens: [0]Turn [1]and [2]baste [3]with [4]some [5]of [6]the [7]reserved [8]vinaigrette [9].
+
+--- gold_id 499 ---
+text:   In a large container, combine cucumbers, onions, jalapenos and salt.
+tokens: [0]In [1]a [2]large [3]container [4], [5]combine [6]cucumbers [7], [8]onions [9], [10]jalapenos [11]and [12]salt [13].

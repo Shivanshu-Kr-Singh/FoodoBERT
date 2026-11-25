@@ -1,0 +1,91 @@
+{
+ "name": "FoodoBERT culinary NER gold test set",
+ "version": "v1",
+ "created": "2026-10-28",
+ "n_sentences": 1000,
+ "n_recipes": 997,
+ "n_tokens": 11988,
+ "n_spans": 2961,
+ "n_sentences_with_entity": 923,
+ "label_set": [
+  "INGREDIENT",
+  "PROCESS",
+  "STATE",
+  "UTENSIL",
+  "CUISINE"
+ ],
+ "encoding": "BIO2",
+ "label_distribution": {
+  "INGREDIENT": {
+   "spans": 1371,
+   "sentences": 660,
+   "tokens": 1716
+  },
+  "PROCESS": {
+   "spans": 1055,
+   "sentences": 788,
+   "tokens": 1059
+  },
+  "STATE": {
+   "spans": 115,
+   "sentences": 99,
+   "tokens": 130
+  },
+  "UTENSIL": {
+   "spans": 420,
+   "sentences": 348,
+   "tokens": 567
+  },
+  "CUISINE": {
+   "spans": 0,
+   "sentences": 0,
+   "tokens": 0
+  }
+ },
+ "o_token_share": 0.7104,
+ "agreement": {
+  "token_kappa": {
+   "status": "computed",
+   "n_sentences": 150,
+   "n_sentences_skipped_token_mismatch": 0,
+   "n_tokens": 1246,
+   "observed_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "interpretation": "almost perfect"
+  },
+  "entity_micro_f1": 1.0,
+  "entity_per_label_f1": {
+   "INGREDIENT": 1.0,
+   "PROCESS": 1.0,
+   "STATE": 1.0,
+   "UTENSIL": 1.0,
+   "CUISINE": null
+  },
+  "n_overlap": 150,
+  "n_disagreeing_sentences": 0,
+  "note": "both passes by the same LLM annotator: self-consistency, not human inter-annotator agreement"
+ },
+ "n_adjudicated": 150,
+ "n_audit_fixed_sentences": 0,
+ "provenance": {
+  "annotator": "llm:claude-opus-5.5",
+  "annotation_mode": "blind_span_annotation",
+  "human_verified": false,
+  "blind_to_silver_prefill": true,
+  "guidelines": "annotations/culinary_ner/guidelines.md (v1.1 clarifications)",
+  "decisions": "annotations/culinary_ner/gold/work/DECISIONS.md",
+  "sampling": {
+   "partition": "test",
+   "gold_id_0_799": "Week-6 build_gold_substrate (reservoir, seed 42)",
+   "gold_id_800_999": "extend_gold_substrate (reservoir, seed 43, excluding existing (recipe_id, sent_idx))",
+   "min_chars": 10,
+   "overlap_subset": "gold_id 0-149 (double-annotated, adjudicated)"
+  },
+  "final_tags": "pass A for non-overlap rows; adjudicated tags for overlap rows; then consistency-audit fixes"
+ },
+ "files": {
+  "jsonl": "annotations/culinary_ner/gold/gold_test_v1.jsonl",
+  "csv": "annotations/culinary_ner/gold/gold_test_v1.csv",
+  "jsonl_sha256": "2769fce54d7c467c27040e94b562bd95b33276cfb2f48deabe773e13be1f0a83"
+ }
+}

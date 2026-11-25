@@ -1,0 +1,30 @@
+{
+ "model": "models/foodobert_v1_ner_small",
+ "n_recipes": 200,
+ "seed": 2024,
+ "triples": 38362,
+ "triples_per_recipe": 191.8,
+ "entities": 5744,
+ "by_label": {
+  "INGREDIENT": 2586,
+  "PROCESS": 1989,
+  "UTENSIL": 656,
+  "STATE": 513
+ },
+ "mean_entity_confidence": 0.7533,
+ "ingredient_mentions": 2586,
+ "kg_link_rate": 0.9258,
+ "usda_link_rate": 0.7873,
+ "process_mentions": 1989,
+ "process_link_rate": 0.912,
+ "agreement_all": {
+  "precision": 0.5232,
+  "recall": 0.4734,
+  "f1": 0.4971
+ },
+ "agreement_ingredient_lines": {
+  "precision": 0.5958,
+  "recall": 0.4139,
+  "f1": 0.4885
+ }
+}

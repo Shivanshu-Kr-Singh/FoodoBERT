@@ -1,0 +1,50 @@
+{"gold_id": 800, "spans": [[0, 0, "PROCESS", "Cook"], [1, 1, "INGREDIENT", "rivels"], [5, 5, "INGREDIENT", "broth"]], "notes": "rivels = small dumplings, a named food (I1, I18); until done = target (S3)"}
+{"gold_id": 801, "spans": [], "notes": "serve hot = serving temperature (S3)"}
+{"gold_id": 802, "spans": []}
+{"gold_id": 803, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "cheese"]]}
+{"gold_id": 804, "spans": [[0, 0, "PROCESS", "Slice"], [4, 4, "INGREDIENT", "pumpkin"]], "notes": "top of = part noun before of + food (I7d, I9b); off = particle (P6)"}
+{"gold_id": 805, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "cornstarch"], [3, 3, "INGREDIENT", "water"]]}
+{"gold_id": 806, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "flour"], [3, 3, "INGREDIENT", "hazelnuts"]]}
+{"gold_id": 807, "spans": [[2, 2, "PROCESS", "bake"]], "notes": "turn = O (P2)"}
+{"gold_id": 808, "spans": [[1, 1, "UTENSIL", "bowl"], [3, 3, "PROCESS", "beat"], [5, 5, "INGREDIENT", "eggs"], [7, 7, "INGREDIENT", "milk"], [9, 9, "INGREDIENT", "salt"], [11, 11, "INGREDIENT", "pepper"]]}
+{"gold_id": 809, "spans": [[0, 0, "PROCESS", "Stir"], [6, 7, "INGREDIENT", "powdered sugar"], [9, 9, "PROCESS", "blend"]], "notes": "remaining ingredients = O (I4); powdered sugar lexicalized (I10b)"}
+{"gold_id": 810, "spans": [[0, 0, "PROCESS", "Drain"], [2, 2, "PROCESS", "rinse"], [4, 4, "STATE", "cold"], [5, 5, "INGREDIENT", "water"]]}
+{"gold_id": 811, "spans": [[0, 0, "PROCESS", "Stir"], [2, 2, "INGREDIENT", "milk"], [4, 4, "INGREDIENT", "cheese"]]}
+{"gold_id": 812, "spans": [[0, 0, "PROCESS", "Brown"], [1, 1, "INGREDIENT", "steak"]], "notes": "sides = food surface (I9b)"}
+{"gold_id": 813, "spans": []}
+{"gold_id": 814, "spans": [[3, 3, "PROCESS", "cool"]], "notes": "set aside = O (P2); to cool = purpose infinitive of a technique (P10b)"}
+{"gold_id": 815, "spans": [], "notes": "serves hot = serving temperature (S3)"}
+{"gold_id": 816, "spans": [[0, 0, "PROCESS", "Cool"]]}
+{"gold_id": 817, "spans": []}
+{"gold_id": 818, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 819, "spans": [[0, 0, "PROCESS", "Mix"]]}
+{"gold_id": 820, "spans": []}
+{"gold_id": 821, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 822, "spans": [[4, 4, "PROCESS", "beat"], [6, 6, "UTENSIL", "mixer"], [12, 12, "PROCESS", "beating"], [14, 15, "INGREDIENT", "powdered sugar"], [17, 17, "INGREDIENT", "shortening"], [19, 19, "INGREDIENT", "vanilla"]]}
+{"gold_id": 823, "spans": [], "notes": "storage note (G6)"}
+{"gold_id": 824, "spans": [[9, 9, "PROCESS", "freeze"], [10, 10, "INGREDIENT", "milk"], [13, 13, "INGREDIENT", "fruit"], [15, 15, "PROCESS", "add"], [16, 17, "INGREDIENT", "imitation flavoring"]], "notes": "nutrition fat / calories = O (G6b); 'freeze milk' read literally as an imperative; omit = recipe planning, O (P2f); imitation = variety (I2)"}
+{"gold_id": 825, "spans": [[1, 1, "PROCESS", "simmer"]], "notes": "let simmer (P10)"}
+{"gold_id": 826, "spans": [[0, 0, "PROCESS", "Spread"], [2, 2, "INGREDIENT", "beans"]]}
+{"gold_id": 827, "spans": [[1, 1, "INGREDIENT", "berries"], [9, 9, "PROCESS", "cook"], [12, 12, "INGREDIENT", "berries"], [14, 14, "STATE", "mashed"]], "notes": "pop = result verb with the food as subject (P8b, P8c); lower heat (P4); until ... mashed = predicative crushing participle (S2c)"}
+{"gold_id": 828, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "flour"], [3, 3, "PROCESS", "beat"]]}
+{"gold_id": 829, "spans": [[0, 0, "PROCESS", "Stir"], [4, 4, "INGREDIENT", "flour"], [7, 7, "INGREDIENT", "dough"]], "notes": "remaining = O (I3); make / handle = O (P2)"}
+{"gold_id": 830, "spans": [[1, 1, "UTENSIL", "bowl"], [2, 2, "PROCESS", "mix"]]}
+{"gold_id": 831, "spans": [[0, 0, "PROCESS", "Beat"]]}
+{"gold_id": 832, "spans": [[0, 0, "PROCESS", "Mix"], [1, 1, "INGREDIENT", "potatoes"], [3, 3, "INGREDIENT", "onions"], [5, 6, "INGREDIENT", "bell pepper"], [9, 9, "UTENSIL", "bowl"]]}
+{"gold_id": 833, "spans": [[0, 0, "PROCESS", "Blend"], [1, 1, "INGREDIENT", "margarine"], [3, 3, "INGREDIENT", "sugar"], [5, 5, "INGREDIENT", "vanilla"], [7, 8, "UTENSIL", "mixing bowl"]]}
+{"gold_id": 834, "spans": [[0, 0, "PROCESS", "Cook"], [2, 2, "INGREDIENT", "vegetables"]]}
+{"gold_id": 835, "spans": []}
+{"gold_id": 836, "spans": [[0, 0, "PROCESS", "Pierce"], [1, 1, "INGREDIENT", "cake"], [4, 4, "UTENSIL", "fork"]]}
+{"gold_id": 837, "spans": [[0, 0, "PROCESS", "Pour"], [2, 2, "INGREDIENT", "broccoli"]]}
+{"gold_id": 838, "spans": [[0, 0, "PROCESS", "Mix"]]}
+{"gold_id": 839, "spans": [[0, 0, "PROCESS", "Mix"], [1, 1, "INGREDIENT", "eggs"], [3, 3, "INGREDIENT", "milk"], [5, 5, "PROCESS", "spoon"], [7, 7, "INGREDIENT", "chilies"]]}
+{"gold_id": 840, "spans": [[1, 2, "INGREDIENT", "bread crumbs"]], "notes": "put = O (P2); top = location (I9b)"}
+{"gold_id": 841, "spans": [[0, 0, "PROCESS", "Beat"], [3, 3, "UTENSIL", "bowl"], [5, 6, "UTENSIL", "rotary beater"], [14, 15, "INGREDIENT", "egg whites"]], "notes": "stiff / not dry = texture targets (S3, S8); rotary = type modifier (U2, U14)"}
+{"gold_id": 842, "spans": [[0, 0, "PROCESS", "Fold"], [2, 2, "INGREDIENT", "apples"], [4, 4, "INGREDIENT", "nuts"], [6, 7, "INGREDIENT", "Cool Whip"]]}
+{"gold_id": 843, "spans": [[0, 0, "PROCESS", "Cut"], [2, 3, "UTENSIL", "cookie cutters"]]}
+{"gold_id": 844, "spans": [[0, 0, "PROCESS", "Marinate"], [6, 6, "PROCESS", "simmer"], [8, 8, "INGREDIENT", "pork"], [10, 10, "INGREDIENT", "chicken"]]}
+{"gold_id": 845, "spans": [[1, 1, "INGREDIENT", "margarine"], [5, 5, "UTENSIL", "bowl"]]}
+{"gold_id": 846, "spans": [[0, 0, "PROCESS", "Soften"], [1, 2, "INGREDIENT", "ice cream"], [5, 5, "PROCESS", "mix"]], "notes": "Soften as an instruction = PROCESS like melt / thaw (P1f); to mix = purpose infinitive (P10b)"}
+{"gold_id": 847, "spans": [[0, 0, "PROCESS", "Preheat"], [1, 1, "UTENSIL", "oven"]]}
+{"gold_id": 848, "spans": [[0, 0, "PROCESS", "Sift"]], "notes": "dry ingredients = O (I4)"}
+{"gold_id": 849, "spans": [[0, 0, "PROCESS", "Pour"], [5, 6, "UTENSIL", "tube pan"], [8, 8, "PROCESS", "bake"], [14, 14, "UTENSIL", "oven"]], "notes": "greased and floured = utensil conditions (S4)"}

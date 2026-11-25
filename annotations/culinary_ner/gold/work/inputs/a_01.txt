@@ -1,0 +1,202 @@
+# Batch a_01: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 50 ---
+text:   Stir every 10 minutes to form course crumbs - cool - divide in half.
+tokens: [0]Stir [1]every [2]10 [3]minutes [4]to [5]form [6]course [7]crumbs [8]- [9]cool [10]- [11]divide [12]in [13]half [14].
+
+--- gold_id 51 ---
+text:   Pour over top of cheese.
+tokens: [0]Pour [1]over [2]top [3]of [4]cheese [5].
+
+--- gold_id 52 ---
+text:   Stir in remaining ingredients.
+tokens: [0]Stir [1]in [2]remaining [3]ingredients [4].
+
+--- gold_id 53 ---
+text:   Blend all filling ingredients.
+tokens: [0]Blend [1]all [2]filling [3]ingredients [4].
+
+--- gold_id 54 ---
+text:   pieces are tender and well browned.
+tokens: [0]pieces [1]are [2]tender [3]and [4]well [5]browned [6].
+
+--- gold_id 55 ---
+text:   6-8 servings.
+tokens: [0]6-8 [1]servings [2].
+
+--- gold_id 56 ---
+text:   Have fingers greased.
+tokens: [0]Have [1]fingers [2]greased [3].
+
+--- gold_id 57 ---
+text:   The longer you soak them, the better, but at least 15 minutes before frying.
+tokens: [0]The [1]longer [2]you [3]soak [4]them [5], [6]the [7]better [8], [9]but [10]at [11]least [12]15 [13]minutes [14]before [15]frying [16].
+
+--- gold_id 58 ---
+text:   Lightly beat eggs.
+tokens: [0]Lightly [1]beat [2]eggs [3].
+
+--- gold_id 59 ---
+text:   Chill until slightly thickened.
+tokens: [0]Chill [1]until [2]slightly [3]thickened [4].
+
+--- gold_id 60 ---
+text:   Serve pineapple and sauce with chicken.
+tokens: [0]Serve [1]pineapple [2]and [3]sauce [4]with [5]chicken [6].
+
+--- gold_id 61 ---
+text:   In a bowl, beat together eggs, cream, milk, mustard, salt and pepper.
+tokens: [0]In [1]a [2]bowl [3], [4]beat [5]together [6]eggs [7], [8]cream [9], [10]milk [11], [12]mustard [13], [14]salt [15]and [16]pepper [17].
+
+--- gold_id 62 ---
+text:   Gradually beat in sweetened condensed milk until smooth.
+tokens: [0]Gradually [1]beat [2]in [3]sweetened [4]condensed [5]milk [6]until [7]smooth [8].
+
+--- gold_id 63 ---
+text:   Break up broccoli and cauliflower into large bowl.
+tokens: [0]Break [1]up [2]broccoli [3]and [4]cauliflower [5]into [6]large [7]bowl [8].
+
+--- gold_id 64 ---
+text:   Press remainder of mixture in a 9 x 13-inch pan.
+tokens: [0]Press [1]remainder [2]of [3]mixture [4]in [5]a [6]9 [7]x [8]13-inch [9]pan [10].
+
+--- gold_id 65 ---
+text:   Cook stirring often.
+tokens: [0]Cook [1]stirring [2]often [3].
+
+--- gold_id 66 ---
+text:   Top with olives.
+tokens: [0]Top [1]with [2]olives [3].
+
+--- gold_id 67 ---
+text:   Bake 10 minutes.
+tokens: [0]Bake [1]10 [2]minutes [3].
+
+--- gold_id 68 ---
+text:   Cook over low heat to a boil.
+tokens: [0]Cook [1]over [2]low [3]heat [4]to [5]a [6]boil [7].
+
+--- gold_id 69 ---
+text:   Bake 55 minutes at 300°.
+tokens: [0]Bake [1]55 [2]minutes [3]at [4]300 [5]° [6].
+
+--- gold_id 70 ---
+text:   Mix the brown sugar, granulated sugar, butter or margarine and eggs and cream together.
+tokens: [0]Mix [1]the [2]brown [3]sugar [4], [5]granulated [6]sugar [7], [8]butter [9]or [10]margarine [11]and [12]eggs [13]and [14]cream [15]together [16].
+
+--- gold_id 71 ---
+text:   Mix to coat well.
+tokens: [0]Mix [1]to [2]coat [3]well [4].
+
+--- gold_id 72 ---
+text:   Add sausage.
+tokens: [0]Add [1]sausage [2].
+
+--- gold_id 73 ---
+text:   Spoon into 2 greased and floured 9 x 5 x 3-inch loaf pans.
+tokens: [0]Spoon [1]into [2]2 [3]greased [4]and [5]floured [6]9 [7]x [8]5 [9]x [10]3-inch [11]loaf [12]pans [13].
+
+--- gold_id 74 ---
+text:   Pour into pie shell.
+tokens: [0]Pour [1]into [2]pie [3]shell [4].
+
+--- gold_id 75 ---
+text:   Make day before and keep in refrigerator.
+tokens: [0]Make [1]day [2]before [3]and [4]keep [5]in [6]refrigerator [7].
+
+--- gold_id 76 ---
+text:   Blend until thick and smooth.
+tokens: [0]Blend [1]until [2]thick [3]and [4]smooth [5].
+
+--- gold_id 77 ---
+text:   Then uncovered for 30 minutes.
+tokens: [0]Then [1]uncovered [2]for [3]30 [4]minutes [5].
+
+--- gold_id 78 ---
+text:   Add 7-Up and beat well.
+tokens: [0]Add [1]7-Up [2]and [3]beat [4]well [5].
+
+--- gold_id 79 ---
+text:   Place on greased cookie sheet, one-inch apart.
+tokens: [0]Place [1]on [2]greased [3]cookie [4]sheet [5], [6]one-inch [7]apart [8].
+
+--- gold_id 80 ---
+text:   Sprinkle half of coconut and pecans over caramel.
+tokens: [0]Sprinkle [1]half [2]of [3]coconut [4]and [5]pecans [6]over [7]caramel [8].
+
+--- gold_id 81 ---
+text:   Mix all ingredients until well blended.
+tokens: [0]Mix [1]all [2]ingredients [3]until [4]well [5]blended [6].
+
+--- gold_id 82 ---
+text:   Make pie mix as directed.
+tokens: [0]Make [1]pie [2]mix [3]as [4]directed [5].
+
+--- gold_id 83 ---
+text:   Add flour.
+tokens: [0]Add [1]flour [2].
+
+--- gold_id 84 ---
+text:   Bake 55 minutes at 300°.
+tokens: [0]Bake [1]55 [2]minutes [3]at [4]300 [5]° [6].
+
+--- gold_id 85 ---
+text:   and add to above mixture.
+tokens: [0]and [1]add [2]to [3]above [4]mixture [5].
+
+--- gold_id 86 ---
+text:   Peel off paper cups and share with a friend.
+tokens: [0]Peel [1]off [2]paper [3]cups [4]and [5]share [6]with [7]a [8]friend [9].
+
+--- gold_id 87 ---
+text:   Arrange beef on bottom of baking dish.
+tokens: [0]Arrange [1]beef [2]on [3]bottom [4]of [5]baking [6]dish [7].
+
+--- gold_id 88 ---
+text:   Combine chicken and cornstarch.
+tokens: [0]Combine [1]chicken [2]and [3]cornstarch [4].
+
+--- gold_id 89 ---
+text:   Invert onto greased cookie sheet; remove paper.
+tokens: [0]Invert [1]onto [2]greased [3]cookie [4]sheet [5]; [6]remove [7]paper [8].
+
+--- gold_id 90 ---
+text:   Sprinkle with cheese and potato chips.
+tokens: [0]Sprinkle [1]with [2]cheese [3]and [4]potato [5]chips [6].
+
+--- gold_id 91 ---
+text:   Beat eggs slightly.
+tokens: [0]Beat [1]eggs [2]slightly [3].
+
+--- gold_id 92 ---
+text:   Stir in potatoes.
+tokens: [0]Stir [1]in [2]potatoes [3].
+
+--- gold_id 93 ---
+text:   Add 1/2 cup butter and 1 small onion to the potatoes.
+tokens: [0]Add [1]1 [2]/ [3]2 [4]cup [5]butter [6]and [7]1 [8]small [9]onion [10]to [11]the [12]potatoes [13].
+
+--- gold_id 94 ---
+text:   In a casserole dish, place carrots, potato and onion.
+tokens: [0]In [1]a [2]casserole [3]dish [4], [5]place [6]carrots [7], [8]potato [9]and [10]onion [11].
+
+--- gold_id 95 ---
+text:   Most of the orange candy will be dissolved.
+tokens: [0]Most [1]of [2]the [3]orange [4]candy [5]will [6]be [7]dissolved [8].
+
+--- gold_id 96 ---
+text:   Turn into pie shell.
+tokens: [0]Turn [1]into [2]pie [3]shell [4].
+
+--- gold_id 97 ---
+text:   Bake for 45 to 50 minutes or until set.
+tokens: [0]Bake [1]for [2]45 [3]to [4]50 [5]minutes [6]or [7]until [8]set [9].
+
+--- gold_id 98 ---
+text:   Broil 3 inches from heat for about 5 minutes or until brown.
+tokens: [0]Broil [1]3 [2]inches [3]from [4]heat [5]for [6]about [7]5 [8]minutes [9]or [10]until [11]brown [12].
+
+--- gold_id 99 ---
+text:   Pour into pie plate.
+tokens: [0]Pour [1]into [2]pie [3]plate [4].

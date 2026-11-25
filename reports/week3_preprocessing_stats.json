@@ -1,0 +1,43 @@
+{
+ "n_recipes": 2231142,
+ "n_ingredient_lines": 19471271,
+ "n_ingredients_named": 19471271,
+ "n_ingredients_high_conf": 18024751,
+ "n_fraction_repairs": 569655,
+ "n_steps_total": 19317200,
+ "n_recipes_with_temperature": 762277,
+ "n_recipes_with_time": 1657293,
+ "n_recipes_with_quantity": 651324,
+ "n_instruction_quantities": 1313024,
+ "n_ner_terms": 18337059,
+ "partition_counts": {
+  "train": 1786259,
+  "val": 222952,
+  "test": 221931
+ },
+ "source_counts": {
+  "Gathered": 1643098,
+  "Recipes1M": 588044
+ },
+ "config": {
+  "chunksize": 100000,
+  "nrows": null,
+  "plain": false,
+  "seed": 42,
+  "min_vocab_count": 5
+ },
+ "elapsed_seconds": 1592.8,
+ "recipes_per_second": 1400.8,
+ "ingredient_vocab_size": 1069814,
+ "ingredient_vocab_kept": 87296,
+ "process_vocab_size": 85,
+ "outputs": {
+  "recipes_jsonl": "<PROJECT_ROOT>/data/processed/recipes_clean.jsonl.gz",
+  "ingredient_vocabulary": "<PROJECT_ROOT>/data/processed/ingredient_vocabulary.json",
+  "cooking_process_vocabulary": "<PROJECT_ROOT>/data/processed/cooking_process_vocabulary.json",
+  "unit_vocabulary": "<PROJECT_ROOT>/data/processed/unit_vocabulary.json",
+  "stats": "<PROJECT_ROOT>/data/processed/week3_preprocessing_stats.json"
+ },
+ "pct_ingredients_named": 100.0,
+ "pct_ingredients_high_conf": 92.57
+}

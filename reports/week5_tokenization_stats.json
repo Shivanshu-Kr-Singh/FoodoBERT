@@ -1,0 +1,1399 @@
+{
+ "tokenizer": "bert-base-uncased",
+ "probe_set": {
+  "label": "probe_terms",
+  "n_terms": 9,
+  "avg_fragmentation": 3.3333,
+  "weighted_avg_fragmentation": null,
+  "total_pieces": 30,
+  "total_term_occurrences": 0,
+  "histogram": {
+   "2": 2,
+   "3": 3,
+   "4": 3,
+   "5": 1
+  },
+  "weighted_histogram": {
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  },
+  "pct_in_vocab": 0.0,
+  "pct_fragmented_gt4": 11.11,
+  "worst": [
+   {
+    "term": "panch phoron",
+    "n_pieces": 5,
+    "pieces": "pan ##ch ph ##oro ##n",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "garam masala",
+    "n_pieces": 4,
+    "pieces": "ga ##ram mas ##ala",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "cacciatore",
+    "n_pieces": 4,
+    "pieces": "ca ##cci ##ator ##e",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "mise en place",
+    "n_pieces": 4,
+    "pieces": "mis ##e en place",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "tandoori",
+    "n_pieces": 3,
+    "pieces": "tan ##door ##i",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "béchamel",
+    "n_pieces": 3,
+    "pieces": "be ##cha ##mel",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "al dente",
+    "n_pieces": 3,
+    "pieces": "al dent ##e",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "julienne",
+    "n_pieces": 2,
+    "pieces": "julien ##ne",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "roux",
+    "n_pieces": 2,
+    "pieces": "ro ##ux",
+    "corpus_count": 0,
+    "category": null
+   }
+  ]
+ },
+ "probe_terms": [
+  {
+   "term": "garam masala",
+   "n_pieces": 4,
+   "pieces": "ga ##ram mas ##ala",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "tandoori",
+   "n_pieces": 3,
+   "pieces": "tan ##door ##i",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "panch phoron",
+   "n_pieces": 5,
+   "pieces": "pan ##ch ph ##oro ##n",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "julienne",
+   "n_pieces": 2,
+   "pieces": "julien ##ne",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "béchamel",
+   "n_pieces": 3,
+   "pieces": "be ##cha ##mel",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "cacciatore",
+   "n_pieces": 4,
+   "pieces": "ca ##cci ##ator ##e",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "roux",
+   "n_pieces": 2,
+   "pieces": "ro ##ux",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "mise en place",
+   "n_pieces": 4,
+   "pieces": "mis ##e en place",
+   "corpus_count": 0,
+   "category": null
+  },
+  {
+   "term": "al dente",
+   "n_pieces": 3,
+   "pieces": "al dent ##e",
+   "corpus_count": 0,
+   "category": null
+  }
+ ],
+ "english_baseline": {
+  "label": "english_baseline",
+  "n_terms": 16,
+  "avg_fragmentation": 1.0625,
+  "weighted_avg_fragmentation": null,
+  "total_pieces": 17,
+  "total_term_occurrences": 0,
+  "histogram": {
+   "1": 15,
+   "2": 1
+  },
+  "weighted_histogram": {
+   "1": 0,
+   "2": 0
+  },
+  "pct_in_vocab": 93.75,
+  "pct_fragmented_gt4": 0.0,
+  "worst": [
+   {
+    "term": "bake",
+    "n_pieces": 2,
+    "pieces": "ba ##ke",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "water",
+    "n_pieces": 1,
+    "pieces": "water",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "sugar",
+    "n_pieces": 1,
+    "pieces": "sugar",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "salt",
+    "n_pieces": 1,
+    "pieces": "salt",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "butter",
+    "n_pieces": 1,
+    "pieces": "butter",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "flour",
+    "n_pieces": 1,
+    "pieces": "flour",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "egg",
+    "n_pieces": 1,
+    "pieces": "egg",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "milk",
+    "n_pieces": 1,
+    "pieces": "milk",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "oil",
+    "n_pieces": 1,
+    "pieces": "oil",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "the",
+    "n_pieces": 1,
+    "pieces": "the",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "and",
+    "n_pieces": 1,
+    "pieces": "and",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "with",
+    "n_pieces": 1,
+    "pieces": "with",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "cook",
+    "n_pieces": 1,
+    "pieces": "cook",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "heat",
+    "n_pieces": 1,
+    "pieces": "heat",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "add",
+    "n_pieces": 1,
+    "pieces": "add",
+    "corpus_count": 0,
+    "category": null
+   },
+   {
+    "term": "stir",
+    "n_pieces": 1,
+    "pieces": "stir",
+    "corpus_count": 0,
+    "category": null
+   }
+  ]
+ },
+ "category_summary": {
+  "n_terms_by_category": {
+   "INGREDIENT": 87247,
+   "PROCESS": 85,
+   "STATE": 46,
+   "UTENSIL": 77,
+   "CUISINE": 9,
+   "FOOD_TERM": 0
+  },
+  "corpus_occurrences_by_category": {
+   "INGREDIENT": 18214504,
+   "PROCESS": 18414660,
+   "STATE": 0,
+   "UTENSIL": 0,
+   "CUISINE": 0,
+   "FOOD_TERM": 0
+  },
+  "total_terms": 87464
+ },
+ "fragmentation_overall": {
+  "label": "culinary_vocabulary",
+  "n_terms": 87371,
+  "avg_fragmentation": 4.951,
+  "weighted_avg_fragmentation": 1.93,
+  "total_pieces": 432575,
+  "total_term_occurrences": 35865344,
+  "histogram": {
+   "1": 873,
+   "2": 8061,
+   "3": 16496,
+   "4": 17830,
+   "5": 15141,
+   "6": 10837,
+   "7": 7230,
+   "8": 4425,
+   "9": 2720,
+   "10": 1603,
+   "11": 887,
+   "12": 457,
+   "13": 276,
+   "14": 160,
+   "15": 106,
+   "16": 91,
+   "17": 50,
+   "18": 47,
+   "19": 24,
+   "20": 24,
+   "21": 11,
+   "22": 5,
+   "23": 4,
+   "24": 3,
+   "25": 2,
+   "26": 1,
+   "27": 4,
+   "28": 1,
+   "30": 1,
+   "31": 1
+  },
+  "weighted_histogram": {
+   "1": 18648076,
+   "2": 8580971,
+   "3": 4592459,
+   "4": 2344978,
+   "5": 865069,
+   "6": 418284,
+   "7": 195489,
+   "8": 94407,
+   "9": 66119,
+   "10": 26251,
+   "11": 11957,
+   "12": 6204,
+   "13": 4215,
+   "14": 2633,
+   "15": 2847,
+   "16": 1805,
+   "17": 1538,
+   "18": 857,
+   "19": 331,
+   "20": 365,
+   "21": 118,
+   "22": 75,
+   "23": 69,
+   "24": 44,
+   "25": 23,
+   "26": 6,
+   "27": 40,
+   "28": 5,
+   "30": 17,
+   "31": 92
+  },
+  "pct_in_vocab": 1.0,
+  "pct_fragmented_gt4": 50.49,
+  "worst": [
+   {
+    "term": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant. the food network kitchens chefs have not tested this recipe",
+    "n_pieces": 31,
+    "pieces": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant . the food network kitchens chefs have not tested this recipe",
+    "corpus_count": 92,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant. the fn chefs have not tested this recipe",
+    "n_pieces": 30,
+    "pieces": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant . the f ##n chefs have not tested this recipe",
+    "corpus_count": 17,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "large rind from a hunk of parmigiano-reggiano cheese or a few small pieces rind perhaps saved-up",
+    "n_pieces": 28,
+    "pieces": "large ri ##nd from a hu ##nk of par ##mi ##gia ##no - reg ##gia ##no cheese or a few small pieces ri ##nd perhaps saved - up",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "crisco butter flavor all-vegetable shortening or 1/2 stick crisco baking sticks butter flavor all-vegetable shortening",
+    "n_pieces": 27,
+    "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 1 / 2 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+    "corpus_count": 15,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "crisco butter flavor all-vegetable shortening or 3/4 stick crisco baking sticks butter flavor all-vegetable shortening",
+    "n_pieces": 27,
+    "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 3 / 4 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+    "corpus_count": 11,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "crisco butter flavor all-vegetable shortening or 1/4 stick crisco baking sticks butter flavor all-vegetable shortening",
+    "n_pieces": 27,
+    "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 1 / 4 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+    "corpus_count": 9,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "crisco® butter flavor all-vegetable shortening or 1 stick crisco® baking sticks butter flavor all-vegetable shortening",
+    "n_pieces": 27,
+    "pieces": "cr ##is ##co ##® butter flavor all - vegetable short ##ening or 1 stick cr ##is ##co ##® baking sticks butter flavor all - vegetable short ##ening",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "pillsbury refrigerated crescent dinner rolls or 1 can pillsbury crescent recipe creations refrigerated flaky dough sheet",
+    "n_pieces": 26,
+    "pieces": "pills ##bury ref ##ri ##ger ##ated crescent dinner rolls or 1 can pills ##bury crescent recipe creations ref ##ri ##ger ##ated fl ##ak ##y dough sheet",
+    "corpus_count": 6,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "crisco butter flavor all-vegetable shortening or 1 stick crisco baking sticks butter flavor all-vegetable shortening",
+    "n_pieces": 25,
+    "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 1 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+    "corpus_count": 16,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "pillsbury refrigerated crescent dinner rolls or 1 can pillsbury crescent recipe creations refrigerated seamless dough sheet",
+    "n_pieces": 25,
+    "pieces": "pills ##bury ref ##ri ##ger ##ated crescent dinner rolls or 1 can pills ##bury crescent recipe creations ref ##ri ##ger ##ated seam ##less dough sheet",
+    "corpus_count": 7,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "zest and 1 tbsp. juice from 1 lemon safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 24,
+    "pieces": "ze ##st and 1 tbs ##p . juice from 1 lemon safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 21,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 lb. extra-lean beef king sooper's 1 lb for $3.99 thru 02/09",
+    "n_pieces": 24,
+    "pieces": "/ 2 lb . extra - lean beef king soo ##per ' s 1 lb for $ 3 . 99 thru 02 / 09",
+    "corpus_count": 18,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "zest and 2 tbsp. juice from 1 lemon safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 24,
+    "pieces": "ze ##st and 2 tbs ##p . juice from 1 lemon safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "tilapia fillets walmart supercenter 1 pkg for $10.98 thru 02/14",
+    "n_pieces": 23,
+    "pieces": "til ##ap ##ia fill ##ets wal ##mart super ##cent ##er 1 p ##k ##g for $ 10 . 98 thru 02 / 14",
+    "corpus_count": 44,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "roccos how low can you go low-fat marinara sauce or store-bought low-fat marinara sauce",
+    "n_pieces": 23,
+    "pieces": "rocco ##s how low can you go low - fat marina ##ra sauce or store - bought low - fat marina ##ra sauce",
+    "corpus_count": 13,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "small boneless skinless chicken thighs king sooper's 1 lb for $1.19 thru 02/09",
+    "n_pieces": 23,
+    "pieces": "small bone ##less skin ##less chicken thighs king soo ##per ' s 1 lb for $ 1 . 19 thru 02 / 09",
+    "corpus_count": 7,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "each 80% lean beef patties king sooper's 1 lb for $3.99 thru 02/09",
+    "n_pieces": 23,
+    "pieces": "each 80 % lean beef patti ##es king soo ##per ' s 1 lb for $ 3 . 99 thru 02 / 09",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 lb. lean beef king sooper's 1 lb for $3.99 thru 02/09",
+    "n_pieces": 22,
+    "pieces": "/ 2 lb . lean beef king soo ##per ' s 1 lb for $ 3 . 99 thru 02 / 09",
+    "corpus_count": 30,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "boneless skinless chicken thighs king sooper's 1 lb for $1.19 thru 02/09",
+    "n_pieces": 22,
+    "pieces": "bone ##less skin ##less chicken thighs king soo ##per ' s 1 lb for $ 1 . 19 thru 02 / 09",
+    "corpus_count": 24,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "skin-on salmon fillets walmart supercenter 1 lb for $5.00 thru 02/14",
+    "n_pieces": 22,
+    "pieces": "skin - on salmon fill ##ets wal ##mart super ##cent ##er 1 lb for $ 5 . 00 thru 02 / 14",
+    "corpus_count": 10,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "bouquet garni made with a bay leaf and a couple of sprigs each thyme and parsley",
+    "n_pieces": 22,
+    "pieces": "bouquet ga ##rn ##i made with a bay leaf and a couple of sp ##ri ##gs each thy ##me and par ##sley",
+    "corpus_count": 6,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "oscar mayer 18-22 slice count bacon flat pak rite aid 2 for $7.00 thru 02/06",
+    "n_pieces": 22,
+    "pieces": "oscar mayer 18 - 22 slice count bacon flat pak rite aid 2 for $ 7 . 00 thru 02 / 06",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "skinless salmon fillets walmart supercenter 1 lb for $5.00 thru 02/14",
+    "n_pieces": 21,
+    "pieces": "skin ##less salmon fill ##ets wal ##mart super ##cent ##er 1 lb for $ 5 . 00 thru 02 / 14",
+    "corpus_count": 29,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 lb. beef king sooper's 1 lb for $3.99 thru 02/09",
+    "n_pieces": 21,
+    "pieces": "/ 2 lb . beef king soo ##per ' s 1 lb for $ 3 . 99 thru 02 / 09",
+    "corpus_count": 13,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "swanson chicken broth or swanson certified organic chicken broth or swanson natural goodness chicken broth",
+    "n_pieces": 21,
+    "pieces": "swans ##on chicken bro ##th or swans ##on certified organic chicken bro ##th or swans ##on natural goodness chicken bro ##th",
+    "corpus_count": 13,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 tbsp. lemon zest safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 21,
+    "pieces": "/ 2 tbs ##p . lemon ze ##st safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 10,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "campbell's condensed cream of mushroom soup or campbell's condensed 98% fat free cream of mushroom soup",
+    "n_pieces": 21,
+    "pieces": "campbell ' s condensed cream of mushroom soup or campbell ' s condensed 98 % fat free cream of mushroom soup",
+    "corpus_count": 10,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 lb. baking potatoes safeway 2 pkg for $5.00 thru 02/09",
+    "n_pieces": 21,
+    "pieces": "/ 2 lb . baking potatoes safe ##way 2 p ##k ##g for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 9,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "salmon fillet or steak walmart supercenter 1 lb for $5.00 thru 02/14",
+    "n_pieces": 21,
+    "pieces": "salmon fill ##et or steak wal ##mart super ##cent ##er 1 lb for $ 5 . 00 thru 02 / 14",
+    "corpus_count": 8,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 lb. extra-lean beef safeway 1 lb for $3.99 thru 02/09",
+    "n_pieces": 21,
+    "pieces": "/ 2 lb . extra - lean beef safe ##way 1 lb for $ 3 . 99 thru 02 / 09",
+    "corpus_count": 7,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 tsp. lemon zest safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 21,
+    "pieces": "/ 2 ts ##p . lemon ze ##st safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 7,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 cups miracle whip calorie-wise spread family dollar $3.50 thru 02/07",
+    "n_pieces": 21,
+    "pieces": "/ 2 cups miracle whip cal ##ori ##e - wise spread family dollar $ 3 . 50 thru 02 / 07",
+    "corpus_count": 6,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 tsp. lime zest safeway 3 ct for $1.00 thru 02/09",
+    "n_pieces": 21,
+    "pieces": "/ 2 ts ##p . lime ze ##st safe ##way 3 ct for $ 1 . 00 thru 02 / 09",
+    "corpus_count": 6,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "extra-lean beef king sooper's 1 lb for $3.99 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "extra - lean beef king soo ##per ' s 1 lb for $ 3 . 99 thru 02 / 09",
+    "corpus_count": 169,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "small cauliflower florets safeway 1 lb for $1.99 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "small ca ##uli ##flower fl ##ore ##ts safe ##way 1 lb for $ 1 . 99 thru 02 / 09",
+    "corpus_count": 25,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "chicken drumsticks king sooper's 1 lb for $1.19 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "chicken drums ##tick ##s king soo ##per ' s 1 lb for $ 1 . 19 thru 02 / 09",
+    "corpus_count": 21,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "kraft 2% milk sharp cheddar singles target 2 for $5.00 thru 02/06",
+    "n_pieces": 20,
+    "pieces": "kraft 2 % milk sharp che ##dda ##r singles target 2 for $ 5 . 00 thru 02 / 06",
+    "corpus_count": 16,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 teaspoons snipped dill or 1/2 teaspoon dill weed",
+    "n_pieces": 20,
+    "pieces": "/ 2 tea ##sp ##oons s ##ni ##pped dil ##l or 1 / 2 tea ##sp ##oon dil ##l weed",
+    "corpus_count": 12,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "each salmon fillets walmart supercenter 1 lb for $5.00 thru 02/14",
+    "n_pieces": 20,
+    "pieces": "each salmon fill ##ets wal ##mart super ##cent ##er 1 lb for $ 5 . 00 thru 02 / 14",
+    "corpus_count": 11,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "kraft greek vinaigrette with feta cheese and oregano dressing made with extra virgin olive oil",
+    "n_pieces": 20,
+    "pieces": "kraft greek vin ##ai ##gre ##tte with fe ##ta cheese and ore ##gano dressing made with extra virgin olive oil",
+    "corpus_count": 10,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "plus 2 tablespoons unbleached pastry flour or unbleached all-purpose flour",
+    "n_pieces": 20,
+    "pieces": "plus 2 tables ##poo ##ns un ##ble ##ache ##d pastry flour or un ##ble ##ache ##d all - purpose flour",
+    "corpus_count": 9,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "broiler-fryer chicken safeway 1 lb for $1.99 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "bro ##ile ##r - fry ##er chicken safe ##way 1 lb for $ 1 . 99 thru 02 / 09",
+    "corpus_count": 8,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "zest and juice from 1 lemon safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "ze ##st and juice from 1 lemon safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 8,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "peel and juice from 1 medium lemon safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "peel and juice from 1 medium lemon safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 7,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "slivered onions king sooper's 1 lb for $0.99 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "sl ##iver ##ed onions king soo ##per ' s 1 lb for $ 0 . 99 thru 02 / 09",
+    "corpus_count": 7,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "1/2 cups part-skim mozzarella cheese or mozzarella-style soy cheese",
+    "n_pieces": 20,
+    "pieces": "1 / 2 cups part - ski ##m mo ##zza ##rella cheese or mo ##zza ##rella - style soy cheese",
+    "corpus_count": 6,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "zest and juice from 1 lime safeway 3 ct for $1.00 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "ze ##st and juice from 1 lime safe ##way 3 ct for $ 1 . 00 thru 02 / 09",
+    "corpus_count": 6,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 cups onions king sooper's 1 lb for $0.99 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "/ 2 cups onions king soo ##per ' s 1 lb for $ 0 . 99 thru 02 / 09",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 tbsp. lemon juice safeway 4 ct for $5.00 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "/ 2 tbs ##p . lemon juice safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   },
+   {
+    "term": "/2 tbsp. lime juice safeway 3 ct for $1.00 thru 02/09",
+    "n_pieces": 20,
+    "pieces": "/ 2 tbs ##p . lime juice safe ##way 3 ct for $ 1 . 00 thru 02 / 09",
+    "corpus_count": 5,
+    "category": "INGREDIENT"
+   }
+  ]
+ },
+ "fragmentation_by_category": {
+  "INGREDIENT": {
+   "label": "INGREDIENT",
+   "n_terms": 87156,
+   "avg_fragmentation": 4.9588,
+   "weighted_avg_fragmentation": 2.5187,
+   "total_pieces": 432186,
+   "total_term_occurrences": 17910129,
+   "histogram": {
+    "1": 784,
+    "2": 7978,
+    "3": 16458,
+    "4": 17825,
+    "5": 15141,
+    "6": 10837,
+    "7": 7230,
+    "8": 4425,
+    "9": 2720,
+    "10": 1603,
+    "11": 887,
+    "12": 457,
+    "13": 276,
+    "14": 160,
+    "15": 106,
+    "16": 91,
+    "17": 50,
+    "18": 47,
+    "19": 24,
+    "20": 24,
+    "21": 11,
+    "22": 5,
+    "23": 4,
+    "24": 3,
+    "25": 2,
+    "26": 1,
+    "27": 4,
+    "28": 1,
+    "30": 1,
+    "31": 1
+   },
+   "weighted_histogram": {
+    "1": 5261384,
+    "2": 5355203,
+    "3": 3492646,
+    "4": 2102036,
+    "5": 865069,
+    "6": 418284,
+    "7": 195489,
+    "8": 94407,
+    "9": 66119,
+    "10": 26251,
+    "11": 11957,
+    "12": 6204,
+    "13": 4215,
+    "14": 2633,
+    "15": 2847,
+    "16": 1805,
+    "17": 1538,
+    "18": 857,
+    "19": 331,
+    "20": 365,
+    "21": 118,
+    "22": 75,
+    "23": 69,
+    "24": 44,
+    "25": 23,
+    "26": 6,
+    "27": 40,
+    "28": 5,
+    "30": 17,
+    "31": 92
+   },
+   "pct_in_vocab": 0.9,
+   "pct_fragmented_gt4": 50.61,
+   "worst": [
+    {
+     "term": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant. the food network kitchens chefs have not tested this recipe",
+     "n_pieces": 31,
+     "pieces": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant . the food network kitchens chefs have not tested this recipe",
+     "corpus_count": 92,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant. the fn chefs have not tested this recipe",
+     "n_pieces": 30,
+     "pieces": "this recipe was provided by professional chefs and has been scaled down from a bulk recipe provided by a restaurant . the f ##n chefs have not tested this recipe",
+     "corpus_count": 17,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "large rind from a hunk of parmigiano-reggiano cheese or a few small pieces rind perhaps saved-up",
+     "n_pieces": 28,
+     "pieces": "large ri ##nd from a hu ##nk of par ##mi ##gia ##no - reg ##gia ##no cheese or a few small pieces ri ##nd perhaps saved - up",
+     "corpus_count": 5,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "crisco butter flavor all-vegetable shortening or 1/2 stick crisco baking sticks butter flavor all-vegetable shortening",
+     "n_pieces": 27,
+     "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 1 / 2 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+     "corpus_count": 15,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "crisco butter flavor all-vegetable shortening or 3/4 stick crisco baking sticks butter flavor all-vegetable shortening",
+     "n_pieces": 27,
+     "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 3 / 4 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+     "corpus_count": 11,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "crisco butter flavor all-vegetable shortening or 1/4 stick crisco baking sticks butter flavor all-vegetable shortening",
+     "n_pieces": 27,
+     "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 1 / 4 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+     "corpus_count": 9,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "crisco® butter flavor all-vegetable shortening or 1 stick crisco® baking sticks butter flavor all-vegetable shortening",
+     "n_pieces": 27,
+     "pieces": "cr ##is ##co ##® butter flavor all - vegetable short ##ening or 1 stick cr ##is ##co ##® baking sticks butter flavor all - vegetable short ##ening",
+     "corpus_count": 5,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "pillsbury refrigerated crescent dinner rolls or 1 can pillsbury crescent recipe creations refrigerated flaky dough sheet",
+     "n_pieces": 26,
+     "pieces": "pills ##bury ref ##ri ##ger ##ated crescent dinner rolls or 1 can pills ##bury crescent recipe creations ref ##ri ##ger ##ated fl ##ak ##y dough sheet",
+     "corpus_count": 6,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "crisco butter flavor all-vegetable shortening or 1 stick crisco baking sticks butter flavor all-vegetable shortening",
+     "n_pieces": 25,
+     "pieces": "cr ##is ##co butter flavor all - vegetable short ##ening or 1 stick cr ##is ##co baking sticks butter flavor all - vegetable short ##ening",
+     "corpus_count": 16,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "pillsbury refrigerated crescent dinner rolls or 1 can pillsbury crescent recipe creations refrigerated seamless dough sheet",
+     "n_pieces": 25,
+     "pieces": "pills ##bury ref ##ri ##ger ##ated crescent dinner rolls or 1 can pills ##bury crescent recipe creations ref ##ri ##ger ##ated seam ##less dough sheet",
+     "corpus_count": 7,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "zest and 1 tbsp. juice from 1 lemon safeway 4 ct for $5.00 thru 02/09",
+     "n_pieces": 24,
+     "pieces": "ze ##st and 1 tbs ##p . juice from 1 lemon safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+     "corpus_count": 21,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "/2 lb. extra-lean beef king sooper's 1 lb for $3.99 thru 02/09",
+     "n_pieces": 24,
+     "pieces": "/ 2 lb . extra - lean beef king soo ##per ' s 1 lb for $ 3 . 99 thru 02 / 09",
+     "corpus_count": 18,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "zest and 2 tbsp. juice from 1 lemon safeway 4 ct for $5.00 thru 02/09",
+     "n_pieces": 24,
+     "pieces": "ze ##st and 2 tbs ##p . juice from 1 lemon safe ##way 4 ct for $ 5 . 00 thru 02 / 09",
+     "corpus_count": 5,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "tilapia fillets walmart supercenter 1 pkg for $10.98 thru 02/14",
+     "n_pieces": 23,
+     "pieces": "til ##ap ##ia fill ##ets wal ##mart super ##cent ##er 1 p ##k ##g for $ 10 . 98 thru 02 / 14",
+     "corpus_count": 44,
+     "category": "INGREDIENT"
+    },
+    {
+     "term": "roccos how low can you go low-fat marinara sauce or store-bought low-fat marinara sauce",
+     "n_pieces": 23,
+     "pieces": "rocco ##s how low can you go low - fat marina ##ra sauce or store - bought low - fat marina ##ra sauce",
+     "corpus_count": 13,
+     "category": "INGREDIENT"
+    }
+   ]
+  },
+  "PROCESS": {
+   "label": "PROCESS",
+   "n_terms": 83,
+   "avg_fragmentation": 1.6988,
+   "weighted_avg_fragmentation": 1.3428,
+   "total_pieces": 141,
+   "total_term_occurrences": 17955215,
+   "histogram": {
+    "1": 44,
+    "2": 23,
+    "3": 13,
+    "4": 3
+   },
+   "weighted_histogram": {
+    "1": 13386692,
+    "2": 3225768,
+    "3": 1099813,
+    "4": 242942
+   },
+   "pct_in_vocab": 53.01,
+   "pct_fragmented_gt4": 0.0,
+   "worst": [
+    {
+     "term": "refrigerate",
+     "n_pieces": 4,
+     "pieces": "ref ##ri ##ger ##ate",
+     "corpus_count": 235244,
+     "category": "PROCESS"
+    },
+    {
+     "term": "deglaze",
+     "n_pieces": 4,
+     "pieces": "de ##gl ##az ##e",
+     "corpus_count": 7377,
+     "category": "PROCESS"
+    },
+    {
+     "term": "deglazing",
+     "n_pieces": 4,
+     "pieces": "de ##gl ##azi ##ng",
+     "corpus_count": 321,
+     "category": "PROCESS"
+    },
+    {
+     "term": "sprinkle",
+     "n_pieces": 3,
+     "pieces": "sp ##rin ##kle",
+     "corpus_count": 483814,
+     "category": "PROCESS"
+    },
+    {
+     "term": "preheat",
+     "n_pieces": 3,
+     "pieces": "pre ##hea ##t",
+     "corpus_count": 434998,
+     "category": "PROCESS"
+    },
+    {
+     "term": "garnish",
+     "n_pieces": 3,
+     "pieces": "ga ##rn ##ish",
+     "corpus_count": 129888,
+     "category": "PROCESS"
+    },
+    {
+     "term": "stir-fry",
+     "n_pieces": 3,
+     "pieces": "stir - fry",
+     "corpus_count": 24968,
+     "category": "PROCESS"
+    },
+    {
+     "term": "caramelize",
+     "n_pieces": 3,
+     "pieces": "cara ##mel ##ize",
+     "corpus_count": 17396,
+     "category": "PROCESS"
+    },
+    {
+     "term": "deep-fry",
+     "n_pieces": 3,
+     "pieces": "deep - fry",
+     "corpus_count": 2991,
+     "category": "PROCESS"
+    },
+    {
+     "term": "parboil",
+     "n_pieces": 3,
+     "pieces": "par ##bo ##il",
+     "corpus_count": 2244,
+     "category": "PROCESS"
+    },
+    {
+     "term": "pan-fry",
+     "n_pieces": 3,
+     "pieces": "pan - fry",
+     "corpus_count": 1717,
+     "category": "PROCESS"
+    },
+    {
+     "term": "caramelise",
+     "n_pieces": 3,
+     "pieces": "cara ##mel ##ise",
+     "corpus_count": 812,
+     "category": "PROCESS"
+    },
+    {
+     "term": "flambe",
+     "n_pieces": 3,
+     "pieces": "fl ##am ##be",
+     "corpus_count": 362,
+     "category": "PROCESS"
+    },
+    {
+     "term": "parboiled",
+     "n_pieces": 3,
+     "pieces": "par ##bo ##iled",
+     "corpus_count": 343,
+     "category": "PROCESS"
+    },
+    {
+     "term": "shallow-fry",
+     "n_pieces": 3,
+     "pieces": "shallow - fry",
+     "corpus_count": 200,
+     "category": "PROCESS"
+    }
+   ]
+  },
+  "STATE": {
+   "label": "STATE",
+   "n_terms": 46,
+   "avg_fragmentation": 1.5435,
+   "weighted_avg_fragmentation": null,
+   "total_pieces": 71,
+   "total_term_occurrences": 0,
+   "histogram": {
+    "1": 25,
+    "2": 17,
+    "3": 4
+   },
+   "weighted_histogram": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "pct_in_vocab": 54.35,
+   "pct_fragmented_gt4": 0.0,
+   "worst": [
+    {
+     "term": "deboned",
+     "n_pieces": 3,
+     "pieces": "de ##bone ##d",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "deveined",
+     "n_pieces": 3,
+     "pieces": "dev ##ein ##ed",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "pre-cooked",
+     "n_pieces": 3,
+     "pieces": "pre - cooked",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "uncooked",
+     "n_pieces": 3,
+     "pieces": "un ##co ##oked",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "coarsely",
+     "n_pieces": 2,
+     "pieces": "coarse ##ly",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "cored",
+     "n_pieces": 2,
+     "pieces": "core ##d",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "diced",
+     "n_pieces": 2,
+     "pieces": "dice ##d",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "grated",
+     "n_pieces": 2,
+     "pieces": "gr ##ated",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "halved",
+     "n_pieces": 2,
+     "pieces": "hal ##ved",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "julienned",
+     "n_pieces": 2,
+     "pieces": "julien ##ned",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "levelled",
+     "n_pieces": 2,
+     "pieces": "level ##led",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "mashed",
+     "n_pieces": 2,
+     "pieces": "mas ##hed",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "minced",
+     "n_pieces": 2,
+     "pieces": "min ##ced",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "pureed",
+     "n_pieces": 2,
+     "pieces": "pure ##ed",
+     "corpus_count": 0,
+     "category": "STATE"
+    },
+    {
+     "term": "puréed",
+     "n_pieces": 2,
+     "pieces": "pure ##ed",
+     "corpus_count": 0,
+     "category": "STATE"
+    }
+   ]
+  },
+  "UTENSIL": {
+   "label": "UTENSIL",
+   "n_terms": 77,
+   "avg_fragmentation": 2.1818,
+   "weighted_avg_fragmentation": null,
+   "total_pieces": 168,
+   "total_term_occurrences": 0,
+   "histogram": {
+    "1": 11,
+    "2": 43,
+    "3": 21,
+    "4": 2
+   },
+   "weighted_histogram": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0
+   },
+   "pct_in_vocab": 14.29,
+   "pct_fragmented_gt4": 0.0,
+   "worst": [
+    {
+     "term": "casserole dish",
+     "n_pieces": 4,
+     "pieces": "cass ##ero ##le dish",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "chef's knife",
+     "n_pieces": 4,
+     "pieces": "chef ' s knife",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "skewers",
+     "n_pieces": 3,
+     "pieces": "sk ##ew ##ers",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "toothpick",
+     "n_pieces": 3,
+     "pieces": "tooth ##pic ##k",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "skewer",
+     "n_pieces": 3,
+     "pieces": "sk ##ew ##er",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "broiler",
+     "n_pieces": 3,
+     "pieces": "bro ##ile ##r",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "casserole",
+     "n_pieces": 3,
+     "pieces": "cass ##ero ##le",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "whisk",
+     "n_pieces": 3,
+     "pieces": "w ##his ##k",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "muffin pan",
+     "n_pieces": 3,
+     "pieces": "mu ##ffin pan",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "muffin tin",
+     "n_pieces": 3,
+     "pieces": "mu ##ffin tin",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "frying pan",
+     "n_pieces": 3,
+     "pieces": "fry ##ing pan",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "pressure cooker",
+     "n_pieces": 3,
+     "pieces": "pressure cooke ##r",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "thermometer",
+     "n_pieces": 3,
+     "pieces": "the ##rm ##ometer",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "paring knife",
+     "n_pieces": 3,
+     "pieces": "par ##ing knife",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    },
+    {
+     "term": "slow cooker",
+     "n_pieces": 3,
+     "pieces": "slow cooke ##r",
+     "corpus_count": 0,
+     "category": "UTENSIL"
+    }
+   ]
+  },
+  "CUISINE": {
+   "label": "CUISINE",
+   "n_terms": 9,
+   "avg_fragmentation": 1.0,
+   "weighted_avg_fragmentation": null,
+   "total_pieces": 9,
+   "total_term_occurrences": 0,
+   "histogram": {
+    "1": 9
+   },
+   "weighted_histogram": {
+    "1": 0
+   },
+   "pct_in_vocab": 100.0,
+   "pct_fragmented_gt4": 0.0,
+   "worst": [
+    {
+     "term": "italian",
+     "n_pieces": 1,
+     "pieces": "italian",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "american",
+     "n_pieces": 1,
+     "pieces": "american",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "thai",
+     "n_pieces": 1,
+     "pieces": "thai",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "greek",
+     "n_pieces": 1,
+     "pieces": "greek",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "chinese",
+     "n_pieces": 1,
+     "pieces": "chinese",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "french",
+     "n_pieces": 1,
+     "pieces": "french",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "mexican",
+     "n_pieces": 1,
+     "pieces": "mexican",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "indian",
+     "n_pieces": 1,
+     "pieces": "indian",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    },
+    {
+     "term": "japanese",
+     "n_pieces": 1,
+     "pieces": "japanese",
+     "corpus_count": 0,
+     "category": "CUISINE"
+    }
+   ]
+  }
+ },
+ "analyze_top_n": null,
+ "outputs": {
+  "culinary_vocabulary_csv": "<PROJECT_ROOT>/tokenizer/culinary_vocab/culinary_vocabulary.csv",
+  "culinary_vocabulary_json": "<PROJECT_ROOT>/tokenizer/culinary_vocab/culinary_vocabulary.json",
+  "added_tokens": "<PROJECT_ROOT>/tokenizer/culinary_vocab/expanded/added_tokens.json",
+  "expansion_summary": "<PROJECT_ROOT>/tokenizer/culinary_vocab/expanded/expansion_summary.json"
+ },
+ "expansion": {
+  "n_added_tokens": 2000,
+  "total_tokens_saved": 25722957,
+  "avg_pieces_of_added": 4.226,
+  "min_value_score": 1545,
+  "max_value_score": 1682280,
+  "by_category": {
+   "INGREDIENT": 1965,
+   "PROCESS": 35
+  }
+ }
+}

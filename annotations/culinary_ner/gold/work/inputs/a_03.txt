@@ -1,0 +1,202 @@
+# Batch a_03: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 150 ---
+text:   Mix dry Jell-O, milk and coconut slowly.
+tokens: [0]Mix [1]dry [2]Jell-O [3], [4]milk [5]and [6]coconut [7]slowly [8].
+
+--- gold_id 151 ---
+text:   Rub in margarine.
+tokens: [0]Rub [1]in [2]margarine [3].
+
+--- gold_id 152 ---
+text:   Pour in pastry shell.
+tokens: [0]Pour [1]in [2]pastry [3]shell [4].
+
+--- gold_id 153 ---
+text:   Stir in morsels.
+tokens: [0]Stir [1]in [2]morsels [3].
+
+--- gold_id 154 ---
+text:   Keep remaining dough refrigerated until ready to roll.
+tokens: [0]Keep [1]remaining [2]dough [3]refrigerated [4]until [5]ready [6]to [7]roll [8].
+
+--- gold_id 155 ---
+text:   Place in greased 8 x 8 x 2-inch pan.
+tokens: [0]Place [1]in [2]greased [3]8 [4]x [5]8 [6]x [7]2-inch [8]pan [9].
+
+--- gold_id 156 ---
+text:   Add cumin.
+tokens: [0]Add [1]cumin [2].
+
+--- gold_id 157 ---
+text:   Add remaining ingredients.
+tokens: [0]Add [1]remaining [2]ingredients [3].
+
+--- gold_id 158 ---
+text:   Bake, uncovered, for 2 hours at 325°.
+tokens: [0]Bake [1], [2]uncovered [3], [4]for [5]2 [6]hours [7]at [8]325 [9]° [10].
+
+--- gold_id 159 ---
+text:   Preheat shallow pan with 2 tablespoons oil/butter.
+tokens: [0]Preheat [1]shallow [2]pan [3]with [4]2 [5]tablespoons [6]oil [7]/ [8]butter [9].
+
+--- gold_id 160 ---
+text:   Bake at 450° for 15 to 20 minutes or until fish flakes easily with fork.
+tokens: [0]Bake [1]at [2]450 [3]° [4]for [5]15 [6]to [7]20 [8]minutes [9]or [10]until [11]fish [12]flakes [13]easily [14]with [15]fork [16].
+
+--- gold_id 161 ---
+text:   Cover with chicken.
+tokens: [0]Cover [1]with [2]chicken [3].
+
+--- gold_id 162 ---
+text:   Add peaches.
+tokens: [0]Add [1]peaches [2].
+
+--- gold_id 163 ---
+text:   Puree 1/4 cup milk and almonds in blender until smooth; stop frequently to scrape down sides of blender.
+tokens: [0]Puree [1]1 [2]/ [3]4 [4]cup [5]milk [6]and [7]almonds [8]in [9]blender [10]until [11]smooth [12]; [13]stop [14]frequently [15]to [16]scrape [17]down [18]sides [19]of [20]blender [21].
+
+--- gold_id 164 ---
+text:   Drain off water.
+tokens: [0]Drain [1]off [2]water [3].
+
+--- gold_id 165 ---
+text:   Spread into 10-inch baking pan.
+tokens: [0]Spread [1]into [2]10-inch [3]baking [4]pan [5].
+
+--- gold_id 166 ---
+text:   Cover and chill overnight.
+tokens: [0]Cover [1]and [2]chill [3]overnight [4].
+
+--- gold_id 167 ---
+text:   Roast uncovered for 45 minutes to an hour.
+tokens: [0]Roast [1]uncovered [2]for [3]45 [4]minutes [5]to [6]an [7]hour [8].
+
+--- gold_id 168 ---
+text:   Leave in pan until cooled.
+tokens: [0]Leave [1]in [2]pan [3]until [4]cooled [5].
+
+--- gold_id 169 ---
+text:   Beat in a bowl at medium speed the butter and sugar for 2 minutes.
+tokens: [0]Beat [1]in [2]a [3]bowl [4]at [5]medium [6]speed [7]the [8]butter [9]and [10]sugar [11]for [12]2 [13]minutes [14].
+
+--- gold_id 170 ---
+text:   In a bowl, put the box of Jell-O with 1 cup boiling water.
+tokens: [0]In [1]a [2]bowl [3], [4]put [5]the [6]box [7]of [8]Jell-O [9]with [10]1 [11]cup [12]boiling [13]water [14].
+
+--- gold_id 171 ---
+text:   Keeps several weeks.
+tokens: [0]Keeps [1]several [2]weeks [3].
+
+--- gold_id 172 ---
+text:   Stir to mix.
+tokens: [0]Stir [1]to [2]mix [3].
+
+--- gold_id 173 ---
+text:   Pour in remaining batter.
+tokens: [0]Pour [1]in [2]remaining [3]batter [4].
+
+--- gold_id 174 ---
+text:   Boil butter and sugar for 3 minutes; pour over crackers.
+tokens: [0]Boil [1]butter [2]and [3]sugar [4]for [5]3 [6]minutes [7]; [8]pour [9]over [10]crackers [11].
+
+--- gold_id 175 ---
+text:   May want to drain before serving.
+tokens: [0]May [1]want [2]to [3]drain [4]before [5]serving [6].
+
+--- gold_id 176 ---
+text:   Add beaten eggs and molasses.
+tokens: [0]Add [1]beaten [2]eggs [3]and [4]molasses [5].
+
+--- gold_id 177 ---
+text:   Mix dry ingredients together.
+tokens: [0]Mix [1]dry [2]ingredients [3]together [4].
+
+--- gold_id 178 ---
+text:   Cook until tender.
+tokens: [0]Cook [1]until [2]tender [3].
+
+--- gold_id 179 ---
+text:   Rinse with cold water; drain.
+tokens: [0]Rinse [1]with [2]cold [3]water [4]; [5]drain [6].
+
+--- gold_id 180 ---
+text:   Do not overbake.
+tokens: [0]Do [1]not [2]overbake [3].
+
+--- gold_id 181 ---
+text:   Bake 1/2 hour or until cheese is bubbly.
+tokens: [0]Bake [1]1 [2]/ [3]2 [4]hour [5]or [6]until [7]cheese [8]is [9]bubbly [10].
+
+--- gold_id 182 ---
+text:   Sprinkle in rice.
+tokens: [0]Sprinkle [1]in [2]rice [3].
+
+--- gold_id 183 ---
+text:   Cut potatoes into cubes.
+tokens: [0]Cut [1]potatoes [2]into [3]cubes [4].
+
+--- gold_id 184 ---
+text:   Garnish with fresh lemon slices.
+tokens: [0]Garnish [1]with [2]fresh [3]lemon [4]slices [5].
+
+--- gold_id 185 ---
+text:   Mash some of the potatoes into soup to thicken it slightly.
+tokens: [0]Mash [1]some [2]of [3]the [4]potatoes [5]into [6]soup [7]to [8]thicken [9]it [10]slightly [11].
+
+--- gold_id 186 ---
+text:   Chill 2 hours or until firm.
+tokens: [0]Chill [1]2 [2]hours [3]or [4]until [5]firm [6].
+
+--- gold_id 187 ---
+text:   Add coconut and vanilla.
+tokens: [0]Add [1]coconut [2]and [3]vanilla [4].
+
+--- gold_id 188 ---
+text:   Add the beef, 1 teaspoon rice wine, 1 tablespoon soy sauce, 1/4 teaspoon m.s.g., 1/2 teaspoon sugar, 1/8 teaspoon black pepper, 1/2 tablespoon cornstarch and 2 tablespoons water and toss lightly.
+tokens: [0]Add [1]the [2]beef [3], [4]1 [5]teaspoon [6]rice [7]wine [8], [9]1 [10]tablespoon [11]soy [12]sauce [13], [14]1 [15]/ [16]4 [17]teaspoon [18]m [19]. [20]s [21]. [22]g [23]. [24], [25]1 [26]/ [27]2 [28]teaspoon [29]sugar [30], [31]1 [32]/ [33]8 [34]teaspoon [35]black [36]pepper [37], [38]1 [39]/ [40]2 [41]tablespoon [42]cornstarch [43]and [44]2 [45]tablespoons [46]water [47]and [48]toss [49]lightly [50].
+
+--- gold_id 189 ---
+text:   Add ingredients in order.
+tokens: [0]Add [1]ingredients [2]in [3]order [4].
+
+--- gold_id 190 ---
+text:   Melt butter and cool to lukewarm.
+tokens: [0]Melt [1]butter [2]and [3]cool [4]to [5]lukewarm [6].
+
+--- gold_id 191 ---
+text:   Bring to boil.
+tokens: [0]Bring [1]to [2]boil [3].
+
+--- gold_id 192 ---
+text:   Mix in the flour a little at a time and the raisins and walnuts last.
+tokens: [0]Mix [1]in [2]the [3]flour [4]a [5]little [6]at [7]a [8]time [9]and [10]the [11]raisins [12]and [13]walnuts [14]last [15].
+
+--- gold_id 193 ---
+text:   Mix mayonnaise, sugar and vinegar; pour over vegetables in large bowl with seal proof lid.
+tokens: [0]Mix [1]mayonnaise [2], [3]sugar [4]and [5]vinegar [6]; [7]pour [8]over [9]vegetables [10]in [11]large [12]bowl [13]with [14]seal [15]proof [16]lid [17].
+
+--- gold_id 194 ---
+text:   Add juice from bean sprouts plus enough water to make 1 1/2 cups, salt and molasses.
+tokens: [0]Add [1]juice [2]from [3]bean [4]sprouts [5]plus [6]enough [7]water [8]to [9]make [10]1 [11]1 [12]/ [13]2 [14]cups [15], [16]salt [17]and [18]molasses [19].
+
+--- gold_id 195 ---
+text:   Pat half of mixture in a greased 9-inch pan.
+tokens: [0]Pat [1]half [2]of [3]mixture [4]in [5]a [6]greased [7]9-inch [8]pan [9].
+
+--- gold_id 196 ---
+text:   salt, pepper and paprika together in a bag.
+tokens: [0]salt [1], [2]pepper [3]and [4]paprika [5]together [6]in [7]a [8]bag [9].
+
+--- gold_id 197 ---
+text:   Combine flour, salt and butter in a large bowl.
+tokens: [0]Combine [1]flour [2], [3]salt [4]and [5]butter [6]in [7]a [8]large [9]bowl [10].
+
+--- gold_id 198 ---
+text:   Chop the onion halves into small pieces.
+tokens: [0]Chop [1]the [2]onion [3]halves [4]into [5]small [6]pieces [7].
+
+--- gold_id 199 ---
+text:   Beat softened cream cheese and pineapple.
+tokens: [0]Beat [1]softened [2]cream [3]cheese [4]and [5]pineapple [6].

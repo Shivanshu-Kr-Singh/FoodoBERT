@@ -1,0 +1,11 @@
+{
+ "n_added_tokens": 2000,
+ "total_tokens_saved": 25722957,
+ "avg_pieces_of_added": 4.226,
+ "min_value_score": 1545,
+ "max_value_score": 1682280,
+ "by_category": {
+  "INGREDIENT": 1965,
+  "PROCESS": 35
+ }
+}

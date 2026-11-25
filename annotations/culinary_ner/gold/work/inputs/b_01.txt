@@ -1,0 +1,202 @@
+# Batch b_01: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 144 ---
+text:   Let stand a few minutes then add 2 teaspoons vanilla and at least 1 cup of nuts if desired.
+tokens: [0]Let [1]stand [2]a [3]few [4]minutes [5]then [6]add [7]2 [8]teaspoons [9]vanilla [10]and [11]at [12]least [13]1 [14]cup [15]of [16]nuts [17]if [18]desired [19].
+
+--- gold_id 44 ---
+text:   Sprinkle flour over meat (water).
+tokens: [0]Sprinkle [1]flour [2]over [3]meat [4]( [5]water [6]) [7].
+
+--- gold_id 76 ---
+text:   Blend until thick and smooth.
+tokens: [0]Blend [1]until [2]thick [3]and [4]smooth [5].
+
+--- gold_id 20 ---
+text:   Add all other ingredients and boil gently until noodles are tender, about 10 minutes.
+tokens: [0]Add [1]all [2]other [3]ingredients [4]and [5]boil [6]gently [7]until [8]noodles [9]are [10]tender [11], [12]about [13]10 [14]minutes [15].
+
+--- gold_id 52 ---
+text:   Stir in remaining ingredients.
+tokens: [0]Stir [1]in [2]remaining [3]ingredients [4].
+
+--- gold_id 124 ---
+text:   Pour Jell-O mixture over berries.
+tokens: [0]Pour [1]Jell-O [2]mixture [3]over [4]berries [5].
+
+--- gold_id 96 ---
+text:   Turn into pie shell.
+tokens: [0]Turn [1]into [2]pie [3]shell [4].
+
+--- gold_id 35 ---
+text:   ingredients
+tokens: [0]ingredients
+
+--- gold_id 48 ---
+text:   Shape into 1-inch balls and place on a waxed paper lined cookie sheet.
+tokens: [0]Shape [1]into [2]1-inch [3]balls [4]and [5]place [6]on [7]a [8]waxed [9]paper [10]lined [11]cookie [12]sheet [13].
+
+--- gold_id 4 ---
+text:   May refrigerate dough up to 5 days.
+tokens: [0]May [1]refrigerate [2]dough [3]up [4]to [5]5 [6]days [7].
+
+--- gold_id 42 ---
+text:   Makes about 4 dozen.
+tokens: [0]Makes [1]about [2]4 [3]dozen [4].
+
+--- gold_id 133 ---
+text:   Combine eggs, sugar, applesauce and milk.
+tokens: [0]Combine [1]eggs [2], [3]sugar [4], [5]applesauce [6]and [7]milk [8].
+
+--- gold_id 2 ---
+text:   Pour melted butter on top of cake mix.
+tokens: [0]Pour [1]melted [2]butter [3]on [4]top [5]of [6]cake [7]mix [8].
+
+--- gold_id 90 ---
+text:   Sprinkle with cheese and potato chips.
+tokens: [0]Sprinkle [1]with [2]cheese [3]and [4]potato [5]chips [6].
+
+--- gold_id 62 ---
+text:   Gradually beat in sweetened condensed milk until smooth.
+tokens: [0]Gradually [1]beat [2]in [3]sweetened [4]condensed [5]milk [6]until [7]smooth [8].
+
+--- gold_id 19 ---
+text:   Cool 5 minutes and remove.
+tokens: [0]Cool [1]5 [2]minutes [3]and [4]remove [5].
+
+--- gold_id 86 ---
+text:   Peel off paper cups and share with a friend.
+tokens: [0]Peel [1]off [2]paper [3]cups [4]and [5]share [6]with [7]a [8]friend [9].
+
+--- gold_id 21 ---
+text:   Store up to 2 weeks in the refrigerator or up to 3 months in the freezer.
+tokens: [0]Store [1]up [2]to [3]2 [4]weeks [5]in [6]the [7]refrigerator [8]or [9]up [10]to [11]3 [12]months [13]in [14]the [15]freezer [16].
+
+--- gold_id 116 ---
+text:   Add celery and carrots.
+tokens: [0]Add [1]celery [2]and [3]carrots [4].
+
+--- gold_id 65 ---
+text:   Cook stirring often.
+tokens: [0]Cook [1]stirring [2]often [3].
+
+--- gold_id 113 ---
+text:   Makes lots.
+tokens: [0]Makes [1]lots [2].
+
+--- gold_id 138 ---
+text:   Serve with chips or crackers.
+tokens: [0]Serve [1]with [2]chips [3]or [4]crackers [5].
+
+--- gold_id 36 ---
+text:   You may add pecans if you wish.
+tokens: [0]You [1]may [2]add [3]pecans [4]if [5]you [6]wish [7].
+
+--- gold_id 128 ---
+text:   Mixture will keep 2 or 3 weeks in covered container in refrigerator.
+tokens: [0]Mixture [1]will [2]keep [3]2 [4]or [5]3 [6]weeks [7]in [8]covered [9]container [10]in [11]refrigerator [12].
+
+--- gold_id 43 ---
+text:   Bake 35 to 40 minutes or until knife inserted near center comes out clean.
+tokens: [0]Bake [1]35 [2]to [3]40 [4]minutes [5]or [6]until [7]knife [8]inserted [9]near [10]center [11]comes [12]out [13]clean [14].
+
+--- gold_id 92 ---
+text:   Stir in potatoes.
+tokens: [0]Stir [1]in [2]potatoes [3].
+
+--- gold_id 67 ---
+text:   Bake 10 minutes.
+tokens: [0]Bake [1]10 [2]minutes [3].
+
+--- gold_id 83 ---
+text:   Add flour.
+tokens: [0]Add [1]flour [2].
+
+--- gold_id 119 ---
+text:   Spoon 1/3 cup chicken mixture over half of unbuttered side of each tortilla.
+tokens: [0]Spoon [1]1 [2]/ [3]3 [4]cup [5]chicken [6]mixture [7]over [8]half [9]of [10]unbuttered [11]side [12]of [13]each [14]tortilla [15].
+
+--- gold_id 10 ---
+text:   Mix together sugar and cocoa.
+tokens: [0]Mix [1]together [2]sugar [3]and [4]cocoa [5].
+
+--- gold_id 149 ---
+text:   A very easy tasty dish!
+tokens: [0]A [1]very [2]easy [3]tasty [4]dish [5]!
+
+--- gold_id 135 ---
+text:   In large bowl, combine sausage mixture and remaining ingredients; blend well.
+tokens: [0]In [1]large [2]bowl [3], [4]combine [5]sausage [6]mixture [7]and [8]remaining [9]ingredients [10]; [11]blend [12]well [13].
+
+--- gold_id 140 ---
+text:   Blend well.
+tokens: [0]Blend [1]well [2].
+
+--- gold_id 148 ---
+text:   Refrigerate several hours or overnight.
+tokens: [0]Refrigerate [1]several [2]hours [3]or [4]overnight [5].
+
+--- gold_id 46 ---
+text:   Bake each at 350° for about 15 minutes or until brown.
+tokens: [0]Bake [1]each [2]at [3]350 [4]° [5]for [6]about [7]15 [8]minutes [9]or [10]until [11]brown [12].
+
+--- gold_id 58 ---
+text:   Lightly beat eggs.
+tokens: [0]Lightly [1]beat [2]eggs [3].
+
+--- gold_id 105 ---
+text:   Refrigerate.
+tokens: [0]Refrigerate [1].
+
+--- gold_id 59 ---
+text:   Chill until slightly thickened.
+tokens: [0]Chill [1]until [2]slightly [3]thickened [4].
+
+--- gold_id 40 ---
+text:   Best if made night before.
+tokens: [0]Best [1]if [2]made [3]night [4]before [5].
+
+--- gold_id 139 ---
+text:   Beat until creamy.
+tokens: [0]Beat [1]until [2]creamy [3].
+
+--- gold_id 68 ---
+text:   Cook over low heat to a boil.
+tokens: [0]Cook [1]over [2]low [3]heat [4]to [5]a [6]boil [7].
+
+--- gold_id 131 ---
+text:   Butter loaf pan (9 x 5 x 3-inch).
+tokens: [0]Butter [1]loaf [2]pan [3]( [4]9 [5]x [6]5 [7]x [8]3-inch [9]) [10].
+
+--- gold_id 63 ---
+text:   Break up broccoli and cauliflower into large bowl.
+tokens: [0]Break [1]up [2]broccoli [3]and [4]cauliflower [5]into [6]large [7]bowl [8].
+
+--- gold_id 26 ---
+text:   Dissolve Jell-O in boiling water; stir in remaining ingredients.
+tokens: [0]Dissolve [1]Jell-O [2]in [3]boiling [4]water [5]; [6]stir [7]in [8]remaining [9]ingredients [10].
+
+--- gold_id 79 ---
+text:   Place on greased cookie sheet, one-inch apart.
+tokens: [0]Place [1]on [2]greased [3]cookie [4]sheet [5], [6]one-inch [7]apart [8].
+
+--- gold_id 7 ---
+text:   Pour into prepared pie shell.
+tokens: [0]Pour [1]into [2]prepared [3]pie [4]shell [5].
+
+--- gold_id 72 ---
+text:   Add sausage.
+tokens: [0]Add [1]sausage [2].
+
+--- gold_id 8 ---
+text:   Wash and cut mushrooms and add to onion and garlic.
+tokens: [0]Wash [1]and [2]cut [3]mushrooms [4]and [5]add [6]to [7]onion [8]and [9]garlic [10].
+
+--- gold_id 91 ---
+text:   Beat eggs slightly.
+tokens: [0]Beat [1]eggs [2]slightly [3].
+
+--- gold_id 70 ---
+text:   Mix the brown sugar, granulated sugar, butter or margarine and eggs and cream together.
+tokens: [0]Mix [1]the [2]brown [3]sugar [4], [5]granulated [6]sugar [7], [8]butter [9]or [10]margarine [11]and [12]eggs [13]and [14]cream [15]together [16].

@@ -1,0 +1,202 @@
+# Batch a_00: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 0 ---
+text:   Remove from heat.
+tokens: [0]Remove [1]from [2]heat [3].
+
+--- gold_id 1 ---
+text:   Let stand in fridge for at least 1 week.
+tokens: [0]Let [1]stand [2]in [3]fridge [4]for [5]at [6]least [7]1 [8]week [9].
+
+--- gold_id 2 ---
+text:   Pour melted butter on top of cake mix.
+tokens: [0]Pour [1]melted [2]butter [3]on [4]top [5]of [6]cake [7]mix [8].
+
+--- gold_id 3 ---
+text:   Thaw, wash and remove giblets from hens.
+tokens: [0]Thaw [1], [2]wash [3]and [4]remove [5]giblets [6]from [7]hens [8].
+
+--- gold_id 4 ---
+text:   May refrigerate dough up to 5 days.
+tokens: [0]May [1]refrigerate [2]dough [3]up [4]to [5]5 [6]days [7].
+
+--- gold_id 5 ---
+text:   Sprinkle lightly with more cheese.
+tokens: [0]Sprinkle [1]lightly [2]with [3]more [4]cheese [5].
+
+--- gold_id 6 ---
+text:   She could not read or write, so it was difficult to get a recipe from her.
+tokens: [0]She [1]could [2]not [3]read [4]or [5]write [6], [7]so [8]it [9]was [10]difficult [11]to [12]get [13]a [14]recipe [15]from [16]her [17].
+
+--- gold_id 7 ---
+text:   Pour into prepared pie shell.
+tokens: [0]Pour [1]into [2]prepared [3]pie [4]shell [5].
+
+--- gold_id 8 ---
+text:   Wash and cut mushrooms and add to onion and garlic.
+tokens: [0]Wash [1]and [2]cut [3]mushrooms [4]and [5]add [6]to [7]onion [8]and [9]garlic [10].
+
+--- gold_id 9 ---
+text:   Sprinkle with lettuce, black olives and cheese.
+tokens: [0]Sprinkle [1]with [2]lettuce [3], [4]black [5]olives [6]and [7]cheese [8].
+
+--- gold_id 10 ---
+text:   Mix together sugar and cocoa.
+tokens: [0]Mix [1]together [2]sugar [3]and [4]cocoa [5].
+
+--- gold_id 11 ---
+text:   On day 8, refrigerate and enjoy.
+tokens: [0]On [1]day [2]8 [3], [4]refrigerate [5]and [6]enjoy [7].
+
+--- gold_id 12 ---
+text:   Mix all ingredients well.
+tokens: [0]Mix [1]all [2]ingredients [3]well [4].
+
+--- gold_id 13 ---
+text:   Bake at 350° for 30 minutes or until brown.
+tokens: [0]Bake [1]at [2]350 [3]° [4]for [5]30 [6]minutes [7]or [8]until [9]brown [10].
+
+--- gold_id 14 ---
+text:   Add to other ingredients and stir well.
+tokens: [0]Add [1]to [2]other [3]ingredients [4]and [5]stir [6]well [7].
+
+--- gold_id 15 ---
+text:   Stir in tomato sauce, Italian seasoning and Tabasco.
+tokens: [0]Stir [1]in [2]tomato [3]sauce [4], [5]Italian [6]seasoning [7]and [8]Tabasco [9].
+
+--- gold_id 16 ---
+text:   Pour into pastry shell.
+tokens: [0]Pour [1]into [2]pastry [3]shell [4].
+
+--- gold_id 17 ---
+text:   Will store in refrigerator for 3 to 4 days.
+tokens: [0]Will [1]store [2]in [3]refrigerator [4]for [5]3 [6]to [7]4 [8]days [9].
+
+--- gold_id 18 ---
+text:   While hot, cover with milk chocolate pieces and allow to melt before icing.
+tokens: [0]While [1]hot [2], [3]cover [4]with [5]milk [6]chocolate [7]pieces [8]and [9]allow [10]to [11]melt [12]before [13]icing [14].
+
+--- gold_id 19 ---
+text:   Cool 5 minutes and remove.
+tokens: [0]Cool [1]5 [2]minutes [3]and [4]remove [5].
+
+--- gold_id 20 ---
+text:   Add all other ingredients and boil gently until noodles are tender, about 10 minutes.
+tokens: [0]Add [1]all [2]other [3]ingredients [4]and [5]boil [6]gently [7]until [8]noodles [9]are [10]tender [11], [12]about [13]10 [14]minutes [15].
+
+--- gold_id 21 ---
+text:   Store up to 2 weeks in the refrigerator or up to 3 months in the freezer.
+tokens: [0]Store [1]up [2]to [3]2 [4]weeks [5]in [6]the [7]refrigerator [8]or [9]up [10]to [11]3 [12]months [13]in [14]the [15]freezer [16].
+
+--- gold_id 22 ---
+text:   Keep the surface lightly dusted with flour if the dough is too sticky to handle.
+tokens: [0]Keep [1]the [2]surface [3]lightly [4]dusted [5]with [6]flour [7]if [8]the [9]dough [10]is [11]too [12]sticky [13]to [14]handle [15].
+
+--- gold_id 23 ---
+text:   Add eggs and vanilla.
+tokens: [0]Add [1]eggs [2]and [3]vanilla [4].
+
+--- gold_id 24 ---
+text:   Boil sugar and water and pour over jello.
+tokens: [0]Boil [1]sugar [2]and [3]water [4]and [5]pour [6]over [7]jello [8].
+
+--- gold_id 25 ---
+text:   Pour into a 9-inch pie plate that has been sprayed with Mazola oil spray.
+tokens: [0]Pour [1]into [2]a [3]9-inch [4]pie [5]plate [6]that [7]has [8]been [9]sprayed [10]with [11]Mazola [12]oil [13]spray [14].
+
+--- gold_id 26 ---
+text:   Dissolve Jell-O in boiling water; stir in remaining ingredients.
+tokens: [0]Dissolve [1]Jell-O [2]in [3]boiling [4]water [5]; [6]stir [7]in [8]remaining [9]ingredients [10].
+
+--- gold_id 27 ---
+text:   Add to creamed mixture.
+tokens: [0]Add [1]to [2]creamed [3]mixture [4].
+
+--- gold_id 28 ---
+text:   Place turkey in bottom of ungreased 9 x 13-inch casserole.
+tokens: [0]Place [1]turkey [2]in [3]bottom [4]of [5]ungreased [6]9 [7]x [8]13-inch [9]casserole [10].
+
+--- gold_id 29 ---
+text:   Drop by spoonfuls onto ungreased cookie sheet.
+tokens: [0]Drop [1]by [2]spoonfuls [3]onto [4]ungreased [5]cookie [6]sheet [7].
+
+--- gold_id 30 ---
+text:   Salt and pepper chicken.
+tokens: [0]Salt [1]and [2]pepper [3]chicken [4].
+
+--- gold_id 31 ---
+text:   Chill until firm.
+tokens: [0]Chill [1]until [2]firm [3].
+
+--- gold_id 32 ---
+text:   Bake at 350° for 35 minutes.
+tokens: [0]Bake [1]at [2]350 [3]° [4]for [5]35 [6]minutes [7].
+
+--- gold_id 33 ---
+text:   Bring soup to a gentle boil, stir as mixture thickens.
+tokens: [0]Bring [1]soup [2]to [3]a [4]gentle [5]boil [6], [7]stir [8]as [9]mixture [10]thickens [11].
+
+--- gold_id 34 ---
+text:   Make Ramen according to the directions on package.
+tokens: [0]Make [1]Ramen [2]according [3]to [4]the [5]directions [6]on [7]package [8].
+
+--- gold_id 35 ---
+text:   ingredients
+tokens: [0]ingredients
+
+--- gold_id 36 ---
+text:   You may add pecans if you wish.
+tokens: [0]You [1]may [2]add [3]pecans [4]if [5]you [6]wish [7].
+
+--- gold_id 37 ---
+text:   Spread cool whip on top.
+tokens: [0]Spread [1]cool [2]whip [3]on [4]top [5].
+
+--- gold_id 38 ---
+text:   Cream butter and sugar until fluffy.
+tokens: [0]Cream [1]butter [2]and [3]sugar [4]until [5]fluffy [6].
+
+--- gold_id 39 ---
+text:   Sprinkle roast with salt, pepper and cinnamon.
+tokens: [0]Sprinkle [1]roast [2]with [3]salt [4], [5]pepper [6]and [7]cinnamon [8].
+
+--- gold_id 40 ---
+text:   Best if made night before.
+tokens: [0]Best [1]if [2]made [3]night [4]before [5].
+
+--- gold_id 41 ---
+text:   Mix bean dips together, chop onions and tomatoes, drain olives and slice.
+tokens: [0]Mix [1]bean [2]dips [3]together [4], [5]chop [6]onions [7]and [8]tomatoes [9], [10]drain [11]olives [12]and [13]slice [14].
+
+--- gold_id 42 ---
+text:   Makes about 4 dozen.
+tokens: [0]Makes [1]about [2]4 [3]dozen [4].
+
+--- gold_id 43 ---
+text:   Bake 35 to 40 minutes or until knife inserted near center comes out clean.
+tokens: [0]Bake [1]35 [2]to [3]40 [4]minutes [5]or [6]until [7]knife [8]inserted [9]near [10]center [11]comes [12]out [13]clean [14].
+
+--- gold_id 44 ---
+text:   Sprinkle flour over meat (water).
+tokens: [0]Sprinkle [1]flour [2]over [3]meat [4]( [5]water [6]) [7].
+
+--- gold_id 45 ---
+text:   Add to flour mixture, stirring until dry ingredients are moistened.
+tokens: [0]Add [1]to [2]flour [3]mixture [4], [5]stirring [6]until [7]dry [8]ingredients [9]are [10]moistened [11].
+
+--- gold_id 46 ---
+text:   Bake each at 350° for about 15 minutes or until brown.
+tokens: [0]Bake [1]each [2]at [3]350 [4]° [5]for [6]about [7]15 [8]minutes [9]or [10]until [11]brown [12].
+
+--- gold_id 47 ---
+text:   Grease 9 x 13-inch pan lightly.
+tokens: [0]Grease [1]9 [2]x [3]13-inch [4]pan [5]lightly [6].
+
+--- gold_id 48 ---
+text:   Shape into 1-inch balls and place on a waxed paper lined cookie sheet.
+tokens: [0]Shape [1]into [2]1-inch [3]balls [4]and [5]place [6]on [7]a [8]waxed [9]paper [10]lined [11]cookie [12]sheet [13].
+
+--- gold_id 49 ---
+text:   Drain on paper towel.
+tokens: [0]Drain [1]on [2]paper [3]towel [4].

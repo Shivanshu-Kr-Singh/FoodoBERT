@@ -1,0 +1,41 @@
+{
+ "gate": "small_training_run_completes_end_to_end",
+ "passed": true,
+ "n_recipes": 200,
+ "max_steps": 5,
+ "device": "cpu",
+ "throughput_tokens_per_sec": 157.9,
+ "train_wall_seconds": 32.43,
+ "stages": {
+  "tokenizer_load": {
+   "passed": true,
+   "seconds": 4.5,
+   "error": null
+  },
+  "model_load": {
+   "passed": true,
+   "seconds": 1.51,
+   "error": null
+  },
+  "dataset_and_masking": {
+   "passed": true,
+   "seconds": 3.17,
+   "error": null
+  },
+  "training_runs": {
+   "passed": true,
+   "seconds": 32.45,
+   "error": null
+  },
+  "checkpoint_saves": {
+   "passed": true,
+   "seconds": 0.34,
+   "error": null
+  },
+  "evaluation_works": {
+   "passed": true,
+   "seconds": 12.27,
+   "error": null
+  }
+ }
+}

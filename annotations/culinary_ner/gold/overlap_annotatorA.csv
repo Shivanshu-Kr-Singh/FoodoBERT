@@ -1,0 +1,151 @@
+gold_id,recipe_id,sent_idx,overlap_subset,text,tokens,prefilled_tags,corrected_tags
+0,18918,5,True,Remove from heat.,Remove from heat .,O O O O,O O O O
+1,22182,1,True,Let stand in fridge for at least 1 week.,Let stand in fridge for at least 1 week .,O O O O O O O O O O,O O O B-UTENSIL O O O O O O
+2,45355,2,True,Pour melted butter on top of cake mix.,Pour melted butter on top of cake mix .,O B-STATE B-INGREDIENT O O O O B-PROCESS O,B-PROCESS B-STATE B-INGREDIENT O O O B-INGREDIENT I-INGREDIENT O
+3,48808,0,True,"Thaw, wash and remove giblets from hens.","Thaw , wash and remove giblets from hens .",O O O O O O O O O,B-PROCESS O B-PROCESS O O B-INGREDIENT O B-INGREDIENT O
+4,48901,5,True,May refrigerate dough up to 5 days.,May refrigerate dough up to 5 days .,O B-PROCESS O O O O O O,O B-PROCESS B-INGREDIENT O O O O O
+5,50414,6,True,Sprinkle lightly with more cheese.,Sprinkle lightly with more cheese .,B-PROCESS B-STATE O O O O,B-PROCESS O O O B-INGREDIENT O
+6,55925,1,True,"She could not read or write, so it was difficult to get a recipe from her.","She could not read or write , so it was difficult to get a recipe from her .",O O O O O O O O O O O O O O O O O O,O O O O O O O O O O O O O O O O O O
+7,57084,4,True,Pour into prepared pie shell.,Pour into prepared pie shell .,O O O O B-INGREDIENT O,B-PROCESS O O B-INGREDIENT I-INGREDIENT O
+8,58280,1,True,Wash and cut mushrooms and add to onion and garlic.,Wash and cut mushrooms and add to onion and garlic .,O O O B-INGREDIENT O O O B-INGREDIENT O B-INGREDIENT O,B-PROCESS O B-PROCESS B-INGREDIENT O B-PROCESS O B-INGREDIENT O B-INGREDIENT O
+9,59737,1,True,"Sprinkle with lettuce, black olives and cheese.","Sprinkle with lettuce , black olives and cheese .",B-PROCESS O O O B-INGREDIENT I-INGREDIENT O O O,B-PROCESS O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O
+10,65463,2,True,Mix together sugar and cocoa.,Mix together sugar and cocoa .,B-PROCESS O B-INGREDIENT O B-INGREDIENT O,B-PROCESS O B-INGREDIENT O B-INGREDIENT O
+11,69505,3,True,"On day 8, refrigerate and enjoy.","On day 8 , refrigerate and enjoy .",O O O O B-PROCESS O O O,O O O O B-PROCESS O O O
+12,71105,2,True,Mix all ingredients well.,Mix all ingredients well .,B-PROCESS O O O O,B-PROCESS O O O O
+13,76330,7,True,Bake at 350° for 30 minutes or until brown.,Bake at 350 ° for 30 minutes or until brown .,B-PROCESS O O O O O O O O B-PROCESS O,B-PROCESS O O O O O O O O O O
+14,76342,2,True,Add to other ingredients and stir well.,Add to other ingredients and stir well .,O O O O O B-PROCESS O O,B-PROCESS O O O O B-PROCESS O O
+15,81333,3,True,"Stir in tomato sauce, Italian seasoning and Tabasco.","Stir in tomato sauce , Italian seasoning and Tabasco .",B-PROCESS I-PROCESS B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O,B-PROCESS O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O
+16,82611,2,True,Pour into pastry shell.,Pour into pastry shell .,O O B-INGREDIENT I-INGREDIENT O,B-PROCESS O B-INGREDIENT I-INGREDIENT O
+17,90733,8,True,Will store in refrigerator for 3 to 4 days.,Will store in refrigerator for 3 to 4 days .,O O O O O O O O O O,O O O B-UTENSIL O O O O O O
+18,99407,5,True,"While hot, cover with milk chocolate pieces and allow to melt before icing.","While hot , cover with milk chocolate pieces and allow to melt before icing .",O O O O O O O O O O O O O O O,O O O B-PROCESS O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O O B-PROCESS O B-PROCESS O
+19,106649,6,True,Cool 5 minutes and remove.,Cool 5 minutes and remove .,B-PROCESS O O O O O,B-PROCESS O O O O O
+20,108937,1,True,"Add all other ingredients and boil gently until noodles are tender, about 10 minutes.","Add all other ingredients and boil gently until noodles are tender , about 10 minutes .",O O O O O B-PROCESS O O O O O O O O O O,B-PROCESS O O O O B-PROCESS O O B-INGREDIENT O O O O O O O
+21,115360,8,True,Store up to 2 weeks in the refrigerator or up to 3 months in the freezer.,Store up to 2 weeks in the refrigerator or up to 3 months in the freezer .,O O O O O O O O O O O O O O O B-PROCESS O,O O O O O O O B-UTENSIL O O O O O O O B-UTENSIL O
+22,116510,12,True,Keep the surface lightly dusted with flour if the dough is too sticky to handle.,Keep the surface lightly dusted with flour if the dough is too sticky to handle .,O O O B-STATE B-PROCESS O B-INGREDIENT O O O O O O O O O,O O B-UTENSIL O O O B-INGREDIENT O O B-INGREDIENT O O O O O O
+23,119332,1,True,Add eggs and vanilla.,Add eggs and vanilla .,O B-INGREDIENT O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O
+24,119579,0,True,Boil sugar and water and pour over jello.,Boil sugar and water and pour over jello .,B-PROCESS B-INGREDIENT O B-INGREDIENT O O O O O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-PROCESS O B-INGREDIENT O
+25,126364,1,True,Pour into a 9-inch pie plate that has been sprayed with Mazola oil spray.,Pour into a 9-inch pie plate that has been sprayed with Mazola oil spray .,O O O O B-UTENSIL I-UTENSIL O O O O O O O O O,B-PROCESS O O O B-UTENSIL I-UTENSIL O O O O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O
+26,129248,1,True,Dissolve Jell-O in boiling water; stir in remaining ingredients.,Dissolve Jell-O in boiling water ; stir in remaining ingredients .,O O O B-INGREDIENT I-INGREDIENT O B-PROCESS I-PROCESS O O O,B-PROCESS B-INGREDIENT O B-STATE B-INGREDIENT O B-PROCESS O O O O
+27,131266,2,True,Add to creamed mixture.,Add to creamed mixture .,O O B-PROCESS O O,B-PROCESS O B-STATE O O
+28,133492,0,True,Place turkey in bottom of ungreased 9 x 13-inch casserole.,Place turkey in bottom of ungreased 9 x 13-inch casserole .,O B-INGREDIENT O O O B-PROCESS O O O B-UTENSIL O,O B-INGREDIENT O O O O O O O B-UTENSIL O
+29,139197,2,True,Drop by spoonfuls onto ungreased cookie sheet.,Drop by spoonfuls onto ungreased cookie sheet .,O O O O B-PROCESS B-UTENSIL I-UTENSIL O,B-PROCESS O O O O B-UTENSIL I-UTENSIL O
+30,141804,0,True,Salt and pepper chicken.,Salt and pepper chicken .,B-INGREDIENT O O O O,B-PROCESS O B-PROCESS B-INGREDIENT O
+31,141819,4,True,Chill until firm.,Chill until firm .,B-PROCESS O O O,B-PROCESS O O O
+32,146016,4,True,Bake at 350° for 35 minutes.,Bake at 350 ° for 35 minutes .,B-PROCESS O O O O O O O,B-PROCESS O O O O O O O
+33,146370,10,True,"Bring soup to a gentle boil, stir as mixture thickens.","Bring soup to a gentle boil , stir as mixture thickens .",O O O O O B-PROCESS O B-PROCESS O O B-PROCESS O,O B-INGREDIENT O O O O O B-PROCESS O O O O
+34,155643,0,True,Make Ramen according to the directions on package.,Make Ramen according to the directions on package .,O O O O O O O O O,O B-INGREDIENT O O O O O O O
+35,156282,1,True,ingredients,ingredients,O,O
+36,162544,8,True,You may add pecans if you wish.,You may add pecans if you wish .,O O O O O O O O,O O B-PROCESS B-INGREDIENT O O O O
+37,164385,2,True,Spread cool whip on top.,Spread cool whip on top .,O B-INGREDIENT I-INGREDIENT O O O,B-PROCESS B-INGREDIENT I-INGREDIENT O O O
+38,180521,2,True,Cream butter and sugar until fluffy.,Cream butter and sugar until fluffy .,B-PROCESS B-INGREDIENT O B-INGREDIENT O O O,B-PROCESS B-INGREDIENT O B-INGREDIENT O O O
+39,180681,1,True,"Sprinkle roast with salt, pepper and cinnamon.","Sprinkle roast with salt , pepper and cinnamon .",B-PROCESS B-PROCESS O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+40,184686,4,True,Best if made night before.,Best if made night before .,O O O O O O,O O O O O O
+41,186130,2,True,"Mix bean dips together, chop onions and tomatoes, drain olives and slice.","Mix bean dips together , chop onions and tomatoes , drain olives and slice .",B-PROCESS B-INGREDIENT I-INGREDIENT O O B-PROCESS O O B-INGREDIENT O B-PROCESS B-INGREDIENT O B-PROCESS O,B-PROCESS B-INGREDIENT I-INGREDIENT O O B-PROCESS B-INGREDIENT O B-INGREDIENT O B-PROCESS B-INGREDIENT O B-PROCESS O
+42,188750,8,True,Makes about 4 dozen.,Makes about 4 dozen .,O O O O O,O O O O O
+43,193549,2,True,Bake 35 to 40 minutes or until knife inserted near center comes out clean.,Bake 35 to 40 minutes or until knife inserted near center comes out clean .,B-PROCESS O O O O O O B-UTENSIL O O O O O O O,B-PROCESS O O O O O O B-UTENSIL O O O O O O O
+44,196919,0,True,Sprinkle flour over meat (water).,Sprinkle flour over meat ( water ) .,B-PROCESS B-INGREDIENT O O O O O O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O O
+45,203036,2,True,"Add to flour mixture, stirring until dry ingredients are moistened.","Add to flour mixture , stirring until dry ingredients are moistened .",O O B-INGREDIENT O O B-PROCESS O O O O O O,B-PROCESS O B-INGREDIENT O O B-PROCESS O O O O O O
+46,207603,1,True,Bake each at 350° for about 15 minutes or until brown.,Bake each at 350 ° for about 15 minutes or until brown .,B-PROCESS O O O O O O O O O O B-PROCESS O,B-PROCESS O O O O O O O O O O O O
+47,214568,3,True,Grease 9 x 13-inch pan lightly.,Grease 9 x 13-inch pan lightly .,B-PROCESS O O O B-UTENSIL B-STATE O,O O O O B-UTENSIL O O
+48,218064,1,True,Shape into 1-inch balls and place on a waxed paper lined cookie sheet.,Shape into 1-inch balls and place on a waxed paper lined cookie sheet .,O O O O O O O O O O B-PROCESS B-UTENSIL I-UTENSIL O,B-PROCESS O O O O O O O B-UTENSIL I-UTENSIL O B-UTENSIL I-UTENSIL O
+49,220795,4,True,Drain on paper towel.,Drain on paper towel .,B-PROCESS O O O O,B-PROCESS O B-UTENSIL I-UTENSIL O
+50,227059,3,True,Stir every 10 minutes to form course crumbs - cool - divide in half.,Stir every 10 minutes to form course crumbs - cool - divide in half .,B-PROCESS O O O O O O O O B-PROCESS O O O O O,B-PROCESS O O O O O O O O B-PROCESS O O O O O
+51,230314,6,True,Pour over top of cheese.,Pour over top of cheese .,O O O O B-INGREDIENT O,B-PROCESS O O O B-INGREDIENT O
+52,233809,3,True,Stir in remaining ingredients.,Stir in remaining ingredients .,B-PROCESS I-PROCESS O O O,B-PROCESS O O O O
+53,236306,1,True,Blend all filling ingredients.,Blend all filling ingredients .,B-PROCESS O O O O,B-PROCESS O B-INGREDIENT O O
+54,238315,16,True,pieces are tender and well browned.,pieces are tender and well browned .,O O O O O B-PROCESS O,O O O O O O O
+55,244439,4,True,6-8 servings.,6-8 servings .,O B-PROCESS O,O O O
+56,249537,6,True,Have fingers greased.,Have fingers greased .,O O B-PROCESS O,O O O O
+57,249886,2,True,"The longer you soak them, the better, but at least 15 minutes before frying.","The longer you soak them , the better , but at least 15 minutes before frying .",O O O B-PROCESS O O O O O O O O O O O B-PROCESS O,O O O B-PROCESS O O O O O O O O O O O B-PROCESS O
+58,256748,3,True,Lightly beat eggs.,Lightly beat eggs .,B-STATE B-PROCESS B-INGREDIENT O,O B-PROCESS B-INGREDIENT O
+59,267604,1,True,Chill until slightly thickened.,Chill until slightly thickened .,B-PROCESS O B-STATE B-PROCESS O,B-PROCESS O O O O
+60,274534,7,True,Serve pineapple and sauce with chicken.,Serve pineapple and sauce with chicken .,B-PROCESS B-INGREDIENT O O O O O,O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+61,277106,5,True,"In a bowl, beat together eggs, cream, milk, mustard, salt and pepper.","In a bowl , beat together eggs , cream , milk , mustard , salt and pepper .",O O B-UTENSIL O B-PROCESS O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O O O B-INGREDIENT O B-INGREDIENT O,O O B-UTENSIL O B-PROCESS O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+62,282493,4,True,Gradually beat in sweetened condensed milk until smooth.,Gradually beat in sweetened condensed milk until smooth .,O B-PROCESS O O B-INGREDIENT I-INGREDIENT O O O,O B-PROCESS O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O O
+63,283503,0,True,Break up broccoli and cauliflower into large bowl.,Break up broccoli and cauliflower into large bowl .,O O B-INGREDIENT O B-INGREDIENT O O B-UTENSIL O,B-PROCESS O B-INGREDIENT O B-INGREDIENT O O B-UTENSIL O
+64,291021,3,True,Press remainder of mixture in a 9 x 13-inch pan.,Press remainder of mixture in a 9 x 13-inch pan .,B-PROCESS O O O O O O O O B-UTENSIL O,B-PROCESS O O O O O O O O B-UTENSIL O
+65,292721,2,True,Cook stirring often.,Cook stirring often .,O B-PROCESS O O,B-PROCESS B-PROCESS O O
+66,297191,4,True,Top with olives.,Top with olives .,O O B-INGREDIENT O,B-PROCESS O B-INGREDIENT O
+67,301409,4,True,Bake 10 minutes.,Bake 10 minutes .,B-PROCESS O O O,B-PROCESS O O O
+68,306458,3,True,Cook over low heat to a boil.,Cook over low heat to a boil .,O O O O O O B-PROCESS O,B-PROCESS O O O O O O O
+69,318009,5,True,Bake 55 minutes at 300°.,Bake 55 minutes at 300 ° .,B-PROCESS O O O O O O,B-PROCESS O O O O O O
+70,318808,1,True,"Mix the brown sugar, granulated sugar, butter or margarine and eggs and cream together.","Mix the brown sugar , granulated sugar , butter or margarine and eggs and cream together .",B-PROCESS O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT O B-INGREDIENT O O O B-INGREDIENT O B-PROCESS O O,B-PROCESS O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-PROCESS O O
+71,324075,6,True,Mix to coat well.,Mix to coat well .,B-PROCESS O B-PROCESS O O,B-PROCESS O B-PROCESS O O
+72,325628,3,True,Add sausage.,Add sausage .,O O O,B-PROCESS B-INGREDIENT O
+73,335204,3,True,Spoon into 2 greased and floured 9 x 5 x 3-inch loaf pans.,Spoon into 2 greased and floured 9 x 5 x 3-inch loaf pans .,O O O B-PROCESS O B-INGREDIENT O O O O O B-UTENSIL I-UTENSIL O,B-PROCESS O O O O O O O O O O B-UTENSIL I-UTENSIL O
+74,343931,2,True,Pour into pie shell.,Pour into pie shell .,O O O B-INGREDIENT O,B-PROCESS O B-INGREDIENT I-INGREDIENT O
+75,345275,3,True,Make day before and keep in refrigerator.,Make day before and keep in refrigerator .,O O O O O O O O,O O O O O O B-UTENSIL O
+76,346172,1,True,Blend until thick and smooth.,Blend until thick and smooth .,B-PROCESS O O O O O,B-PROCESS O O O O O
+77,348296,4,True,Then uncovered for 30 minutes.,Then uncovered for 30 minutes .,O O O O O O,O O O O O O
+78,354383,1,True,Add 7-Up and beat well.,Add 7-Up and beat well .,O O O B-PROCESS O O,B-PROCESS B-INGREDIENT O B-PROCESS O O
+79,356733,5,True,"Place on greased cookie sheet, one-inch apart.","Place on greased cookie sheet , one-inch apart .",O O B-PROCESS B-UTENSIL I-UTENSIL O O O O,O O O B-UTENSIL I-UTENSIL O O O O
+80,359296,4,True,Sprinkle half of coconut and pecans over caramel.,Sprinkle half of coconut and pecans over caramel .,B-PROCESS O O B-INGREDIENT O B-INGREDIENT O O O,B-PROCESS O O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+81,369689,0,True,Mix all ingredients until well blended.,Mix all ingredients until well blended .,B-PROCESS O O O O B-PROCESS O,B-PROCESS O O O O O O
+82,374088,0,True,Make pie mix as directed.,Make pie mix as directed .,O B-INGREDIENT I-INGREDIENT O O O,O B-INGREDIENT I-INGREDIENT O O O
+83,374465,2,True,Add flour.,Add flour .,O B-INGREDIENT O,B-PROCESS B-INGREDIENT O
+84,381600,3,True,Bake 55 minutes at 300°.,Bake 55 minutes at 300 ° .,B-PROCESS O O O O O O,B-PROCESS O O O O O O
+85,390853,3,True,and add to above mixture.,and add to above mixture .,O O O O O O,O B-PROCESS O O O O
+86,393713,7,True,Peel off paper cups and share with a friend.,Peel off paper cups and share with a friend .,B-PROCESS O B-INGREDIENT O O O O O O O,O O B-UTENSIL I-UTENSIL O O O O O O
+87,394524,0,True,Arrange beef on bottom of baking dish.,Arrange beef on bottom of baking dish .,O B-INGREDIENT O O O B-UTENSIL I-UTENSIL O,O B-INGREDIENT O O O B-UTENSIL I-UTENSIL O
+88,402650,1,True,Combine chicken and cornstarch.,Combine chicken and cornstarch .,B-PROCESS B-INGREDIENT O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O
+89,402715,4,True,Invert onto greased cookie sheet; remove paper.,Invert onto greased cookie sheet ; remove paper .,O O B-PROCESS B-UTENSIL I-UTENSIL O O O O,O O O B-UTENSIL I-UTENSIL O O B-UTENSIL O
+90,403707,2,True,Sprinkle with cheese and potato chips.,Sprinkle with cheese and potato chips .,B-PROCESS O O O B-INGREDIENT I-INGREDIENT O,B-PROCESS O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O
+91,409738,0,True,Beat eggs slightly.,Beat eggs slightly .,B-PROCESS B-INGREDIENT B-STATE O,B-PROCESS B-INGREDIENT O O
+92,412034,2,True,Stir in potatoes.,Stir in potatoes .,B-PROCESS I-PROCESS B-INGREDIENT O,B-PROCESS O B-INGREDIENT O
+93,413715,3,True,Add 1/2 cup butter and 1 small onion to the potatoes.,Add 1 / 2 cup butter and 1 small onion to the potatoes .,O O O O O B-INGREDIENT O O O B-INGREDIENT O O B-INGREDIENT O,B-PROCESS O O O O B-INGREDIENT O O O B-INGREDIENT O O B-INGREDIENT O
+94,420399,2,True,"In a casserole dish, place carrots, potato and onion.","In a casserole dish , place carrots , potato and onion .",O O B-UTENSIL I-UTENSIL O O B-INGREDIENT O B-INGREDIENT O O O,O O B-UTENSIL I-UTENSIL O O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+95,423175,2,True,Most of the orange candy will be dissolved.,Most of the orange candy will be dissolved .,O O O O O O O O O,O O O B-INGREDIENT I-INGREDIENT O O B-STATE O
+96,423989,5,True,Turn into pie shell.,Turn into pie shell .,O O O B-INGREDIENT O,O O B-INGREDIENT I-INGREDIENT O
+97,434797,5,True,Bake for 45 to 50 minutes or until set.,Bake for 45 to 50 minutes or until set .,B-PROCESS O O O O O O O O O,B-PROCESS O O O O O O O O O
+98,436880,4,True,Broil 3 inches from heat for about 5 minutes or until brown.,Broil 3 inches from heat for about 5 minutes or until brown .,B-PROCESS O O O O O O O O O O B-PROCESS O,B-PROCESS O O O O O O O O O O O O
+99,439026,4,True,Pour into pie plate.,Pour into pie plate .,O O B-UTENSIL I-UTENSIL O,B-PROCESS O B-UTENSIL I-UTENSIL O
+100,441688,0,True,"Mix sugar, oil and eggs.","Mix sugar , oil and eggs .",B-PROCESS B-INGREDIENT O O O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+101,441779,8,True,Lift out with pancake turner.,Lift out with pancake turner .,O O O B-UTENSIL O O,O O O B-UTENSIL I-UTENSIL O
+102,443094,1,True,"Saute mushrooms, onions and jalapenos.","Saute mushrooms , onions and jalapenos .",B-PROCESS O O O O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+103,443221,5,True,Bake 45 minutes or until set.,Bake 45 minutes or until set .,B-PROCESS O O O O O O,B-PROCESS O O O O O O
+104,443996,5,True,Pour into prepared pastry shell.,Pour into prepared pastry shell .,O O O B-INGREDIENT I-INGREDIENT O,B-PROCESS O O B-INGREDIENT I-INGREDIENT O
+105,444457,6,True,Refrigerate.,Refrigerate .,B-PROCESS O,B-PROCESS O
+106,445272,0,True,Mix all ingredients together.,Mix all ingredients together .,B-PROCESS O O O O,B-PROCESS O O O O
+107,446307,2,True,Combine cooled scalded milk and beaten eggs.,Combine cooled scalded milk and beaten eggs .,B-PROCESS B-PROCESS O B-INGREDIENT O B-PROCESS B-INGREDIENT O,B-PROCESS B-STATE I-STATE B-INGREDIENT O B-STATE B-INGREDIENT O
+108,450364,1,True,Lightly grease a 10-inch pie plate.,Lightly grease a 10-inch pie plate .,B-STATE B-PROCESS O O B-UTENSIL I-UTENSIL O,O O O O B-UTENSIL I-UTENSIL O
+109,458623,0,True,"Mix cake mix, margarine","Mix cake mix , margarine",B-PROCESS O B-PROCESS O B-INGREDIENT,B-PROCESS B-INGREDIENT I-INGREDIENT O B-INGREDIENT
+110,463496,0,True,Cook spaghetti and drain.,Cook spaghetti and drain .,O B-INGREDIENT O B-PROCESS O,B-PROCESS B-INGREDIENT O B-PROCESS O
+111,465791,2,True,Cook until transparent.,Cook until transparent .,O O O O,B-PROCESS O O O
+112,477266,0,True,Mix in baking dish and spread.,Mix in baking dish and spread .,B-PROCESS I-PROCESS B-UTENSIL I-UTENSIL O O O,B-PROCESS O B-UTENSIL I-UTENSIL O B-PROCESS O
+113,478937,4,True,Makes lots.,Makes lots .,O O O,O O O
+114,490857,4,True,Bake at 400° for 35 minutes.,Bake at 400 ° for 35 minutes .,B-PROCESS O O O O O O O,B-PROCESS O O O O O O O
+115,497456,5,True,Bake as bag instructions indicate for the weight of the ham plus about 30 minutes.,Bake as bag instructions indicate for the weight of the ham plus about 30 minutes .,B-PROCESS O O O O O O O O O B-INGREDIENT O O O O O,B-PROCESS O B-UTENSIL O O O O O O O B-INGREDIENT O O O O O
+116,502486,1,True,Add celery and carrots.,Add celery and carrots .,O B-INGREDIENT O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O
+117,511057,1,True,Form into rolls and roll tightly in Saran Wrap.,Form into rolls and roll tightly in Saran Wrap .,O O O O O O O O O O,B-PROCESS O O O B-PROCESS O O B-UTENSIL I-UTENSIL O
+118,518725,4,True,Pour over rhubarb.,Pour over rhubarb .,O O B-INGREDIENT O,B-PROCESS O B-INGREDIENT O
+119,533233,3,True,Spoon 1/3 cup chicken mixture over half of unbuttered side of each tortilla.,Spoon 1 / 3 cup chicken mixture over half of unbuttered side of each tortilla .,O O O O O B-INGREDIENT O O O O O O O O O O,B-PROCESS O O O O B-INGREDIENT O O O O B-STATE O O O B-INGREDIENT O
+120,534820,0,True,Blend chocolate and water; add 5 dry ingredients.,Blend chocolate and water ; add 5 dry ingredients .,B-PROCESS B-INGREDIENT O O O O O O O O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-PROCESS O O O O
+121,537460,2,True,Remove and drain on paper toweling; save pan drippings.,Remove and drain on paper toweling ; save pan drippings .,O O B-PROCESS O O O O O B-UTENSIL O O,O O B-PROCESS O B-UTENSIL I-UTENSIL O O B-INGREDIENT I-INGREDIENT O
+122,541767,5,True,Dip in egg mixture.,Dip in egg mixture .,O O B-INGREDIENT O O,B-PROCESS O B-INGREDIENT O O
+123,545558,1,True,Mix oleo and butter.,Mix oleo and butter .,B-PROCESS B-INGREDIENT O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O
+124,546095,5,True,Pour Jell-O mixture over berries.,Pour Jell-O mixture over berries .,O O O O O O,B-PROCESS B-INGREDIENT O O B-INGREDIENT O
+125,555186,4,True,Cover with cracker crumbs.,Cover with cracker crumbs .,O O B-INGREDIENT I-INGREDIENT O,B-PROCESS O B-INGREDIENT I-INGREDIENT O
+126,556547,1,True,Tear chicken into thin pieces.,Tear chicken into thin pieces .,O O O O O O,B-PROCESS B-INGREDIENT O O O O
+127,559442,3,True,Add 1/2 to 3/4 mixture.,Add 1 / 2 to 3 / 4 mixture .,O O O O O O O O O O,B-PROCESS O O O O O O O O O
+128,563061,7,True,Mixture will keep 2 or 3 weeks in covered container in refrigerator.,Mixture will keep 2 or 3 weeks in covered container in refrigerator .,O O O O O O O O O O O O O,O O O O O O O O O B-UTENSIL O B-UTENSIL O
+129,568756,6,True,Dip balls into chocolate with toothpick and place on wax paper or cookie sheet until dry.,Dip balls into chocolate with toothpick and place on wax paper or cookie sheet until dry .,O O O O O B-UTENSIL O O O O O O B-UTENSIL I-UTENSIL O O O,B-PROCESS O O B-INGREDIENT O B-UTENSIL O O O B-UTENSIL I-UTENSIL O B-UTENSIL I-UTENSIL O O O
+130,571798,3,True,Set aside.,Set aside .,O O O,O O O
+131,575572,0,True,Butter loaf pan (9 x 5 x 3-inch).,Butter loaf pan ( 9 x 5 x 3-inch ) .,O B-UTENSIL I-UTENSIL O O O O O O O O,O B-UTENSIL I-UTENSIL O O O O O O O O
+132,575925,12,True,"Transfer squares to generously buttered baking sheet, placing squares at least 2-inches apart.","Transfer squares to generously buttered baking sheet , placing squares at least 2-inches apart .",O O O O B-INGREDIENT B-UTENSIL I-UTENSIL O O O O O O O O,O O O O O B-UTENSIL I-UTENSIL O O O O O O O O
+133,581902,0,True,"Combine eggs, sugar, applesauce and milk.","Combine eggs , sugar , applesauce and milk .",B-PROCESS B-INGREDIENT O B-INGREDIENT O O O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O
+134,593358,0,True,"Mix together Worcestershire sauce, soy sauce, garlic salt, pepper, onion salt and liquid smoke.","Mix together Worcestershire sauce , soy sauce , garlic salt , pepper , onion salt and liquid smoke .",B-PROCESS O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O,B-PROCESS O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O
+135,596184,1,True,"In large bowl, combine sausage mixture and remaining ingredients; blend well.","In large bowl , combine sausage mixture and remaining ingredients ; blend well .",O O B-UTENSIL O B-PROCESS O O O O O O B-PROCESS O O,O O B-UTENSIL O B-PROCESS B-INGREDIENT O O O O O B-PROCESS O O
+136,598397,2,True,Add celery and green pepper.,Add celery and green pepper .,O B-INGREDIENT O O O O,B-PROCESS B-INGREDIENT O B-INGREDIENT I-INGREDIENT O
+137,611630,0,True,Heat broth and water.,Heat broth and water .,O O O B-INGREDIENT O,B-PROCESS B-INGREDIENT O B-INGREDIENT O
+138,611780,1,True,Serve with chips or crackers.,Serve with chips or crackers .,B-PROCESS O O O O O,O O B-INGREDIENT O B-INGREDIENT O
+139,613848,4,True,Beat until creamy.,Beat until creamy .,B-PROCESS O B-PROCESS O,B-PROCESS O O O
+140,616110,2,True,Blend well.,Blend well .,B-PROCESS O O,B-PROCESS O O
+141,623623,2,True,Top with dill pickle slices.,Top with dill pickle slices .,O O O O B-PROCESS O,B-PROCESS O B-INGREDIENT I-INGREDIENT I-INGREDIENT O
+142,629402,0,True,Sift the first 5 ingredients together and set aside.,Sift the first 5 ingredients together and set aside .,B-PROCESS O O O O O O O O O,B-PROCESS O O O O O O O O O
+143,632612,1,True,Grease rectangular pan with butter.,Grease rectangular pan with butter .,B-PROCESS O B-UTENSIL O B-INGREDIENT O,O O B-UTENSIL O B-INGREDIENT O
+144,636513,6,True,Let stand a few minutes then add 2 teaspoons vanilla and at least 1 cup of nuts if desired.,Let stand a few minutes then add 2 teaspoons vanilla and at least 1 cup of nuts if desired .,O O O O O O O O O O O O O O O O O O O O,O O O O O O B-PROCESS O O B-INGREDIENT O O O O O O B-INGREDIENT O O O
+145,636593,4,True,"Cool 3 to 5 minutes, then invert onto plate, using spatula to remove edge and around cone.","Cool 3 to 5 minutes , then invert onto plate , using spatula to remove edge and around cone .",B-PROCESS O O O O O O O O B-PROCESS O O B-UTENSIL O O O O O O O,B-PROCESS O O O O O O O O B-UTENSIL O O B-UTENSIL O O O O O O O
+146,640371,7,True,Bake at 425° for 25 minutes.,Bake at 425 ° for 25 minutes .,B-PROCESS O O O O O O O,B-PROCESS O O O O O O O
+147,642614,0,True,Beat eggs.,Beat eggs .,B-PROCESS B-INGREDIENT O,B-PROCESS B-INGREDIENT O
+148,644099,6,True,Refrigerate several hours or overnight.,Refrigerate several hours or overnight .,B-PROCESS O O O O O,B-PROCESS O O O O O
+149,644321,13,True,A very easy tasty dish!,A very easy tasty dish !,O O O O O O,O O O O O O

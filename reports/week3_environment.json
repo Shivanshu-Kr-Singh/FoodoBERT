@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-09-09T06:24:29.361521+00:00",
+  "python": {
+    "version": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "executable": "<PROJECT_ROOT>/.venv/bin/python"
+  },
+  "platform": {
+    "system": "Darwin",
+    "release": "25.5.0",
+    "machine": "arm64",
+    "processor": "arm"
+  },
+  "git": {
+    "commit": "5cd0037c03ef3a395675600a80ff3212bd4591c7",
+    "dirty": true
+  },
+  "compute": {
+    "cuda_available": false,
+    "mps_available": true,
+    "device": "mps"
+  },
+  "packages": {
+    "torch": "2.13.0",
+    "transformers": "5.15.1",
+    "datasets": "5.0.1",
+    "tokenizers": "0.22.2",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "not installed",
+    "spacy": "3.8.13",
+    "rdflib": "7.6.0",
+    "accelerate": "1.14.0"
+  }
+}

@@ -1,0 +1,84 @@
+{
+ "token_kappa": {
+  "status": "computed",
+  "n_sentences": 150,
+  "n_sentences_skipped_token_mismatch": 0,
+  "n_tokens": 1246,
+  "observed_agreement": 1.0,
+  "cohen_kappa": 1.0,
+  "interpretation": "almost perfect"
+ },
+ "entity_f1": {
+  "per_label": {
+   "INGREDIENT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 146,
+    "fp": 0,
+    "fn": 0,
+    "support": 146
+   },
+   "PROCESS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 139,
+    "fp": 0,
+    "fn": 0,
+    "support": 139
+   },
+   "STATE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "support": 7
+   },
+   "UTENSIL": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 42,
+    "fp": 0,
+    "fn": 0,
+    "support": 42
+   },
+   "CUISINE": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "support": 0
+   }
+  },
+  "micro": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 334,
+   "fp": 0,
+   "fn": 0,
+   "support": 334
+  },
+  "macro": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "labels": [
+    "INGREDIENT",
+    "PROCESS",
+    "STATE",
+    "UTENSIL"
+   ]
+  },
+  "n_sentences": 150
+ },
+ "n_overlap": 150,
+ "n_disagreeing_sentences": 0,
+ "disagreeing_gold_ids": []
+}

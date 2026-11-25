@@ -1,0 +1,8 @@
+{
+  "n_examples": 1711381,
+  "n_order_independent_flagged": 30858,
+  "pct_order_independent_flagged": 1.803,
+  "label_balance_pct_correct_order": 49.967,
+  "n_recipes_scanned": 222728,
+  "n_sop_eligible_recipes": 217190
+}

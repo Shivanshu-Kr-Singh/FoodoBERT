@@ -1,0 +1,202 @@
+# Batch a_11: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 550 ---
+text:   MAKE SAUCE
+tokens: [0]MAKE [1]SAUCE
+
+--- gold_id 551 ---
+text:   Add 1 egg; process just until blended.
+tokens: [0]Add [1]1 [2]egg [3]; [4]process [5]just [6]until [7]blended [8].
+
+--- gold_id 552 ---
+text:   Test with a toothpick to see if it's done or not.
+tokens: [0]Test [1]with [2]a [3]toothpick [4]to [5]see [6]if [7]it's [8]done [9]or [10]not [11].
+
+--- gold_id 553 ---
+text:   In a medium sized bowl mix milk, cheese soup and apple sauce.
+tokens: [0]In [1]a [2]medium [3]sized [4]bowl [5]mix [6]milk [7], [8]cheese [9]soup [10]and [11]apple [12]sauce [13].
+
+--- gold_id 554 ---
+text:   Heat oven to 375.
+tokens: [0]Heat [1]oven [2]to [3]375 [4].
+
+--- gold_id 555 ---
+text:   Cook, flipping once, until both sides are browned, about 4 minutes total, the centers will remain creamy.
+tokens: [0]Cook [1], [2]flipping [3]once [4], [5]until [6]both [7]sides [8]are [9]browned [10], [11]about [12]4 [13]minutes [14]total [15], [16]the [17]centers [18]will [19]remain [20]creamy [21].
+
+--- gold_id 556 ---
+text:   Take them out of the oven when they are done and let them cool for 5 minutes.
+tokens: [0]Take [1]them [2]out [3]of [4]the [5]oven [6]when [7]they [8]are [9]done [10]and [11]let [12]them [13]cool [14]for [15]5 [16]minutes [17].
+
+--- gold_id 557 ---
+text:   Spread the meat to create a little space in the center of each plate.
+tokens: [0]Spread [1]the [2]meat [3]to [4]create [5]a [6]little [7]space [8]in [9]the [10]center [11]of [12]each [13]plate [14].
+
+--- gold_id 558 ---
+text:   Melt the butter in a small pot, and add the onion and potato.
+tokens: [0]Melt [1]the [2]butter [3]in [4]a [5]small [6]pot [7], [8]and [9]add [10]the [11]onion [12]and [13]potato [14].
+
+--- gold_id 559 ---
+text:   Remove any sinew or fat from the chicken and cut into small bite-sized pieces.
+tokens: [0]Remove [1]any [2]sinew [3]or [4]fat [5]from [6]the [7]chicken [8]and [9]cut [10]into [11]small [12]bite-sized [13]pieces [14].
+
+--- gold_id 560 ---
+text:   Peel and slice the potatoes into thin discs.
+tokens: [0]Peel [1]and [2]slice [3]the [4]potatoes [5]into [6]thin [7]discs [8].
+
+--- gold_id 561 ---
+text:   Let sit for about 5 minutes, then taste and adjust the seasoning.
+tokens: [0]Let [1]sit [2]for [3]about [4]5 [5]minutes [6], [7]then [8]taste [9]and [10]adjust [11]the [12]seasoning [13].
+
+--- gold_id 562 ---
+text:   Cook on the grill for about 5 minutes per side or until done.
+tokens: [0]Cook [1]on [2]the [3]grill [4]for [5]about [6]5 [7]minutes [8]per [9]side [10]or [11]until [12]done [13].
+
+--- gold_id 563 ---
+text:   Toss with a fork to blend.
+tokens: [0]Toss [1]with [2]a [3]fork [4]to [5]blend [6].
+
+--- gold_id 564 ---
+text:   (This is called a roux.)
+tokens: [0]( [1]This [2]is [3]called [4]a [5]roux [6]. [7])
+
+--- gold_id 565 ---
+text:   Carefully turn them over and cook a couple more minutes, until theyre an even golden brown.
+tokens: [0]Carefully [1]turn [2]them [3]over [4]and [5]cook [6]a [7]couple [8]more [9]minutes [10], [11]until [12]theyre [13]an [14]even [15]golden [16]brown [17].
+
+--- gold_id 566 ---
+text:   Pour soup into mugs.
+tokens: [0]Pour [1]soup [2]into [3]mugs [4].
+
+--- gold_id 567 ---
+text:   Pour the filling onto the crust and spread until it covers the entire surface.
+tokens: [0]Pour [1]the [2]filling [3]onto [4]the [5]crust [6]and [7]spread [8]until [9]it [10]covers [11]the [12]entire [13]surface [14].
+
+--- gold_id 568 ---
+text:   five minutes).
+tokens: [0]five [1]minutes [2]) [3].
+
+--- gold_id 569 ---
+text:   Squeeze 1 lemon half into a medium bowl of cold water.
+tokens: [0]Squeeze [1]1 [2]lemon [3]half [4]into [5]a [6]medium [7]bowl [8]of [9]cold [10]water [11].
+
+--- gold_id 570 ---
+text:   Reduce heat to medium-low and simmer until warmed through, about 5 minutes.
+tokens: [0]Reduce [1]heat [2]to [3]medium-low [4]and [5]simmer [6]until [7]warmed [8]through [9], [10]about [11]5 [12]minutes [13].
+
+--- gold_id 571 ---
+text:   Bake 10 to 13 minutes.
+tokens: [0]Bake [1]10 [2]to [3]13 [4]minutes [5].
+
+--- gold_id 572 ---
+text:   Cut in half.
+tokens: [0]Cut [1]in [2]half [3].
+
+--- gold_id 573 ---
+text:   Preheat the oven to 350 degrees F.
+tokens: [0]Preheat [1]the [2]oven [3]to [4]350 [5]degrees [6]F [7].
+
+--- gold_id 574 ---
+text:   Transfer to tortillas, drizzle with oil, and roll up.
+tokens: [0]Transfer [1]to [2]tortillas [3], [4]drizzle [5]with [6]oil [7], [8]and [9]roll [10]up [11].
+
+--- gold_id 575 ---
+text:   Mix thoroughly.
+tokens: [0]Mix [1]thoroughly [2].
+
+--- gold_id 576 ---
+text:   Flatten the dough slightly and run it through successively narrower settings on a pasta machine until you reach the last setting.
+tokens: [0]Flatten [1]the [2]dough [3]slightly [4]and [5]run [6]it [7]through [8]successively [9]narrower [10]settings [11]on [12]a [13]pasta [14]machine [15]until [16]you [17]reach [18]the [19]last [20]setting [21].
+
+--- gold_id 577 ---
+text:   Alternative #1 to using butter.
+tokens: [0]Alternative [1]# [2]1 [3]to [4]using [5]butter [6].
+
+--- gold_id 578 ---
+text:   For each serving: Add 1 tsp.
+tokens: [0]For [1]each [2]serving [3]: [4]Add [5]1 [6]tsp [7].
+
+--- gold_id 579 ---
+text:   In a small bowl combine the sour cream, chipotle pepper and the adobo sauce, mix well.
+tokens: [0]In [1]a [2]small [3]bowl [4]combine [5]the [6]sour [7]cream [8], [9]chipotle [10]pepper [11]and [12]the [13]adobo [14]sauce [15], [16]mix [17]well [18].
+
+--- gold_id 580 ---
+text:   Sprinkle with powdered sugar while hot.
+tokens: [0]Sprinkle [1]with [2]powdered [3]sugar [4]while [5]hot [6].
+
+--- gold_id 581 ---
+text:   Cook, stirring occasionally, until the radishes are slightly softened, about 2 minutes.
+tokens: [0]Cook [1], [2]stirring [3]occasionally [4], [5]until [6]the [7]radishes [8]are [9]slightly [10]softened [11], [12]about [13]2 [14]minutes [15].
+
+--- gold_id 582 ---
+text:   Stir in beans and pasta; cook until pasta is al dente, 10 to 15 minutes.
+tokens: [0]Stir [1]in [2]beans [3]and [4]pasta [5]; [6]cook [7]until [8]pasta [9]is [10]al [11]dente [12], [13]10 [14]to [15]15 [16]minutes [17].
+
+--- gold_id 583 ---
+text:   Toss with remaining dressing and serve overtop of lettuce.
+tokens: [0]Toss [1]with [2]remaining [3]dressing [4]and [5]serve [6]overtop [7]of [8]lettuce [9].
+
+--- gold_id 584 ---
+text:   Add beef and lightly brown on all sides, working in batches if necessary.
+tokens: [0]Add [1]beef [2]and [3]lightly [4]brown [5]on [6]all [7]sides [8], [9]working [10]in [11]batches [12]if [13]necessary [14].
+
+--- gold_id 585 ---
+text:   stir constantly and cook until sauce thickens.
+tokens: [0]stir [1]constantly [2]and [3]cook [4]until [5]sauce [6]thickens [7].
+
+--- gold_id 586 ---
+text:   Add in barley, beans, potatoes, bones and garlic to meat and onions in the saucepan.
+tokens: [0]Add [1]in [2]barley [3], [4]beans [5], [6]potatoes [7], [8]bones [9]and [10]garlic [11]to [12]meat [13]and [14]onions [15]in [16]the [17]saucepan [18].
+
+--- gold_id 587 ---
+text:   When they have cooked thoroughly, remove them from the grill and use a sharp knife to slice each breast into 1/2-inch slices, so that they are easier to eat.
+tokens: [0]When [1]they [2]have [3]cooked [4]thoroughly [5], [6]remove [7]them [8]from [9]the [10]grill [11]and [12]use [13]a [14]sharp [15]knife [16]to [17]slice [18]each [19]breast [20]into [21]1 [22]/ [23]2-inch [24]slices [25], [26]so [27]that [28]they [29]are [30]easier [31]to [32]eat [33].
+
+--- gold_id 588 ---
+text:   Remove from pan (optional) and serve hot.
+tokens: [0]Remove [1]from [2]pan [3]( [4]optional [5]) [6]and [7]serve [8]hot [9].
+
+--- gold_id 589 ---
+text:   In a seperate bowl, beat eggs.
+tokens: [0]In [1]a [2]seperate [3]bowl [4], [5]beat [6]eggs [7].
+
+--- gold_id 590 ---
+text:   Mix the almonds, bran flakes, wheat germ, sea salt, garlic powder, cayenne pepper and oregano together in a medium bowl.
+tokens: [0]Mix [1]the [2]almonds [3], [4]bran [5]flakes [6], [7]wheat [8]germ [9], [10]sea [11]salt [12], [13]garlic [14]powder [15], [16]cayenne [17]pepper [18]and [19]oregano [20]together [21]in [22]a [23]medium [24]bowl [25].
+
+--- gold_id 591 ---
+text:   Bring 8 cups water, bay leaf, half of onion, half of garlic and 1 teaspoon of salt to a boil, covered, in a 6 quart heavy pot, then reduce heat and simmer 10 minutes.
+tokens: [0]Bring [1]8 [2]cups [3]water [4], [5]bay [6]leaf [7], [8]half [9]of [10]onion [11], [12]half [13]of [14]garlic [15]and [16]1 [17]teaspoon [18]of [19]salt [20]to [21]a [22]boil [23], [24]covered [25], [26]in [27]a [28]6 [29]quart [30]heavy [31]pot [32], [33]then [34]reduce [35]heat [36]and [37]simmer [38]10 [39]minutes [40].
+
+--- gold_id 592 ---
+text:   Stir in sage and remove pan from heat.
+tokens: [0]Stir [1]in [2]sage [3]and [4]remove [5]pan [6]from [7]heat [8].
+
+--- gold_id 593 ---
+text:   Bake at 325F (160C) for 10 to 15 minutes or until light golden around edges.
+tokens: [0]Bake [1]at [2]325F [3]( [4]160C [5]) [6]for [7]10 [8]to [9]15 [10]minutes [11]or [12]until [13]light [14]golden [15]around [16]edges [17].
+
+--- gold_id 594 ---
+text:   Continue roasting for 10 minutes or until tender.
+tokens: [0]Continue [1]roasting [2]for [3]10 [4]minutes [5]or [6]until [7]tender [8].
+
+--- gold_id 595 ---
+text:   Combine all ingredients.
+tokens: [0]Combine [1]all [2]ingredients [3].
+
+--- gold_id 596 ---
+text:   Pour into 9-inch square pan.
+tokens: [0]Pour [1]into [2]9-inch [3]square [4]pan [5].
+
+--- gold_id 597 ---
+text:   Serve hot.
+tokens: [0]Serve [1]hot [2].
+
+--- gold_id 598 ---
+text:   Prepare pesto sauce by processing spinach, cheese, 1/4 c. almonds, basil, garlic, salt, pepper and 13 cup olive oil in a blender or food processor until smooth.
+tokens: [0]Prepare [1]pesto [2]sauce [3]by [4]processing [5]spinach [6], [7]cheese [8], [9]1 [10]/ [11]4 [12]c [13]. [14]almonds [15], [16]basil [17], [18]garlic [19], [20]salt [21], [22]pepper [23]and [24]13 [25]cup [26]olive [27]oil [28]in [29]a [30]blender [31]or [32]food [33]processor [34]until [35]smooth [36].
+
+--- gold_id 599 ---
+text:   Prepare the ganache as directed in the recipe, reducing the ingredient amounts by half.
+tokens: [0]Prepare [1]the [2]ganache [3]as [4]directed [5]in [6]the [7]recipe [8], [9]reducing [10]the [11]ingredient [12]amounts [13]by [14]half [15].

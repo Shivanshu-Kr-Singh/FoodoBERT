@@ -1,0 +1,50 @@
+{"gold_id": 50, "spans": [[0, 0, "PROCESS", "Stir"], [9, 9, "PROCESS", "cool"]], "notes": "'to form course crumbs' is a texture target (I7/S3) -> O"}
+{"gold_id": 51, "spans": [[0, 0, "PROCESS", "Pour"], [4, 4, "INGREDIENT", "cheese"]]}
+{"gold_id": 52, "spans": [[0, 0, "PROCESS", "Stir"]]}
+{"gold_id": 53, "spans": [[0, 0, "PROCESS", "Blend"], [2, 2, "INGREDIENT", "filling"]]}
+{"gold_id": 54, "spans": []}
+{"gold_id": 55, "spans": []}
+{"gold_id": 56, "spans": []}
+{"gold_id": 57, "spans": [[3, 3, "PROCESS", "soak"], [15, 15, "PROCESS", "frying"]]}
+{"gold_id": 58, "spans": [[1, 1, "PROCESS", "beat"], [2, 2, "INGREDIENT", "eggs"]]}
+{"gold_id": 59, "spans": [[0, 0, "PROCESS", "Chill"]]}
+{"gold_id": 60, "spans": [[1, 1, "INGREDIENT", "pineapple"], [3, 3, "INGREDIENT", "sauce"], [5, 5, "INGREDIENT", "chicken"]]}
+{"gold_id": 61, "spans": [[2, 2, "UTENSIL", "bowl"], [4, 4, "PROCESS", "beat"], [6, 6, "INGREDIENT", "eggs"], [8, 8, "INGREDIENT", "cream"], [10, 10, "INGREDIENT", "milk"], [12, 12, "INGREDIENT", "mustard"], [14, 14, "INGREDIENT", "salt"], [16, 16, "INGREDIENT", "pepper"]]}
+{"gold_id": 62, "spans": [[1, 1, "PROCESS", "beat"], [3, 5, "INGREDIENT", "sweetened condensed milk"]]}
+{"gold_id": 63, "spans": [[0, 0, "PROCESS", "Break"], [2, 2, "INGREDIENT", "broccoli"], [4, 4, "INGREDIENT", "cauliflower"], [7, 7, "UTENSIL", "bowl"]]}
+{"gold_id": 64, "spans": [[0, 0, "PROCESS", "Press"], [9, 9, "UTENSIL", "pan"]]}
+{"gold_id": 65, "spans": [[0, 0, "PROCESS", "Cook"], [1, 1, "PROCESS", "stirring"]]}
+{"gold_id": 66, "spans": [[0, 0, "PROCESS", "Top"], [2, 2, "INGREDIENT", "olives"]]}
+{"gold_id": 67, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 68, "spans": [[0, 0, "PROCESS", "Cook"]]}
+{"gold_id": 69, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 70, "spans": [[0, 0, "PROCESS", "Mix"], [2, 3, "INGREDIENT", "brown sugar"], [5, 6, "INGREDIENT", "granulated sugar"], [8, 8, "INGREDIENT", "butter"], [10, 10, "INGREDIENT", "margarine"], [12, 12, "INGREDIENT", "eggs"], [14, 14, "PROCESS", "cream"]], "notes": "'and cream together' read as the creaming verb (cookie dough, no cream in the list)"}
+{"gold_id": 71, "spans": [[0, 0, "PROCESS", "Mix"], [2, 2, "PROCESS", "coat"]]}
+{"gold_id": 72, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "sausage"]]}
+{"gold_id": 73, "spans": [[0, 0, "PROCESS", "Spoon"], [11, 12, "UTENSIL", "loaf pans"]]}
+{"gold_id": 74, "spans": [[0, 0, "PROCESS", "Pour"], [2, 3, "INGREDIENT", "pie shell"]]}
+{"gold_id": 75, "spans": [[6, 6, "UTENSIL", "refrigerator"]]}
+{"gold_id": 76, "spans": [[0, 0, "PROCESS", "Blend"]]}
+{"gold_id": 77, "spans": []}
+{"gold_id": 78, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "7-Up"], [3, 3, "PROCESS", "beat"]]}
+{"gold_id": 79, "spans": [[3, 4, "UTENSIL", "cookie sheet"]]}
+{"gold_id": 80, "spans": [[0, 0, "PROCESS", "Sprinkle"], [3, 3, "INGREDIENT", "coconut"], [5, 5, "INGREDIENT", "pecans"], [7, 7, "INGREDIENT", "caramel"]]}
+{"gold_id": 81, "spans": [[0, 0, "PROCESS", "Mix"]]}
+{"gold_id": 82, "spans": [[1, 2, "INGREDIENT", "pie mix"]]}
+{"gold_id": 83, "spans": [[0, 0, "PROCESS", "Add"], [1, 1, "INGREDIENT", "flour"]]}
+{"gold_id": 84, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 85, "spans": [[1, 1, "PROCESS", "add"]]}
+{"gold_id": 86, "spans": [[2, 3, "UTENSIL", "paper cups"]], "notes": "peeling off liners acts on a non-food object -> O (P12)"}
+{"gold_id": 87, "spans": [[1, 1, "INGREDIENT", "beef"], [5, 6, "UTENSIL", "baking dish"]]}
+{"gold_id": 88, "spans": [[0, 0, "PROCESS", "Combine"], [1, 1, "INGREDIENT", "chicken"], [3, 3, "INGREDIENT", "cornstarch"]]}
+{"gold_id": 89, "spans": [[3, 4, "UTENSIL", "cookie sheet"], [7, 7, "UTENSIL", "paper"]]}
+{"gold_id": 90, "spans": [[0, 0, "PROCESS", "Sprinkle"], [2, 2, "INGREDIENT", "cheese"], [4, 5, "INGREDIENT", "potato chips"]]}
+{"gold_id": 91, "spans": [[0, 0, "PROCESS", "Beat"], [1, 1, "INGREDIENT", "eggs"]]}
+{"gold_id": 92, "spans": [[0, 0, "PROCESS", "Stir"], [2, 2, "INGREDIENT", "potatoes"]]}
+{"gold_id": 93, "spans": [[0, 0, "PROCESS", "Add"], [5, 5, "INGREDIENT", "butter"], [9, 9, "INGREDIENT", "onion"], [12, 12, "INGREDIENT", "potatoes"]]}
+{"gold_id": 94, "spans": [[2, 3, "UTENSIL", "casserole dish"], [6, 6, "INGREDIENT", "carrots"], [8, 8, "INGREDIENT", "potato"], [10, 10, "INGREDIENT", "onion"]]}
+{"gold_id": 95, "spans": [[3, 4, "INGREDIENT", "orange candy"], [7, 7, "STATE", "dissolved"]]}
+{"gold_id": 96, "spans": [[2, 3, "INGREDIENT", "pie shell"]]}
+{"gold_id": 97, "spans": [[0, 0, "PROCESS", "Bake"]]}
+{"gold_id": 98, "spans": [[0, 0, "PROCESS", "Broil"]]}
+{"gold_id": 99, "spans": [[0, 0, "PROCESS", "Pour"], [2, 3, "UTENSIL", "pie plate"]]}

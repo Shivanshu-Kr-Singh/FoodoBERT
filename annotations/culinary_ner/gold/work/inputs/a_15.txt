@@ -1,0 +1,202 @@
+# Batch a_15: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 750 ---
+text:   Bring to boil then reduce heat and simmer covered for 1 hour till chicken is tender and juices are reduced to 1 cup.
+tokens: [0]Bring [1]to [2]boil [3]then [4]reduce [5]heat [6]and [7]simmer [8]covered [9]for [10]1 [11]hour [12]till [13]chicken [14]is [15]tender [16]and [17]juices [18]are [19]reduced [20]to [21]1 [22]cup [23].
+
+--- gold_id 751 ---
+text:   Place to the side.
+tokens: [0]Place [1]to [2]the [3]side [4].
+
+--- gold_id 752 ---
+text:   Place the thyme in a bowl and, using the end of a rolling pin, bruise well to help release the flavour.
+tokens: [0]Place [1]the [2]thyme [3]in [4]a [5]bowl [6]and [7], [8]using [9]the [10]end [11]of [12]a [13]rolling [14]pin [15], [16]bruise [17]well [18]to [19]help [20]release [21]the [22]flavour [23].
+
+--- gold_id 753 ---
+text:   Add in 1 Tbsp.
+tokens: [0]Add [1]in [2]1 [3]Tbsp [4].
+
+--- gold_id 754 ---
+text:   Top each with 1 teaspoon honey mustard.
+tokens: [0]Top [1]each [2]with [3]1 [4]teaspoon [5]honey [6]mustard [7].
+
+--- gold_id 755 ---
+text:   Place in buttered, 1 1/2 quart casserole.
+tokens: [0]Place [1]in [2]buttered [3], [4]1 [5]1 [6]/ [7]2 [8]quart [9]casserole [10].
+
+--- gold_id 756 ---
+text:   Put stuffed fowl in large pot with water.
+tokens: [0]Put [1]stuffed [2]fowl [3]in [4]large [5]pot [6]with [7]water [8].
+
+--- gold_id 757 ---
+text:   Carefully strain oil into a heatproof container.
+tokens: [0]Carefully [1]strain [2]oil [3]into [4]a [5]heatproof [6]container [7].
+
+--- gold_id 758 ---
+text:   Using a spoon or rubber spatula, spread the sour cream evenly over the chicken.
+tokens: [0]Using [1]a [2]spoon [3]or [4]rubber [5]spatula [6], [7]spread [8]the [9]sour [10]cream [11]evenly [12]over [13]the [14]chicken [15].
+
+--- gold_id 759 ---
+text:   Heat oil in large skillet.
+tokens: [0]Heat [1]oil [2]in [3]large [4]skillet [5].
+
+--- gold_id 760 ---
+text:   Serve with grilled cheese sandwich halves.
+tokens: [0]Serve [1]with [2]grilled [3]cheese [4]sandwich [5]halves [6].
+
+--- gold_id 761 ---
+text:   Season again with salt; serve with hot pepper sauce, if desired.
+tokens: [0]Season [1]again [2]with [3]salt [4]; [5]serve [6]with [7]hot [8]pepper [9]sauce [10], [11]if [12]desired [13].
+
+--- gold_id 762 ---
+text:   Preheat over to 325.
+tokens: [0]Preheat [1]over [2]to [3]325 [4].
+
+--- gold_id 763 ---
+text:   Line baking sheets with parchment paper.
+tokens: [0]Line [1]baking [2]sheets [3]with [4]parchment [5]paper [6].
+
+--- gold_id 764 ---
+text:   The starter serves as both a pre-ferment and a soaker, improving the flavor enormously, while the commercial yeast gives a reliable final rise and diminishes the sour characteristics.
+tokens: [0]The [1]starter [2]serves [3]as [4]both [5]a [6]pre-ferment [7]and [8]a [9]soaker [10], [11]improving [12]the [13]flavor [14]enormously [15], [16]while [17]the [18]commercial [19]yeast [20]gives [21]a [22]reliable [23]final [24]rise [25]and [26]diminishes [27]the [28]sour [29]characteristics [30].
+
+--- gold_id 765 ---
+text:   Add coconut milk, seeds scraped from the vanilla bean, lemon zest, coconut extract and rum.
+tokens: [0]Add [1]coconut [2]milk [3], [4]seeds [5]scraped [6]from [7]the [8]vanilla [9]bean [10], [11]lemon [12]zest [13], [14]coconut [15]extract [16]and [17]rum [18].
+
+--- gold_id 766 ---
+text:   Place charred jalapeno in a small bowl and cover with Reynolds Wrap foil.
+tokens: [0]Place [1]charred [2]jalapeno [3]in [4]a [5]small [6]bowl [7]and [8]cover [9]with [10]Reynolds [11]Wrap [12]foil [13].
+
+--- gold_id 767 ---
+text:   Place the slices in an oiled casserole and drizzle with extra virgin olive oil.
+tokens: [0]Place [1]the [2]slices [3]in [4]an [5]oiled [6]casserole [7]and [8]drizzle [9]with [10]extra [11]virgin [12]olive [13]oil [14].
+
+--- gold_id 768 ---
+text:   Simmer over low heat 15 minutes.
+tokens: [0]Simmer [1]over [2]low [3]heat [4]15 [5]minutes [6].
+
+--- gold_id 769 ---
+text:   With a rubber spatula, scrape the contents of the skillet into a mixing bowl.
+tokens: [0]With [1]a [2]rubber [3]spatula [4], [5]scrape [6]the [7]contents [8]of [9]the [10]skillet [11]into [12]a [13]mixing [14]bowl [15].
+
+--- gold_id 770 ---
+text:   Simmer sauce on very low stirring frequently for 10 min.
+tokens: [0]Simmer [1]sauce [2]on [3]very [4]low [5]stirring [6]frequently [7]for [8]10 [9]min [10].
+
+--- gold_id 771 ---
+text:   Mash the garlic with the salt until smooth.
+tokens: [0]Mash [1]the [2]garlic [3]with [4]the [5]salt [6]until [7]smooth [8].
+
+--- gold_id 772 ---
+text:   HOTDOG AND GREEN BEAN WITH KIMCHI SPAGHETTI SAUCE
+tokens: [0]HOTDOG [1]AND [2]GREEN [3]BEAN [4]WITH [5]KIMCHI [6]SPAGHETTI [7]SAUCE
+
+--- gold_id 773 ---
+text:   Flatten the potato cake slightly.
+tokens: [0]Flatten [1]the [2]potato [3]cake [4]slightly [5].
+
+--- gold_id 774 ---
+text:   Toss asparagus to evenly coat.
+tokens: [0]Toss [1]asparagus [2]to [3]evenly [4]coat [5].
+
+--- gold_id 775 ---
+text:   Flip the pancakes and cook for 1 or 2 more minutes.
+tokens: [0]Flip [1]the [2]pancakes [3]and [4]cook [5]for [6]1 [7]or [8]2 [9]more [10]minutes [11].
+
+--- gold_id 776 ---
+text:   Top crepes with strawberries and ice-cream.
+tokens: [0]Top [1]crepes [2]with [3]strawberries [4]and [5]ice-cream [6].
+
+--- gold_id 777 ---
+text:   Cut tomatoes in half lengthwise, remove the seeds, and arrange on sheet pan cut side up.
+tokens: [0]Cut [1]tomatoes [2]in [3]half [4]lengthwise [5], [6]remove [7]the [8]seeds [9], [10]and [11]arrange [12]on [13]sheet [14]pan [15]cut [16]side [17]up [18].
+
+--- gold_id 778 ---
+text:   Add garam masala, chile powder, turmeric, coriander, tomatoes and salt.
+tokens: [0]Add [1]garam [2]masala [3], [4]chile [5]powder [6], [7]turmeric [8], [9]coriander [10], [11]tomatoes [12]and [13]salt [14].
+
+--- gold_id 779 ---
+text:   Add just the fruit from Step 1, and boil for 1~2 minutes.
+tokens: [0]Add [1]just [2]the [3]fruit [4]from [5]Step [6]1 [7], [8]and [9]boil [10]for [11]1 [12]~ [13]2 [14]minutes [15].
+
+--- gold_id 780 ---
+text:   Steam broccoli as directed on package.
+tokens: [0]Steam [1]broccoli [2]as [3]directed [4]on [5]package [6].
+
+--- gold_id 781 ---
+text:   Season with salt and pepper.
+tokens: [0]Season [1]with [2]salt [3]and [4]pepper [5].
+
+--- gold_id 782 ---
+text:   Add oil; toss gently to coat.
+tokens: [0]Add [1]oil [2]; [3]toss [4]gently [5]to [6]coat [7].
+
+--- gold_id 783 ---
+text:   Stir in zucchini, nuts, and raisins.
+tokens: [0]Stir [1]in [2]zucchini [3], [4]nuts [5], [6]and [7]raisins [8].
+
+--- gold_id 784 ---
+text:   preheat oven 425F Fahrenheit
+tokens: [0]preheat [1]oven [2]425F [3]Fahrenheit
+
+--- gold_id 785 ---
+text:   Remove from the heat.
+tokens: [0]Remove [1]from [2]the [3]heat [4].
+
+--- gold_id 786 ---
+text:   Coconut-Pecan Filling and Frosting: Combine evaporated milk, sugar, egg yolks, margarine and vanilla in saucepan.
+tokens: [0]Coconut-Pecan [1]Filling [2]and [3]Frosting [4]: [5]Combine [6]evaporated [7]milk [8], [9]sugar [10], [11]egg [12]yolks [13], [14]margarine [15]and [16]vanilla [17]in [18]saucepan [19].
+
+--- gold_id 787 ---
+text:   Then add the chopped garlic and parsley, cook for few minutes
+tokens: [0]Then [1]add [2]the [3]chopped [4]garlic [5]and [6]parsley [7], [8]cook [9]for [10]few [11]minutes
+
+--- gold_id 788 ---
+text:   Add the filet of snapper and finish with some Pickled Peppers.
+tokens: [0]Add [1]the [2]filet [3]of [4]snapper [5]and [6]finish [7]with [8]some [9]Pickled [10]Peppers [11].
+
+--- gold_id 789 ---
+text:   Add a ladleful of batter, just enough to thinly coat the bottom of the pan.
+tokens: [0]Add [1]a [2]ladleful [3]of [4]batter [5], [6]just [7]enough [8]to [9]thinly [10]coat [11]the [12]bottom [13]of [14]the [15]pan [16].
+
+--- gold_id 790 ---
+text:   Though its best after 15 or 20 minutes of sitting, ginger scallion sauce is good from the minute its stirred together up to a day or two in the fridge.
+tokens: [0]Though [1]its [2]best [3]after [4]15 [5]or [6]20 [7]minutes [8]of [9]sitting [10], [11]ginger [12]scallion [13]sauce [14]is [15]good [16]from [17]the [18]minute [19]its [20]stirred [21]together [22]up [23]to [24]a [25]day [26]or [27]two [28]in [29]the [30]fridge [31].
+
+--- gold_id 791 ---
+text:   Immediately remove from cookie sheet.
+tokens: [0]Immediately [1]remove [2]from [3]cookie [4]sheet [5].
+
+--- gold_id 792 ---
+text:   Add pan fried fish and leeks with red chili pepper and coat well then serve
+tokens: [0]Add [1]pan [2]fried [3]fish [4]and [5]leeks [6]with [7]red [8]chili [9]pepper [10]and [11]coat [12]well [13]then [14]serve
+
+--- gold_id 793 ---
+text:   Pour sauce over & around cutlets & add with diced red peppers & green onions.
+tokens: [0]Pour [1]sauce [2]over [3]& [4]around [5]cutlets [6]& [7]add [8]with [9]diced [10]red [11]peppers [12]& [13]green [14]onions [15].
+
+--- gold_id 794 ---
+text:   If desired you can score top of ham.
+tokens: [0]If [1]desired [2]you [3]can [4]score [5]top [6]of [7]ham [8].
+
+--- gold_id 795 ---
+text:   Using a spatula, start to mix in a circular motion, just in the centre of the bowl.
+tokens: [0]Using [1]a [2]spatula [3], [4]start [5]to [6]mix [7]in [8]a [9]circular [10]motion [11], [12]just [13]in [14]the [15]centre [16]of [17]the [18]bowl [19].
+
+--- gold_id 796 ---
+text:   Press into 9 x 13 inch pan and bake at 350 degrees for 15 minutes; cool.
+tokens: [0]Press [1]into [2]9 [3]x [4]13 [5]inch [6]pan [7]and [8]bake [9]at [10]350 [11]degrees [12]for [13]15 [14]minutes [15]; [16]cool [17].
+
+--- gold_id 797 ---
+text:   Add in the blueberries.
+tokens: [0]Add [1]in [2]the [3]blueberries [4].
+
+--- gold_id 798 ---
+text:   Bring to room temperature before serving.
+tokens: [0]Bring [1]to [2]room [3]temperature [4]before [5]serving [6].
+
+--- gold_id 799 ---
+text:   (Tip from personal experience: At least the first time, yes you gotta butter each sheet of phyllo.
+tokens: [0]( [1]Tip [2]from [3]personal [4]experience [5]: [6]At [7]least [8]the [9]first [10]time [11], [12]yes [13]you [14]gotta [15]butter [16]each [17]sheet [18]of [19]phyllo [20].

@@ -1,0 +1,202 @@
+# Batch b_00: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 103 ---
+text:   Bake 45 minutes or until set.
+tokens: [0]Bake [1]45 [2]minutes [3]or [4]until [5]set [6].
+
+--- gold_id 89 ---
+text:   Invert onto greased cookie sheet; remove paper.
+tokens: [0]Invert [1]onto [2]greased [3]cookie [4]sheet [5]; [6]remove [7]paper [8].
+
+--- gold_id 0 ---
+text:   Remove from heat.
+tokens: [0]Remove [1]from [2]heat [3].
+
+--- gold_id 142 ---
+text:   Sift the first 5 ingredients together and set aside.
+tokens: [0]Sift [1]the [2]first [3]5 [4]ingredients [5]together [6]and [7]set [8]aside [9].
+
+--- gold_id 147 ---
+text:   Beat eggs.
+tokens: [0]Beat [1]eggs [2].
+
+--- gold_id 16 ---
+text:   Pour into pastry shell.
+tokens: [0]Pour [1]into [2]pastry [3]shell [4].
+
+--- gold_id 11 ---
+text:   On day 8, refrigerate and enjoy.
+tokens: [0]On [1]day [2]8 [3], [4]refrigerate [5]and [6]enjoy [7].
+
+--- gold_id 94 ---
+text:   In a casserole dish, place carrots, potato and onion.
+tokens: [0]In [1]a [2]casserole [3]dish [4], [5]place [6]carrots [7], [8]potato [9]and [10]onion [11].
+
+--- gold_id 32 ---
+text:   Bake at 350° for 35 minutes.
+tokens: [0]Bake [1]at [2]350 [3]° [4]for [5]35 [6]minutes [7].
+
+--- gold_id 106 ---
+text:   Mix all ingredients together.
+tokens: [0]Mix [1]all [2]ingredients [3]together [4].
+
+--- gold_id 49 ---
+text:   Drain on paper towel.
+tokens: [0]Drain [1]on [2]paper [3]towel [4].
+
+--- gold_id 66 ---
+text:   Top with olives.
+tokens: [0]Top [1]with [2]olives [3].
+
+--- gold_id 85 ---
+text:   and add to above mixture.
+tokens: [0]and [1]add [2]to [3]above [4]mixture [5].
+
+--- gold_id 97 ---
+text:   Bake for 45 to 50 minutes or until set.
+tokens: [0]Bake [1]for [2]45 [3]to [4]50 [5]minutes [6]or [7]until [8]set [9].
+
+--- gold_id 25 ---
+text:   Pour into a 9-inch pie plate that has been sprayed with Mazola oil spray.
+tokens: [0]Pour [1]into [2]a [3]9-inch [4]pie [5]plate [6]that [7]has [8]been [9]sprayed [10]with [11]Mazola [12]oil [13]spray [14].
+
+--- gold_id 141 ---
+text:   Top with dill pickle slices.
+tokens: [0]Top [1]with [2]dill [3]pickle [4]slices [5].
+
+--- gold_id 60 ---
+text:   Serve pineapple and sauce with chicken.
+tokens: [0]Serve [1]pineapple [2]and [3]sauce [4]with [5]chicken [6].
+
+--- gold_id 64 ---
+text:   Press remainder of mixture in a 9 x 13-inch pan.
+tokens: [0]Press [1]remainder [2]of [3]mixture [4]in [5]a [6]9 [7]x [8]13-inch [9]pan [10].
+
+--- gold_id 27 ---
+text:   Add to creamed mixture.
+tokens: [0]Add [1]to [2]creamed [3]mixture [4].
+
+--- gold_id 75 ---
+text:   Make day before and keep in refrigerator.
+tokens: [0]Make [1]day [2]before [3]and [4]keep [5]in [6]refrigerator [7].
+
+--- gold_id 100 ---
+text:   Mix sugar, oil and eggs.
+tokens: [0]Mix [1]sugar [2], [3]oil [4]and [5]eggs [6].
+
+--- gold_id 95 ---
+text:   Most of the orange candy will be dissolved.
+tokens: [0]Most [1]of [2]the [3]orange [4]candy [5]will [6]be [7]dissolved [8].
+
+--- gold_id 41 ---
+text:   Mix bean dips together, chop onions and tomatoes, drain olives and slice.
+tokens: [0]Mix [1]bean [2]dips [3]together [4], [5]chop [6]onions [7]and [8]tomatoes [9], [10]drain [11]olives [12]and [13]slice [14].
+
+--- gold_id 110 ---
+text:   Cook spaghetti and drain.
+tokens: [0]Cook [1]spaghetti [2]and [3]drain [4].
+
+--- gold_id 78 ---
+text:   Add 7-Up and beat well.
+tokens: [0]Add [1]7-Up [2]and [3]beat [4]well [5].
+
+--- gold_id 123 ---
+text:   Mix oleo and butter.
+tokens: [0]Mix [1]oleo [2]and [3]butter [4].
+
+--- gold_id 33 ---
+text:   Bring soup to a gentle boil, stir as mixture thickens.
+tokens: [0]Bring [1]soup [2]to [3]a [4]gentle [5]boil [6], [7]stir [8]as [9]mixture [10]thickens [11].
+
+--- gold_id 99 ---
+text:   Pour into pie plate.
+tokens: [0]Pour [1]into [2]pie [3]plate [4].
+
+--- gold_id 88 ---
+text:   Combine chicken and cornstarch.
+tokens: [0]Combine [1]chicken [2]and [3]cornstarch [4].
+
+--- gold_id 136 ---
+text:   Add celery and green pepper.
+tokens: [0]Add [1]celery [2]and [3]green [4]pepper [5].
+
+--- gold_id 51 ---
+text:   Pour over top of cheese.
+tokens: [0]Pour [1]over [2]top [3]of [4]cheese [5].
+
+--- gold_id 34 ---
+text:   Make Ramen according to the directions on package.
+tokens: [0]Make [1]Ramen [2]according [3]to [4]the [5]directions [6]on [7]package [8].
+
+--- gold_id 84 ---
+text:   Bake 55 minutes at 300°.
+tokens: [0]Bake [1]55 [2]minutes [3]at [4]300 [5]° [6].
+
+--- gold_id 1 ---
+text:   Let stand in fridge for at least 1 week.
+tokens: [0]Let [1]stand [2]in [3]fridge [4]for [5]at [6]least [7]1 [8]week [9].
+
+--- gold_id 55 ---
+text:   6-8 servings.
+tokens: [0]6-8 [1]servings [2].
+
+--- gold_id 102 ---
+text:   Saute mushrooms, onions and jalapenos.
+tokens: [0]Saute [1]mushrooms [2], [3]onions [4]and [5]jalapenos [6].
+
+--- gold_id 115 ---
+text:   Bake as bag instructions indicate for the weight of the ham plus about 30 minutes.
+tokens: [0]Bake [1]as [2]bag [3]instructions [4]indicate [5]for [6]the [7]weight [8]of [9]the [10]ham [11]plus [12]about [13]30 [14]minutes [15].
+
+--- gold_id 122 ---
+text:   Dip in egg mixture.
+tokens: [0]Dip [1]in [2]egg [3]mixture [4].
+
+--- gold_id 56 ---
+text:   Have fingers greased.
+tokens: [0]Have [1]fingers [2]greased [3].
+
+--- gold_id 114 ---
+text:   Bake at 400° for 35 minutes.
+tokens: [0]Bake [1]at [2]400 [3]° [4]for [5]35 [6]minutes [7].
+
+--- gold_id 3 ---
+text:   Thaw, wash and remove giblets from hens.
+tokens: [0]Thaw [1], [2]wash [3]and [4]remove [5]giblets [6]from [7]hens [8].
+
+--- gold_id 45 ---
+text:   Add to flour mixture, stirring until dry ingredients are moistened.
+tokens: [0]Add [1]to [2]flour [3]mixture [4], [5]stirring [6]until [7]dry [8]ingredients [9]are [10]moistened [11].
+
+--- gold_id 30 ---
+text:   Salt and pepper chicken.
+tokens: [0]Salt [1]and [2]pepper [3]chicken [4].
+
+--- gold_id 118 ---
+text:   Pour over rhubarb.
+tokens: [0]Pour [1]over [2]rhubarb [3].
+
+--- gold_id 121 ---
+text:   Remove and drain on paper toweling; save pan drippings.
+tokens: [0]Remove [1]and [2]drain [3]on [4]paper [5]toweling [6]; [7]save [8]pan [9]drippings [10].
+
+--- gold_id 98 ---
+text:   Broil 3 inches from heat for about 5 minutes or until brown.
+tokens: [0]Broil [1]3 [2]inches [3]from [4]heat [5]for [6]about [7]5 [8]minutes [9]or [10]until [11]brown [12].
+
+--- gold_id 29 ---
+text:   Drop by spoonfuls onto ungreased cookie sheet.
+tokens: [0]Drop [1]by [2]spoonfuls [3]onto [4]ungreased [5]cookie [6]sheet [7].
+
+--- gold_id 117 ---
+text:   Form into rolls and roll tightly in Saran Wrap.
+tokens: [0]Form [1]into [2]rolls [3]and [4]roll [5]tightly [6]in [7]Saran [8]Wrap [9].
+
+--- gold_id 80 ---
+text:   Sprinkle half of coconut and pecans over caramel.
+tokens: [0]Sprinkle [1]half [2]of [3]coconut [4]and [5]pecans [6]over [7]caramel [8].
+
+--- gold_id 77 ---
+text:   Then uncovered for 30 minutes.
+tokens: [0]Then [1]uncovered [2]for [3]30 [4]minutes [5].

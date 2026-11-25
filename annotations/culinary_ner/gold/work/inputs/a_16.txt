@@ -1,0 +1,202 @@
+# Batch a_16: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 800 ---
+text:   Cook rivels 20 minutes in broth or until done.
+tokens: [0]Cook [1]rivels [2]20 [3]minutes [4]in [5]broth [6]or [7]until [8]done [9].
+
+--- gold_id 801 ---
+text:   Serve hot.
+tokens: [0]Serve [1]hot [2].
+
+--- gold_id 802 ---
+text:   Will be very thick.
+tokens: [0]Will [1]be [2]very [3]thick [4].
+
+--- gold_id 803 ---
+text:   Add cheese.
+tokens: [0]Add [1]cheese [2].
+
+--- gold_id 804 ---
+text:   Slice off top of pumpkin.
+tokens: [0]Slice [1]off [2]top [3]of [4]pumpkin [5].
+
+--- gold_id 805 ---
+text:   Add cornstarch in water.
+tokens: [0]Add [1]cornstarch [2]in [3]water [4].
+
+--- gold_id 806 ---
+text:   Add flour and hazelnuts.
+tokens: [0]Add [1]flour [2]and [3]hazelnuts [4].
+
+--- gold_id 807 ---
+text:   Turn and bake 1/2 hour more.
+tokens: [0]Turn [1]and [2]bake [3]1 [4]/ [5]2 [6]hour [7]more [8].
+
+--- gold_id 808 ---
+text:   In bowl, beat together eggs, milk, salt and pepper.
+tokens: [0]In [1]bowl [2], [3]beat [4]together [5]eggs [6], [7]milk [8], [9]salt [10]and [11]pepper [12].
+
+--- gold_id 809 ---
+text:   Stir in remaining ingredients, except powdered sugar; blend well.
+tokens: [0]Stir [1]in [2]remaining [3]ingredients [4], [5]except [6]powdered [7]sugar [8]; [9]blend [10]well [11].
+
+--- gold_id 810 ---
+text:   Drain and rinse with cold water.
+tokens: [0]Drain [1]and [2]rinse [3]with [4]cold [5]water [6].
+
+--- gold_id 811 ---
+text:   Stir in milk and cheese.
+tokens: [0]Stir [1]in [2]milk [3]and [4]cheese [5].
+
+--- gold_id 812 ---
+text:   Brown steak on both sides.
+tokens: [0]Brown [1]steak [2]on [3]both [4]sides [5].
+
+--- gold_id 813 ---
+text:   Serves approximately 50.
+tokens: [0]Serves [1]approximately [2]50 [3].
+
+--- gold_id 814 ---
+text:   Set aside to cool.
+tokens: [0]Set [1]aside [2]to [3]cool [4].
+
+--- gold_id 815 ---
+text:   Serves hot.
+tokens: [0]Serves [1]hot [2].
+
+--- gold_id 816 ---
+text:   Cool for 2 minutes.
+tokens: [0]Cool [1]for [2]2 [3]minutes [4].
+
+--- gold_id 817 ---
+text:   Makes 4 servings.
+tokens: [0]Makes [1]4 [2]servings [3].
+
+--- gold_id 818 ---
+text:   Bake for 20 to 25 minutes or until done.
+tokens: [0]Bake [1]for [2]20 [3]to [4]25 [5]minutes [6]or [7]until [8]done [9].
+
+--- gold_id 819 ---
+text:   Mix first 3 ingredients together.
+tokens: [0]Mix [1]first [2]3 [3]ingredients [4]together [5].
+
+--- gold_id 820 ---
+text:   Makes 6 servings.
+tokens: [0]Makes [1]6 [2]servings [3].
+
+--- gold_id 821 ---
+text:   Bake at 450° for 15 minutes.
+tokens: [0]Bake [1]at [2]450 [3]° [4]for [5]15 [6]minutes [7].
+
+--- gold_id 822 ---
+text:   Remove from heat and beat with mixer for a few minutes, beating in powdered sugar, shortening and vanilla.
+tokens: [0]Remove [1]from [2]heat [3]and [4]beat [5]with [6]mixer [7]for [8]a [9]few [10]minutes [11], [12]beating [13]in [14]powdered [15]sugar [16], [17]shortening [18]and [19]vanilla [20].
+
+--- gold_id 823 ---
+text:   Keeps a long time.
+tokens: [0]Keeps [1]a [2]long [3]time [4].
+
+--- gold_id 824 ---
+text:   Contains approximately 150 calories with 9 grams fat or freeze milk, omit fruit and add imitation flavoring (contains 80 calories with 0 grams fat).
+tokens: [0]Contains [1]approximately [2]150 [3]calories [4]with [5]9 [6]grams [7]fat [8]or [9]freeze [10]milk [11], [12]omit [13]fruit [14]and [15]add [16]imitation [17]flavoring [18]( [19]contains [20]80 [21]calories [22]with [23]0 [24]grams [25]fat [26]) [27].
+
+--- gold_id 825 ---
+text:   Let simmer for 5 to 10 minutes.
+tokens: [0]Let [1]simmer [2]for [3]5 [4]to [5]10 [6]minutes [7].
+
+--- gold_id 826 ---
+text:   Spread over beans.
+tokens: [0]Spread [1]over [2]beans [3].
+
+--- gold_id 827 ---
+text:   If berries pop too much, lower heat and cook until all berries are mashed.
+tokens: [0]If [1]berries [2]pop [3]too [4]much [5], [6]lower [7]heat [8]and [9]cook [10]until [11]all [12]berries [13]are [14]mashed [15].
+
+--- gold_id 828 ---
+text:   Add flour and beat until smooth.
+tokens: [0]Add [1]flour [2]and [3]beat [4]until [5]smooth [6].
+
+--- gold_id 829 ---
+text:   Stir in enough remaining flour to make dough easy to handle.
+tokens: [0]Stir [1]in [2]enough [3]remaining [4]flour [5]to [6]make [7]dough [8]easy [9]to [10]handle [11].
+
+--- gold_id 830 ---
+text:   In bowl mix remaining ingredients.
+tokens: [0]In [1]bowl [2]mix [3]remaining [4]ingredients [5].
+
+--- gold_id 831 ---
+text:   Beat well until creamy.
+tokens: [0]Beat [1]well [2]until [3]creamy [4].
+
+--- gold_id 832 ---
+text:   Mix potatoes, onions and bell pepper in a bowl.
+tokens: [0]Mix [1]potatoes [2], [3]onions [4]and [5]bell [6]pepper [7]in [8]a [9]bowl [10].
+
+--- gold_id 833 ---
+text:   Blend margarine, sugar and vanilla in mixing bowl.
+tokens: [0]Blend [1]margarine [2], [3]sugar [4]and [5]vanilla [6]in [7]mixing [8]bowl [9].
+
+--- gold_id 834 ---
+text:   Cook until vegetables are done.
+tokens: [0]Cook [1]until [2]vegetables [3]are [4]done [5].
+
+--- gold_id 835 ---
+text:   Let stand 20 minutes longer.
+tokens: [0]Let [1]stand [2]20 [3]minutes [4]longer [5].
+
+--- gold_id 836 ---
+text:   Pierce cake with large fork at 1/2 inch intervals.
+tokens: [0]Pierce [1]cake [2]with [3]large [4]fork [5]at [6]1 [7]/ [8]2 [9]inch [10]intervals [11].
+
+--- gold_id 837 ---
+text:   Pour over broccoli.
+tokens: [0]Pour [1]over [2]broccoli [3].
+
+--- gold_id 838 ---
+text:   Mix all ingredients together.
+tokens: [0]Mix [1]all [2]ingredients [3]together [4].
+
+--- gold_id 839 ---
+text:   Mix eggs and milk and spoon over chilies.
+tokens: [0]Mix [1]eggs [2]and [3]milk [4]and [5]spoon [6]over [7]chilies [8].
+
+--- gold_id 840 ---
+text:   Put bread crumbs on top.
+tokens: [0]Put [1]bread [2]crumbs [3]on [4]top [5].
+
+--- gold_id 841 ---
+text:   Beat in small bowl with rotary beater until stiff, but not dry the egg whites.
+tokens: [0]Beat [1]in [2]small [3]bowl [4]with [5]rotary [6]beater [7]until [8]stiff [9], [10]but [11]not [12]dry [13]the [14]egg [15]whites [16].
+
+--- gold_id 842 ---
+text:   Fold in apples, nuts and Cool Whip.
+tokens: [0]Fold [1]in [2]apples [3], [4]nuts [5]and [6]Cool [7]Whip [8].
+
+--- gold_id 843 ---
+text:   Cut with cookie cutters.
+tokens: [0]Cut [1]with [2]cookie [3]cutters [4].
+
+--- gold_id 844 ---
+text:   Marinate for 2 hours, then simmer until pork and chicken are tender.
+tokens: [0]Marinate [1]for [2]2 [3]hours [4], [5]then [6]simmer [7]until [8]pork [9]and [10]chicken [11]are [12]tender [13].
+
+--- gold_id 845 ---
+text:   Place margarine in a medium bowl.
+tokens: [0]Place [1]margarine [2]in [3]a [4]medium [5]bowl [6].
+
+--- gold_id 846 ---
+text:   Soften ice cream enough to mix together.
+tokens: [0]Soften [1]ice [2]cream [3]enough [4]to [5]mix [6]together [7].
+
+--- gold_id 847 ---
+text:   Preheat oven to 350°.
+tokens: [0]Preheat [1]oven [2]to [3]350 [4]° [5].
+
+--- gold_id 848 ---
+text:   Sift dry ingredients.
+tokens: [0]Sift [1]dry [2]ingredients [3].
+
+--- gold_id 849 ---
+text:   Pour into greased and floured tube pan and bake 1 hour in 350° oven.
+tokens: [0]Pour [1]into [2]greased [3]and [4]floured [5]tube [6]pan [7]and [8]bake [9]1 [10]hour [11]in [12]350 [13]° [14]oven [15].

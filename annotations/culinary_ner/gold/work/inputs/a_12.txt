@@ -1,0 +1,202 @@
+# Batch a_12: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 600 ---
+text:   Turn into container.
+tokens: [0]Turn [1]into [2]container [3].
+
+--- gold_id 601 ---
+text:   1 1/4 to 1 1/2 pounds (2 whole) pork tenderloin.
+tokens: [0]1 [1]1 [2]/ [3]4 [4]to [5]1 [6]1 [7]/ [8]2 [9]pounds [10]( [11]2 [12]whole [13]) [14]pork [15]tenderloin [16].
+
+--- gold_id 602 ---
+text:   Cook rice according to package directions, but substituting salsa for half of the water.
+tokens: [0]Cook [1]rice [2]according [3]to [4]package [5]directions [6], [7]but [8]substituting [9]salsa [10]for [11]half [12]of [13]the [14]water [15].
+
+--- gold_id 603 ---
+text:   Stir tomatoes, broth, wine, and bay leaves into slow cooker.
+tokens: [0]Stir [1]tomatoes [2], [3]broth [4], [5]wine [6], [7]and [8]bay [9]leaves [10]into [11]slow [12]cooker [13].
+
+--- gold_id 604 ---
+text:   In a shallow bowl, combine sour cream, lemon juice, worcestershire sauce, paprika, celery salt and pepper.
+tokens: [0]In [1]a [2]shallow [3]bowl [4], [5]combine [6]sour [7]cream [8], [9]lemon [10]juice [11], [12]worcestershire [13]sauce [14], [15]paprika [16], [17]celery [18]salt [19]and [20]pepper [21].
+
+--- gold_id 605 ---
+text:   Cook until a knife easily pierces a potato, about 20 minutes.
+tokens: [0]Cook [1]until [2]a [3]knife [4]easily [5]pierces [6]a [7]potato [8], [9]about [10]20 [11]minutes [12].
+
+--- gold_id 606 ---
+text:   Combine butter and garlic salt in shallow dish.
+tokens: [0]Combine [1]butter [2]and [3]garlic [4]salt [5]in [6]shallow [7]dish [8].
+
+--- gold_id 607 ---
+text:   Add mushrooms and cook over medium heat, stirring or shaking pan until mushrooms are lightly browned and liquid has evaporated.
+tokens: [0]Add [1]mushrooms [2]and [3]cook [4]over [5]medium [6]heat [7], [8]stirring [9]or [10]shaking [11]pan [12]until [13]mushrooms [14]are [15]lightly [16]browned [17]and [18]liquid [19]has [20]evaporated [21].
+
+--- gold_id 608 ---
+text:   Fill each cup with one layer of semi-sweet chocolate chips, about 2 tablespoons.
+tokens: [0]Fill [1]each [2]cup [3]with [4]one [5]layer [6]of [7]semi-sweet [8]chocolate [9]chips [10], [11]about [12]2 [13]tablespoons [14].
+
+--- gold_id 609 ---
+text:   Scrub beets, pare and cut into quarters.
+tokens: [0]Scrub [1]beets [2], [3]pare [4]and [5]cut [6]into [7]quarters [8].
+
+--- gold_id 610 ---
+text:   First, add the garlic, peppers and onions and cook, stirring often, until the peppers and onions are softened, 6 to 7 minutes.
+tokens: [0]First [1], [2]add [3]the [4]garlic [5], [6]peppers [7]and [8]onions [9]and [10]cook [11], [12]stirring [13]often [14], [15]until [16]the [17]peppers [18]and [19]onions [20]are [21]softened [22], [23]6 [24]to [25]7 [26]minutes [27].
+
+--- gold_id 611 ---
+text:   Remove to a rack to cold for 10 min.
+tokens: [0]Remove [1]to [2]a [3]rack [4]to [5]cold [6]for [7]10 [8]min [9].
+
+--- gold_id 612 ---
+text:   Add beef stock to pot.
+tokens: [0]Add [1]beef [2]stock [3]to [4]pot [5].
+
+--- gold_id 613 ---
+text:   Toss in green pepper and garlic and saute for 34 minutes, or until tender.
+tokens: [0]Toss [1]in [2]green [3]pepper [4]and [5]garlic [6]and [7]saute [8]for [9]34 [10]minutes [11], [12]or [13]until [14]tender [15].
+
+--- gold_id 614 ---
+text:   Add in the fish, and stir it around to get coated in the spice mixture, then add the stock.
+tokens: [0]Add [1]in [2]the [3]fish [4], [5]and [6]stir [7]it [8]around [9]to [10]get [11]coated [12]in [13]the [14]spice [15]mixture [16], [17]then [18]add [19]the [20]stock [21].
+
+--- gold_id 615 ---
+text:   Stir in almonds.
+tokens: [0]Stir [1]in [2]almonds [3].
+
+--- gold_id 616 ---
+text:   In a large mixing bowl, stir together all ingredients except buns.
+tokens: [0]In [1]a [2]large [3]mixing [4]bowl [5], [6]stir [7]together [8]all [9]ingredients [10]except [11]buns [12].
+
+--- gold_id 617 ---
+text:   You can also wait for the chocolate to cool a little, pipe it, and then refrigerate as normal.
+tokens: [0]You [1]can [2]also [3]wait [4]for [5]the [6]chocolate [7]to [8]cool [9]a [10]little [11], [12]pipe [13]it [14], [15]and [16]then [17]refrigerate [18]as [19]normal [20].
+
+--- gold_id 618 ---
+text:   With an electric mixer, beat the egg whites with remaining 1 tablespoon sugar in a medium bowl until they are frothy without forming peaks.
+tokens: [0]With [1]an [2]electric [3]mixer [4], [5]beat [6]the [7]egg [8]whites [9]with [10]remaining [11]1 [12]tablespoon [13]sugar [14]in [15]a [16]medium [17]bowl [18]until [19]they [20]are [21]frothy [22]without [23]forming [24]peaks [25].
+
+--- gold_id 619 ---
+text:   Let stand one hour.
+tokens: [0]Let [1]stand [2]one [3]hour [4].
+
+--- gold_id 620 ---
+text:   once biscuits are done, remove from oven and immediately brush tops of biscuits with garlic butter mixture, repeating until it's gone.
+tokens: [0]once [1]biscuits [2]are [3]done [4], [5]remove [6]from [7]oven [8]and [9]immediately [10]brush [11]tops [12]of [13]biscuits [14]with [15]garlic [16]butter [17]mixture [18], [19]repeating [20]until [21]it's [22]gone [23].
+
+--- gold_id 621 ---
+text:   Sprinkle the crushed Ritz crackers on top.
+tokens: [0]Sprinkle [1]the [2]crushed [3]Ritz [4]crackers [5]on [6]top [7].
+
+--- gold_id 622 ---
+text:   Bring reserved marinade to a boil in a saucepan and boil until it reduces to about 1 cup, about 2 minutes.
+tokens: [0]Bring [1]reserved [2]marinade [3]to [4]a [5]boil [6]in [7]a [8]saucepan [9]and [10]boil [11]until [12]it [13]reduces [14]to [15]about [16]1 [17]cup [18], [19]about [20]2 [21]minutes [22].
+
+--- gold_id 623 ---
+text:   Season the new potato with salt and pepper.
+tokens: [0]Season [1]the [2]new [3]potato [4]with [5]salt [6]and [7]pepper [8].
+
+--- gold_id 624 ---
+text:   Add the tomato, epazote, marjoram, basil, and the prepared green, poblano, jalapeno, and serrano chiles, stirring to mix all the ingredients well.
+tokens: [0]Add [1]the [2]tomato [3], [4]epazote [5], [6]marjoram [7], [8]basil [9], [10]and [11]the [12]prepared [13]green [14], [15]poblano [16], [17]jalapeno [18], [19]and [20]serrano [21]chiles [22], [23]stirring [24]to [25]mix [26]all [27]the [28]ingredients [29]well [30].
+
+--- gold_id 625 ---
+text:   Bake 1 hour or until done (160 degrees F).
+tokens: [0]Bake [1]1 [2]hour [3]or [4]until [5]done [6]( [7]160 [8]degrees [9]F [10]) [11].
+
+--- gold_id 626 ---
+text:   Bake at 375F for 10-15 minutes, or freeze on the baking sheet and remove to a bag once frozen.
+tokens: [0]Bake [1]at [2]375F [3]for [4]10-15 [5]minutes [6], [7]or [8]freeze [9]on [10]the [11]baking [12]sheet [13]and [14]remove [15]to [16]a [17]bag [18]once [19]frozen [20].
+
+--- gold_id 627 ---
+text:   Beat 3 pkg.
+tokens: [0]Beat [1]3 [2]pkg [3].
+
+--- gold_id 628 ---
+text:   Beat butter at medium speed with an electric mixer, about 2 minutes.
+tokens: [0]Beat [1]butter [2]at [3]medium [4]speed [5]with [6]an [7]electric [8]mixer [9], [10]about [11]2 [12]minutes [13].
+
+--- gold_id 629 ---
+text:   Combine chicken, pico de gallo and corn; spoon over cream cheese.
+tokens: [0]Combine [1]chicken [2], [3]pico [4]de [5]gallo [6]and [7]corn [8]; [9]spoon [10]over [11]cream [12]cheese [13].
+
+--- gold_id 630 ---
+text:   Lightly rub olive oil on zucchini set on a cookie sheet pan or a large casserole dish with a cover.
+tokens: [0]Lightly [1]rub [2]olive [3]oil [4]on [5]zucchini [6]set [7]on [8]a [9]cookie [10]sheet [11]pan [12]or [13]a [14]large [15]casserole [16]dish [17]with [18]a [19]cover [20].
+
+--- gold_id 631 ---
+text:   Transfer to bowl.
+tokens: [0]Transfer [1]to [2]bowl [3].
+
+--- gold_id 632 ---
+text:   Heat orange juice in a saucepan with zest.
+tokens: [0]Heat [1]orange [2]juice [3]in [4]a [5]saucepan [6]with [7]zest [8].
+
+--- gold_id 633 ---
+text:   Make a separate round ball of rice and put it on top.
+tokens: [0]Make [1]a [2]separate [3]round [4]ball [5]of [6]rice [7]and [8]put [9]it [10]on [11]top [12].
+
+--- gold_id 634 ---
+text:   Add salt and pepper to taste, garnish with lemon and serve immediately.
+tokens: [0]Add [1]salt [2]and [3]pepper [4]to [5]taste [6], [7]garnish [8]with [9]lemon [10]and [11]serve [12]immediately [13].
+
+--- gold_id 635 ---
+text:   Seperate dough into 12 buscuits, then roll each to about 1/4-inch thickness.
+tokens: [0]Seperate [1]dough [2]into [3]12 [4]buscuits [5], [6]then [7]roll [8]each [9]to [10]about [11]1 [12]/ [13]4-inch [14]thickness [15].
+
+--- gold_id 636 ---
+text:   Mix thoroughly; then, beat in a mixer or a food processor until smooth and springy, about 5 minutes.
+tokens: [0]Mix [1]thoroughly [2]; [3]then [4], [5]beat [6]in [7]a [8]mixer [9]or [10]a [11]food [12]processor [13]until [14]smooth [15]and [16]springy [17], [18]about [19]5 [20]minutes [21].
+
+--- gold_id 637 ---
+text:   Add the melted butter and the flour.
+tokens: [0]Add [1]the [2]melted [3]butter [4]and [5]the [6]flour [7].
+
+--- gold_id 638 ---
+text:   SALAD: Wash and dry one handful (about 1 cup) spinach for each portion and toss with enough dressing to coat each leaf, don't over-dress the salad.
+tokens: [0]SALAD [1]: [2]Wash [3]and [4]dry [5]one [6]handful [7]( [8]about [9]1 [10]cup [11]) [12]spinach [13]for [14]each [15]portion [16]and [17]toss [18]with [19]enough [20]dressing [21]to [22]coat [23]each [24]leaf [25], [26]don't [27]over-dress [28]the [29]salad [30].
+
+--- gold_id 639 ---
+text:   Serve immediately.
+tokens: [0]Serve [1]immediately [2].
+
+--- gold_id 640 ---
+text:   Whisk together oil, lime juice and garlic to make a dressing.
+tokens: [0]Whisk [1]together [2]oil [3], [4]lime [5]juice [6]and [7]garlic [8]to [9]make [10]a [11]dressing [12].
+
+--- gold_id 641 ---
+text:   Drain on paper towels, keep warm.
+tokens: [0]Drain [1]on [2]paper [3]towels [4], [5]keep [6]warm [7].
+
+--- gold_id 642 ---
+text:   Let stand, covered, for 5 minutes, then fluff the rice, cover and let stand until ready to use.
+tokens: [0]Let [1]stand [2], [3]covered [4], [5]for [6]5 [7]minutes [8], [9]then [10]fluff [11]the [12]rice [13], [14]cover [15]and [16]let [17]stand [18]until [19]ready [20]to [21]use [22].
+
+--- gold_id 643 ---
+text:   Place it in the refrigerator to chill.
+tokens: [0]Place [1]it [2]in [3]the [4]refrigerator [5]to [6]chill [7].
+
+--- gold_id 644 ---
+text:   Bring large pot of lightly salted water to a boil over medium-high heat.
+tokens: [0]Bring [1]large [2]pot [3]of [4]lightly [5]salted [6]water [7]to [8]a [9]boil [10]over [11]medium-high [12]heat [13].
+
+--- gold_id 645 ---
+text:   Store leftovers in refrigerator.
+tokens: [0]Store [1]leftovers [2]in [3]refrigerator [4].
+
+--- gold_id 646 ---
+text:   Add shrimp until cooked
+tokens: [0]Add [1]shrimp [2]until [3]cooked
+
+--- gold_id 647 ---
+text:   Cool to room temperature, skim off and discard any film on top.
+tokens: [0]Cool [1]to [2]room [3]temperature [4], [5]skim [6]off [7]and [8]discard [9]any [10]film [11]on [12]top [13].
+
+--- gold_id 648 ---
+text:   Cover mushrooms with cheese slices and top with remaining mushrooms.
+tokens: [0]Cover [1]mushrooms [2]with [3]cheese [4]slices [5]and [6]top [7]with [8]remaining [9]mushrooms [10].
+
+--- gold_id 649 ---
+text:   Preheat oven to 350F.
+tokens: [0]Preheat [1]oven [2]to [3]350F [4].

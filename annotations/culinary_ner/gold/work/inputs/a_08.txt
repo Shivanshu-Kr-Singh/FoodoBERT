@@ -1,0 +1,202 @@
+# Batch a_08: 50 sentences. Labels: INGREDIENT, PROCESS, STATE, UTENSIL, CUISINE.
+# Output: one JSON line per gold_id: {"gold_id": N, "spans": [[start, end, "LABEL", "surface"], ...]} (inclusive token indices).
+
+--- gold_id 400 ---
+text:   Add eggs, 1 at a time, mixing on low speed after each just until blended.
+tokens: [0]Add [1]eggs [2], [3]1 [4]at [5]a [6]time [7], [8]mixing [9]on [10]low [11]speed [12]after [13]each [14]just [15]until [16]blended [17].
+
+--- gold_id 401 ---
+text:   Herb bread: Add 2 tbsp dried herbs (thyme, rosemary, etc), sprinkle fresh herbs into pan just before rising
+tokens: [0]Herb [1]bread [2]: [3]Add [4]2 [5]tbsp [6]dried [7]herbs [8]( [9]thyme [10], [11]rosemary [12], [13]etc [14]) [15], [16]sprinkle [17]fresh [18]herbs [19]into [20]pan [21]just [22]before [23]rising
+
+--- gold_id 402 ---
+text:   Let rest 10 minutes.
+tokens: [0]Let [1]rest [2]10 [3]minutes [4].
+
+--- gold_id 403 ---
+text:   IN EACH BAG- Place 4 pieces boneless, skinless chicken breasts (or chicken thighs), 1/2 of a red pepper, chopped, 1/2 cup honey, 1/2 cup soy sauce, 1/4 cup water, 2 t ground ginger, 2 t minced garlic in a gallon bag.
+tokens: [0]IN [1]EACH [2]BAG- [3]Place [4]4 [5]pieces [6]boneless [7], [8]skinless [9]chicken [10]breasts [11]( [12]or [13]chicken [14]thighs [15]) [16], [17]1 [18]/ [19]2 [20]of [21]a [22]red [23]pepper [24], [25]chopped [26], [27]1 [28]/ [29]2 [30]cup [31]honey [32], [33]1 [34]/ [35]2 [36]cup [37]soy [38]sauce [39], [40]1 [41]/ [42]4 [43]cup [44]water [45], [46]2 [47]t [48]ground [49]ginger [50], [51]2 [52]t [53]minced [54]garlic [55]in [56]a [57]gallon [58]bag [59].
+
+--- gold_id 404 ---
+text:   Transfer to wire rack; let cool for 5 minutes.
+tokens: [0]Transfer [1]to [2]wire [3]rack [4]; [5]let [6]cool [7]for [8]5 [9]minutes [10].
+
+--- gold_id 405 ---
+text:   Bake in oven at 325 for 30-40 minutes stirring occasionally
+tokens: [0]Bake [1]in [2]oven [3]at [4]325 [5]for [6]30-40 [7]minutes [8]stirring [9]occasionally
+
+--- gold_id 406 ---
+text:   Repeat for each steak roll.
+tokens: [0]Repeat [1]for [2]each [3]steak [4]roll [5].
+
+--- gold_id 407 ---
+text:   Set aside.
+tokens: [0]Set [1]aside [2].
+
+--- gold_id 408 ---
+text:   Preheat oven to 350 degrees.
+tokens: [0]Preheat [1]oven [2]to [3]350 [4]degrees [5].
+
+--- gold_id 409 ---
+text:   Add the carrots to the pan and cook until tender, 4-5 minutes. (You may need to add another touch of oil.) Return the meat to the skillet along with the peas and green onions and cook just until heated through.
+tokens: [0]Add [1]the [2]carrots [3]to [4]the [5]pan [6]and [7]cook [8]until [9]tender [10], [11]4-5 [12]minutes [13]. [14]( [15]You [16]may [17]need [18]to [19]add [20]another [21]touch [22]of [23]oil [24]. [25]) [26]Return [27]the [28]meat [29]to [30]the [31]skillet [32]along [33]with [34]the [35]peas [36]and [37]green [38]onions [39]and [40]cook [41]just [42]until [43]heated [44]through [45].
+
+--- gold_id 410 ---
+text:   Makes about 4 dozen.
+tokens: [0]Makes [1]about [2]4 [3]dozen [4].
+
+--- gold_id 411 ---
+text:   For the Noisettes Caramelisees: Heat the oven to 160°C (320 degrees F.) Spread the nuts out on a pan and bake for 16 minutes.
+tokens: [0]For [1]the [2]Noisettes [3]Caramelisees [4]: [5]Heat [6]the [7]oven [8]to [9]160 [10]° [11]C [12]( [13]320 [14]degrees [15]F [16]. [17]) [18]Spread [19]the [20]nuts [21]out [22]on [23]a [24]pan [25]and [26]bake [27]for [28]16 [29]minutes [30].
+
+--- gold_id 412 ---
+text:   Add more as needed.
+tokens: [0]Add [1]more [2]as [3]needed [4].
+
+--- gold_id 413 ---
+text:   Add black pepper tincture, gin, simple syrup and ice.
+tokens: [0]Add [1]black [2]pepper [3]tincture [4], [5]gin [6], [7]simple [8]syrup [9]and [10]ice [11].
+
+--- gold_id 414 ---
+text:   Add 2 Tbs. of the lilac simple syrup.
+tokens: [0]Add [1]2 [2]Tbs [3]. [4]of [5]the [6]lilac [7]simple [8]syrup [9].
+
+--- gold_id 415 ---
+text:   Transfer to a bowl and serve at room temperature with pita bread, or baguette.
+tokens: [0]Transfer [1]to [2]a [3]bowl [4]and [5]serve [6]at [7]room [8]temperature [9]with [10]pita [11]bread [12], [13]or [14]baguette [15].
+
+--- gold_id 416 ---
+text:   Sprinkle with salt and pepper.
+tokens: [0]Sprinkle [1]with [2]salt [3]and [4]pepper [5].
+
+--- gold_id 417 ---
+text:   Bring to a simmer, reduce heat to low.
+tokens: [0]Bring [1]to [2]a [3]simmer [4], [5]reduce [6]heat [7]to [8]low [9].
+
+--- gold_id 418 ---
+text:   They're pretty fragile and can break easily.
+tokens: [0]They're [1]pretty [2]fragile [3]and [4]can [5]break [6]easily [7].
+
+--- gold_id 419 ---
+text:   Working with one half of dough at a time, roll each into a circle about 1/8 inch thick by 16 inches diameter.
+tokens: [0]Working [1]with [2]one [3]half [4]of [5]dough [6]at [7]a [8]time [9], [10]roll [11]each [12]into [13]a [14]circle [15]about [16]1 [17]/ [18]8 [19]inch [20]thick [21]by [22]16 [23]inches [24]diameter [25].
+
+--- gold_id 420 ---
+text:   Meanwhile, stir together the yogurt sauce (see notes), warm up some bread, cut the lemons, etc. When chicken has rested, transfer it to a platter to cut or cut directly on the sheet pan, taking care not to ruin your pan.
+tokens: [0]Meanwhile [1], [2]stir [3]together [4]the [5]yogurt [6]sauce [7]( [8]see [9]notes [10]) [11], [12]warm [13]up [14]some [15]bread [16], [17]cut [18]the [19]lemons [20], [21]etc [22]. [23]When [24]chicken [25]has [26]rested [27], [28]transfer [29]it [30]to [31]a [32]platter [33]to [34]cut [35]or [36]cut [37]directly [38]on [39]the [40]sheet [41]pan [42], [43]taking [44]care [45]not [46]to [47]ruin [48]your [49]pan [50].
+
+--- gold_id 421 ---
+text:   Scrape down the sides of bowl.
+tokens: [0]Scrape [1]down [2]the [3]sides [4]of [5]bowl [6].
+
+--- gold_id 422 ---
+text:   To serve: Add a few cubes of ice to a large wine glass.
+tokens: [0]To [1]serve [2]: [3]Add [4]a [5]few [6]cubes [7]of [8]ice [9]to [10]a [11]large [12]wine [13]glass [14].
+
+--- gold_id 423 ---
+text:   Cut away the segments of fruit from the membranes that connect them.
+tokens: [0]Cut [1]away [2]the [3]segments [4]of [5]fruit [6]from [7]the [8]membranes [9]that [10]connect [11]them [12].
+
+--- gold_id 424 ---
+text:   Meanwhile put chestnuts in a saucepan, cover with water and boil for 20 minutes.
+tokens: [0]Meanwhile [1]put [2]chestnuts [3]in [4]a [5]saucepan [6], [7]cover [8]with [9]water [10]and [11]boil [12]for [13]20 [14]minutes [15].
+
+--- gold_id 425 ---
+text:   The fish will continue to cook after it leaves the pan.
+tokens: [0]The [1]fish [2]will [3]continue [4]to [5]cook [6]after [7]it [8]leaves [9]the [10]pan [11].
+
+--- gold_id 426 ---
+text:   Add in the greens and stir until wilted, about 5 minutes or so.
+tokens: [0]Add [1]in [2]the [3]greens [4]and [5]stir [6]until [7]wilted [8], [9]about [10]5 [11]minutes [12]or [13]so [14].
+
+--- gold_id 427 ---
+text:   Bake @ 325* for 20-25 min. or until lightly browned.
+tokens: [0]Bake [1]@ [2]325 [3]* [4]for [5]20-25 [6]min [7]. [8]or [9]until [10]lightly [11]browned [12].
+
+--- gold_id 428 ---
+text:   Add salt and pepper to taste.
+tokens: [0]Add [1]salt [2]and [3]pepper [4]to [5]taste [6].
+
+--- gold_id 429 ---
+text:   Then pour the chocolate custard through the strainer and stir it into the cream.
+tokens: [0]Then [1]pour [2]the [3]chocolate [4]custard [5]through [6]the [7]strainer [8]and [9]stir [10]it [11]into [12]the [13]cream [14].
+
+--- gold_id 430 ---
+text:   The next day: preheat oven to 450 degrees.
+tokens: [0]The [1]next [2]day [3]: [4]preheat [5]oven [6]to [7]450 [8]degrees [9].
+
+--- gold_id 431 ---
+text:   But please, DO NOT rely on them completely.
+tokens: [0]But [1]please [2], [3]DO [4]NOT [5]rely [6]on [7]them [8]completely [9].
+
+--- gold_id 432 ---
+text:   On top of the salad put the burger and top it with cottage cheese and watercress leaves.
+tokens: [0]On [1]top [2]of [3]the [4]salad [5]put [6]the [7]burger [8]and [9]top [10]it [11]with [12]cottage [13]cheese [14]and [15]watercress [16]leaves [17].
+
+--- gold_id 433 ---
+text:   If the cake doesn't come out cleanly, repeat the process.
+tokens: [0]If [1]the [2]cake [3]doesn't [4]come [5]out [6]cleanly [7], [8]repeat [9]the [10]process [11].
+
+--- gold_id 434 ---
+text:   Next throw in the garlic, stirring around to prevent garlic from browning.
+tokens: [0]Next [1]throw [2]in [3]the [4]garlic [5], [6]stirring [7]around [8]to [9]prevent [10]garlic [11]from [12]browning [13].
+
+--- gold_id 435 ---
+text:   Peel aubergine lengthwise leaving 1 cm skin in between gaps.
+tokens: [0]Peel [1]aubergine [2]lengthwise [3]leaving [4]1 [5]cm [6]skin [7]in [8]between [9]gaps [10].
+
+--- gold_id 436 ---
+text:   Typically, you do not need to rinse them: any remaining salt helps flavor the salad.
+tokens: [0]Typically [1], [2]you [3]do [4]not [5]need [6]to [7]rinse [8]them [9]: [10]any [11]remaining [12]salt [13]helps [14]flavor [15]the [16]salad [17].
+
+--- gold_id 437 ---
+text:   Heat a pan at medium high, and cook patties for 4 minutes on each side.
+tokens: [0]Heat [1]a [2]pan [3]at [4]medium [5]high [6], [7]and [8]cook [9]patties [10]for [11]4 [12]minutes [13]on [14]each [15]side [16].
+
+--- gold_id 438 ---
+text:   Taste and season with salt and pepper.
+tokens: [0]Taste [1]and [2]season [3]with [4]salt [5]and [6]pepper [7].
+
+--- gold_id 439 ---
+text:   Bring to a boil and pour this mixture over the ramps.
+tokens: [0]Bring [1]to [2]a [3]boil [4]and [5]pour [6]this [7]mixture [8]over [9]the [10]ramps [11].
+
+--- gold_id 440 ---
+text:   Remove the pan and add another circle of balls inside the circle that you just made.
+tokens: [0]Remove [1]the [2]pan [3]and [4]add [5]another [6]circle [7]of [8]balls [9]inside [10]the [11]circle [12]that [13]you [14]just [15]made [16].
+
+--- gold_id 441 ---
+text:   Add the milk and the espresso powder and shake like crazy for at least 30 seconds.
+tokens: [0]Add [1]the [2]milk [3]and [4]the [5]espresso [6]powder [7]and [8]shake [9]like [10]crazy [11]for [12]at [13]least [14]30 [15]seconds [16].
+
+--- gold_id 442 ---
+text:   Add the sausage and cook, turning, until browned, about 10 minutes.
+tokens: [0]Add [1]the [2]sausage [3]and [4]cook [5], [6]turning [7], [8]until [9]browned [10], [11]about [12]10 [13]minutes [14].
+
+--- gold_id 443 ---
+text:   Drape the cucumber over the liverwurst.
+tokens: [0]Drape [1]the [2]cucumber [3]over [4]the [5]liverwurst [6].
+
+--- gold_id 444 ---
+text:   Melt butter in a large skillet over medium-high heat.
+tokens: [0]Melt [1]butter [2]in [3]a [4]large [5]skillet [6]over [7]medium-high [8]heat [9].
+
+--- gold_id 445 ---
+text:   MyRecipes is working with
+tokens: [0]MyRecipes [1]is [2]working [3]with
+
+--- gold_id 446 ---
+text:   Drain pasta and beans; rinse with cold water until cool.
+tokens: [0]Drain [1]pasta [2]and [3]beans [4]; [5]rinse [6]with [7]cold [8]water [9]until [10]cool [11].
+
+--- gold_id 447 ---
+text:   Remove from heat.
+tokens: [0]Remove [1]from [2]heat [3].
+
+--- gold_id 448 ---
+text:   Roll dough to a 1/4-inch thickness.
+tokens: [0]Roll [1]dough [2]to [3]a [4]1 [5]/ [6]4-inch [7]thickness [8].
+
+--- gold_id 449 ---
+text:   If using a charcoal grill, light 50 to 60 briquets and let burn until just covered with ash, 20 to 30 minutes.
+tokens: [0]If [1]using [2]a [3]charcoal [4]grill [5], [6]light [7]50 [8]to [9]60 [10]briquets [11]and [12]let [13]burn [14]until [15]just [16]covered [17]with [18]ash [19], [20]20 [21]to [22]30 [23]minutes [24].
