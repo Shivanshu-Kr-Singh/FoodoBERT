@@ -1,0 +1,58 @@
+name: CI
+
+# Week 7 (Training Infrastructure, Baselines, and CI): run the test suite and
+# the lint check on every push / PR, so regressions are caught automatically
+# rather than relying on manual runs. Heavy GPU-only dependencies (torch,
+# datasets, accelerate) are deliberately NOT installed here — CI validates the
+# non-GPU parts of the pipeline (config loading, data utilities, labeling,
+# vocab, ontology helpers, etc.), matching what actually runs on the Mac.
+#
+# Week 11: the ontology gate runs HermiT (Java is preinstalled on ubuntu runners).
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+
+jobs:
+  test-and-lint:
+    name: pytest + ruff
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Set up Java (HermiT reasoner)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install CI dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # Light, CPU-only set shared with the README quick start. torch is
+          # not installed; tests that need it skip via pytest.importorskip.
+          pip install -r requirements-ci.txt
+      - name: Lint (ruff)
+        run: |
+          ruff check . --output-format=github
+
+      - name: Run test suite
+        env:
+          HF_HUB_OFFLINE: "0"   # CI runners have network; tokenizer downloads on first use
+        run: |
+          python -m pytest -q --tb=short
+
+      # ── Week 11: ontology gate ────────────────────────────────────────────
+      - name: Ontology gate (HermiT consistency, dietary classification, SHACL shapes parse)
+        run: |
+          python -m src.kg.reasoning
+          python -c "from rdflib import Graph; g=Graph().parse('ontology/shapes.ttl'); print(len(g),'shape triples')"
