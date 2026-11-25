@@ -1,0 +1,12 @@
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+*.out
+*.dvi
+*.xdv
+*.synctex.gz
+main.pdf

@@ -1,0 +1,99 @@
+\chapter{Approach and Work Done}\label{chapter:approach}
+The work followed a 14-week plan. Weeks 1 to 6 prepared data and labels (Chapter~\ref{chapter:data}), Week 7 built the training infrastructure, and Week 8 trained FoodoBERT-v1. Weeks 9 and 10 compared models and tried improvements, Weeks 11 and 12 built the ontology and knowledge graph, Week 13 joined the tracks, and Week 14 ran the final evaluation. Results are in Chapter~\ref{chapter:results}. This chapter describes the methods and what was built.
+
+\section{FoodoBERT-v1: domain-adaptive pretraining}\label{sec:dapt}
+FoodoBERT-v1 is \texttt{bert-base-uncased} \cite{devlin2019bert} with continued masked-language-model pretraining on the structured Recipe2M+ corpus, which is domain-adaptive pretraining in the sense of Gururangan et al.\ \cite{gururangan2020dont}. The four structural markers (Chapter~\ref{chapter:data}) are added to the tokenizer and the embedding matrix is resized. Masking is whole-word and dynamic with a masking probability of 15\%. Every selected word is replaced by \texttt{[MASK]}, with no 80/10/10 split, because of how the masking collator behaves in Transformers 5.x. Sequences are padded to 512 tokens. Table~\ref{tab:pretrain} lists the setup.
+
+\begin{table}[tbp]
+\centering
+\small
+\begin{tabular}{ll}
+\hline
+Item & Value \\
+\hline
+Base model & \texttt{bert-base-uncased} \\
+Training / validation documents & 1,782,865 / 222,728 \\
+Objective & MLM, 15\%, whole-word, dynamic, 100\% \texttt{[MASK]} \\
+Learning rate, schedule & 5e-5, linear, warmup 11,143 steps (10\%) \\
+Epochs, steps & 2, 111,430 \\
+Effective batch size & 32 (8 per device $\times$ 4 accumulation) \\
+Hardware, time & RTX PRO 5000 (shared), 11 h 08 min \\
+\hline
+Final validation loss & 0.7897 \\
+Perplexity & 2.203 \\
+Masked-token accuracy & 80.25\% \\
+\hline
+\end{tabular}
+\caption[Pretraining configuration]{FoodoBERT-v1 pretraining configuration and final validation metrics.}
+\label{tab:pretrain}
+\end{table}
+
+Validation loss fell from 2.287 at the first of 55 evaluation points to 0.7897 at the end of epoch 2, with no sign of overfitting (Figure~\ref{fig:loss}). The training-loss curve ends near 3.5, which is not comparable with the validation loss, and no source explains the difference, so only the validation values are read quantitatively.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/fig_loss_curve.png}
+\caption[FoodoBERT-v1 pretraining loss curve]{Training loss (left) and validation loss with masked-token accuracy (right) over the 111,430 steps of FoodoBERT-v1 pretraining.}
+\label{fig:loss}
+\end{figure}
+
+\section{Evaluation protocol and baselines}\label{sec:protocol}
+FoodoBERT-v1 is compared with three encoders. Stock \texttt{bert-base-uncased} is the control. CookBERT \cite{strobel2022cookbert} is a Recipe2M+ model from a Bachelor thesis, and we use the released checkpoint. The third baseline is the RecipeBERT checkpoint \texttt{alexdseo/RecipeBERT} on the Hugging Face hub, which belongs to Seo et al.\ \cite{seo2023recipebert}. It is a BERT-base model continued on Recipe1M+ with an MLM objective. The other two models called RecipeBERT (Chapter~\ref{chapter:background}) are not evaluated.
+
+\textbf{The four models were not trained under identical conditions.} FoodoBERT-v1 uses Recipe2M+ train documents with four structural markers, whole-word MLM with 100\% \texttt{[MASK]}, length 512 and 111,430 steps of batch 32. CookBERT uses Recipe2M+ instructions (95\% of rows), token MLM with 80/10/10 masking, 1,229 added words, length 256 and 198,711 steps of batch 32. The Seo et al.\ model uses 90\% of Recipe1M+ with 39,858 steps of batch 64 to 128. Only fine-tuning and evaluation are held equal. A controlled re-pretraining of all models under one recipe is future work and was not done. The project's own estimate is that CookBERT's training text covers 95.6\% of the retrieval-probe sample and RecipeBERT's at most 27.3\%.
+
+Fine-tuning and probing follow one fixed protocol. \textbf{NER}: each model fine-tunes on the same 100,000 silver sentences (3 epochs, 3 seeds) and is scored on the 1,000 gold sentences by strict-span micro F1. \textbf{Few-shot NER}: training on 100, 300 or 800 gold sentences with 5-fold cross-validation grouped by recipe (seeds 42 and 43). \textbf{Cuisine}: fine-tuning on a 100,000-recipe stratified sample with weak keyword labels (3 seeds), scored on 1,000 recipes. \textbf{Retrieval}: a frozen encoder (not trained further), with mean pooling (averaging word vectors into one text vector) and cosine similarity, ranks 2,000 test recipes in three directions (title to instructions, ingredients to instructions, title to ingredients), scored by MRR (mean reciprocal rank of the true match) and R@k (share of queries whose true match is in the top k). \textbf{Probes, MLM and FoodBase}: probes (a logistic classifier on frozen embeddings) for step order, ingredient grounding and replaced-ingredient detection, MLM loss on 2,000 validation documents, and FoodBase NER \cite{popovski2019foodbase} with CookBERT's 10-fold protocol. Differences use a paired bootstrap over evaluation items (2,000 resamples, 95\% interval, seed 1) and McNemar's exact test for cuisine (it compares two classifiers using only the items where exactly one is wrong). A difference counts as significant when the interval excludes 0.
+\section{Improvement attempts}\label{sec:improve}
+After the first comparison, three families of training objectives were tried on top of FoodoBERT-v1, mainly to improve retrieval and recipe structure. All arms use one training seed (42).
+
+\paragraph{Contrastive multi-view (P1).} Each recipe has three views (title, ingredients, instructions). A contrastive loss in the style of SimCSE \cite{gao2021simcse} pulls the views of one recipe together against 127 in-batch negatives (the other recipes in the batch; temperature 0.05; GradCache is a memory-saving trick for large batches). Each step adds this loss to an MLM loss on 32 documents, for 10,000 steps. Four matched arms start from FoodoBERT-v1 (contrastive and MLM-only control), CookBERT and \texttt{bert-base-uncased}, with the same steps, data, learning rate and seed. On validation, title-to-instructions MRR is 0.607 for FoodoBERT-v1 against 0.145 for the MLM control. CookBERT and BERT-base gain nearly the same amount with the contrastive loss (0.599 and 0.583), so the gain comes from the loss and not from FoodoBERT's pretraining. The loss lowers few-shot NER at 100 sentences (0.6800 against 0.7340 for the control).
+
+\paragraph{Grounding (P2).} A second continuation trains the model to tell whether an ingredient belongs to a recipe and to detect replaced ingredients. Probe AUC reaches 0.961 for grounding and 0.980 for swap detection, but the gain does not transfer: title-to-instructions MRR is 0.0500 and few-shot NER at 100 sentences is 0.7212, neither above the MLM-only control (0.1387 and 0.7340).
+
+\paragraph{Order-aware arms (A1 to A4).} Instructions depend on order and an ingredient list does not, so the method trains the embedding to change when steps are shuffled and to stay unchanged when ingredients are shuffled. It uses permuted-instruction negatives (hard negatives made by shuffling steps), an ingredient-order invariance term, a sentence-order prediction (SOP) head that predicts whether two steps are in order, and salience-weighted whole-entity masking (entities that are strongly tied to a recipe, by pointwise mutual information (PMI), are masked more often). Table~\ref{tab:oa} in Chapter~\ref{chapter:results} lists the four arms. A1 is the full method, A2 starts the method from CookBERT, A3 drops salience masking and A4 uses salience masking alone with plain MLM.
+
+
+The method does what it was built for (A1's step-shuffle drift is 0.513 against 0.036 for the contrastive control), but the gain does not carry over to CaT-Bench \cite{lal2024catbench} or to few-shot NER, and part of it is circular because A1 trains on permuted-instruction negatives. Chapter~\ref{chapter:results} gives the numbers and what each arm changed. No arm isolates the order head or the hard negatives. We report these attempts as a negative result on downstream transfer. The contribution that stands is the order-aware embedding method and the measurement of what it does and does not change.
+
+\section{Ontology}\label{sec:onto}
+The ontology was built with the SAMOD methodology \cite{peroni2017samod}, which drives modelling from competency questions and tests. It has 37 competency questions, written in OWL 2 \cite{w3c2012owl2} with class and property tables in \texttt{ontology/classes.md} and \texttt{ontology/properties.md}. Figure~\ref{fig:ontology} shows the core schema. FoodOn \cite{dooley2018foodon} classifies food products but does not describe how a recipe changes an ingredient from step to step, which is the gap the schema fills.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.46\textwidth]{figures/fig_ontology.pdf}
+\caption[Core ontology schema]{Core ontology schema: a Recipe links to reified IngredientSpecifications, which refer to Ingredients, and to CookingSteps with processes, utensils and resulting ingredient states, plus cuisine and dietary classes. The properties \texttt{nextStep} and \texttt{precedes} and the \texttt{containsIngredient} property chain are not drawn.}
+\label{fig:ontology}
+\end{figure}
+
+Four design choices matter.
+\begin{itemize}
+\item \textbf{Reified IngredientSpecification.} A recipe does not link directly to an ingredient. It has an IngredientSpecification that carries the quantity, the unit and the state of that use (\texttt{hasUnit}, \texttt{hasState}) and points to the Ingredient with \texttt{refersToIngredient}.
+\item \textbf{Property chain.} \texttt{containsIngredient} is defined as the chain of \texttt{hasIngredient} and \texttt{refersToIngredient}.
+\item \textbf{Defined classes.} VeganRecipe, VegetarianRecipe, GlutenFreeRecipe and NonVeganRecipe are defined by their ingredient lists, so a reasoner can classify recipes. Disjointness (two classes cannot overlap) and cardinality (counting) axioms constrain the rest.
+\item \textbf{State transitions.} A CookingStep has \texttt{usesProcess}, \texttt{usesUtensil} and \texttt{resultsInState}. A reified StateTransition links a source state to a target state through a process.
+\end{itemize}
+
+Several checks test the ontology. HermiT \cite{glimm2014hermit} finds the ontology consistent and detects an injected contradiction. SHACL shapes \cite{w3c2017shacl} validate the data graph. The OOPS! scanner \cite{povedavillalon2014oops} reports no pitfall rated Important. SSSOM mappings \cite{matentzoglu2022sssom} connect ontology terms to schema.org (14 mappings), USDA (226) and FoodOn (202 exact matches), and no broader or narrower mappings were attempted. Reasoner agreement with the rule-based dietary labels is given in Chapter~\ref{chapter:results}. Ingredient categories come from a rule-based lexicon, and 17\% of ingredients end in the fallback category OtherFood.
+
+\section{Knowledge graph}\label{sec:kg}
+A builder (\texttt{src/kg/build\_kg.py}) turns recipes into RDF. The full corpus was not converted. Memory limits on the development machine led to a 20,000-recipe random sample (seed 13) with 3,385,055 triples and 27,027 distinct ingredients, of which 4,609 sit in the fallback category OtherFood. Weak cuisine labels (keyword rules, never checked by a person) cover 6,878 recipes. A 3,000-recipe subset of 530,045 triples is the file used for reasoning, competency questions and SHACL on the local machine.
+
+\textbf{Entity resolution.} Plural and variant ingredient names are merged to a canonical form (for example \texttt{eggs} to \texttt{egg}), with 42,841 merges (12,900 distinct pairs) written to a log file. \textbf{USDA linking} (matching to the US nutrient database). Ingredients are linked to USDA SR Legacy entries in FoodData Central \cite{usda2024fdc} by overlap, exact and alias matching. The links cover 226 of the 500 most frequent ingredients, which is about 72\% of ingredient occurrences weighted by recipe. A 50-link random audit found 38 correct (0.76). An AI agent, not a human, did the audit. \textbf{Reification and provenance.} Uncertain facts such as weak cuisine labels carry their confidence through RDF reification (118,842 reified assertions) and not RDF-star (a newer way to annotate a single triple), because the rdflib library has no RDF-star support. Provenance uses PROV-O \cite{w3c2013provo} activities for the parser, the weak cuisine labeller, the gazetteer and the dietary rules. \textbf{State-transition graph.} Transitions between ingredient states (for example raw to mixed through \texttt{mix}) are stored as StateTransition nodes, and 6,101 backward transitions are dropped so the graph is acyclic.
+
+\textbf{Knowledge-graph embeddings.} RotatE \cite{sun2019rotate} and ComplEx \cite{trouillon2016complex} are trained with PyKEEN \cite{ali2021pykeen} on 312,670 clean triples with 24,157 entities and 5 relations, split into 250,136 training, 31,267 validation and 31,267 test triples. The first run used 40 epochs. A second run used 300 epochs for RotatE and 150 for ComplEx. All runs used one seed on the GPU server. The metrics are MRR and Hits@k (share of true answers ranked in the top k), a popularity baseline that always predicts the most frequent answer per relation, and the share of an ingredient's ten nearest RotatE neighbours that have its food category. 
+
+\section{Neuro-symbolic integration}\label{sec:neuro}
+The integration layer joins the model track and the ontology track (Figure~\ref{fig:overview} in Chapter~\ref{chapter:introduction}).
+
+\paragraph{Forward pipeline.} Figure~\ref{fig:pipeline} shows the path from recipe text to a graph. An NER head fine-tuned from FoodoBERT-v1 tags ingredient, process, state and utensil spans. Spans are normalised and linked to the KG ingredient vocabulary, to USDA and to the process vocabulary, and are written as RDF triples that include IngredientSpecification nodes. On 200 held-out recipes it produced 38,362 triples and linked 92.6\% of ingredient mentions to the KG vocabulary (Chapter~\ref{chapter:results}). The run used the CPU fallback NER model (gold micro F1 0.6114), because the GPU model (0.6211) could not be copied. Agreement with a rule-parsed ingredient list is not accuracy, since that list is rule output and not human gold.
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig_pipeline.pdf}
+\caption[Forward pipeline]{Forward pipeline from recipe text through the NER head and normalisation to RDF triples, then linking to the KG, USDA and process vocabularies.}
+\label{fig:pipeline}
+\end{figure}
+
+\paragraph{Constraint-based feedback loop.} The ontology gives a rule for impossible labels: a PROCESS span must be in the process vocabulary and a STATE span in the state vocabulary. In each iteration the NER model labels 10,000 new unlabelled sentences. The constrained arm repairs labels that break a rule and retrains on the repaired labels, and a plain self-training arm retrains on the raw labels. Both start from the GPU model (gold micro F1 0.6211) and run 3 iterations with seeds 42, 43 and 44; Chapter~\ref{chapter:results} gives the outcome and its caveats, which are that three seeds do not support a significance test and that the gain may come from learning a vocabulary boundary that the gold annotation also follows.
+\paragraph{Substitution v2 and explainable hybrid retrieval.} Substitution proposes the 50 nearest neighbours of an ingredient in an embedding space and keeps those in the same food category that preserve the vegetarian, vegan and gluten-free attributes recorded in the KG. Two embedding sources were compared, the mean FoodoBERT input embeddings of the name and a PPMI-SVD co-occurrence embedding (word vectors built from how often ingredients appear together). The RotatE vectors were not used, because they were not copied off the GPU server. After the filter the same-category and diet-preserved rates are 1.0 by construction, so only the pre-filter rates carry information (Chapter~\ref{chapter:results}). Hybrid retrieval scores a recipe as $\alpha \cdot$ KG score $+ (1-\alpha) \cdot$ embedding score with $\alpha = 0.5$. Each hit lists the shared items as its explanation. Retrieval was demonstrated and unit-tested but not evaluated, and no human judged the substitutions.
+
+\paragraph{Demo.} A FastAPI service exposes \texttt{/health}, \texttt{/extract}, \texttt{/substitute} and \texttt{/retrieve}, and a Streamlit interface calls it. Latency is reported in Chapter~\ref{chapter:results}. The model is the CPU fallback and the index covers 3,000 recipes. The Streamlit interface was not launched during verification.

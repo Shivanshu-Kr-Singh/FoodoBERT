@@ -1,0 +1,168 @@
+\documentclass[letterpaper,10pt]{report}
+
+\usepackage{fullpage}
+\usepackage{verbatim}
+\usepackage{cite}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+
+%\usepackage{noReferences}
+\usepackage[small]{caption}
+\usepackage{graphics}
+\usepackage{color}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage[skins]{tcolorbox}
+\newtcolorbox{keybox}[1][Key findings]{enhanced,colback=blue!4,colframe=blue!55!black,coltitle=white,fonttitle=\bfseries\footnotesize,title=#1,boxrule=0.5pt,arc=1.5pt,boxsep=1pt,left=3pt,right=3pt,top=1pt,bottom=1pt,toptitle=0.5pt,bottomtitle=0.5pt,fontupper=\footnotesize,before skip=4pt,after skip=5pt}
+\setlength{\abovecaptionskip}{3pt}\setlength{\belowcaptionskip}{0pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}\setlength{\floatsep}{6pt plus 2pt minus 2pt}\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.05}
+
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\usepackage{etoolbox,titlesec}
+\makeatletter
+\patchcmd{\chapter}{\if@openright\cleardoublepage\else\clearpage\fi}{\par\vspace{1em}}{}{}
+\makeatother
+\titleformat{\chapter}[hang]{\bfseries\LARGE}{\thechapter}{0.6em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{10pt}
+
+%\usepackage{natbib}
+
+\usepackage{graphicx}
+ % define the title
+
+
+% Paper conservation layout. Long live the trees!!
+\setlength{\oddsidemargin}{-0.4mm} % 25 mm left margin
+\setlength{\evensidemargin}{\oddsidemargin}
+\setlength{\textwidth}{160mm}      % 25 mm right margin
+\setlength{\topmargin}{-5.4mm}     % 20 mm top margin
+\setlength{\headheight}{5mm}
+\setlength{\headsep}{5mm}
+\setlength{\footskip}{10mm}
+\setlength{\textheight}{237mm}     % 20 mm bottom margin
+
+
+\setlength{\parskip}{0.6ex}
+\setlength{\emergencystretch}{3em}
+\parindent 0in
+\def\SAONE{Specific Aim 1}
+\def\SATWO{Specific Aim 2}
+\def\SATHREE{Specific Aim 3}
+\def\SAFOUR{Specific Aim 4}
+
+\def\title{Mytitle}
+%\def\titletwo{Thesis Proposal Title Line 2}
+
+\begin{document}
+
+\include{btech_thesis_cover}
+
+%\newpage
+%
+%\pagestyle{empty}
+%\vspace*{7.1in} 
+
+\newpage
+
+\begin{center}
+\textbf{\Large Student's Declaration}\label{section:declaration}
+\end{center}
+%\vspace{3in}
+We hereby declare that the work presented in the report entitled \textbf{``FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based Knowledge Graph using RecipeDB"} submitted by us for the partial fulfillment of the requirements for the degree of \emph{Bachelor of Technology} in \emph{Computer Science \& Engineering} at
+ Indraprastha Institute of Information Technology, Delhi, is an authentic record of our work carried out under guidance of \textbf{\supervisorone}. Due acknowledgements have  been given in the report to all material used. This work has not been submitted anywhere else for the reward of any other degree.
+ \\ \vspace{0.5in}
+
+\textbf{ Place \& Date: \placedate} \\[1.2ex]
+\begin{tabular}{@{}lll@{}}
+\textbf{..............................} & \textbf{..............................} & \textbf{..............................} \\
+\textbf{Shivanshu Kumar Singh} & \textbf{Naveen Jangra} & \textbf{Ayush Bathra} \\
+\textbf{(Roll Number: 2024533)} & \textbf{(Roll Number: 2024375)} & \textbf{(Roll Number: 2024144)} \\
+\end{tabular}
+
+%\doublespacing
+
+
+
+\vspace{3in}
+%\iffalse
+\begin{center}
+\textbf{\Large Certificate} \label{section:certificate}
+\end{center}
+%\vspace{3in}
+This is to certify that the above statement made by the candidates is correct to the best of my knowledge.
+ \\ \vspace{0.4in}
+
+\textbf{..............................}\hfill
+\textbf{ Place \& Date: \placedate} \\
+\textbf{\supervisorone}\\
+
+
+
+\pagebreak
+
+\begin{center}\textbf{\Large Abstract}\end{center}
+\begingroup\small
+\textbf{BTP Category: Research Project.} Recipe text is a rich source of procedural food knowledge, but general language models are not trained on it, and recipe data is rarely linked to a formal ontology. This report describes FoodoBERT, a two-track research project on the Recipe2M+ corpus (2,231,142 recipes). Track A continues the pretraining of \texttt{bert-base-uncased} on 1,782,865 recipe documents for 111,430 steps (validation loss 0.7897, masked-word accuracy 80.25\%). Track B builds an OWL ontology (37 of 37 competency questions answered, consistent under HermiT, SHACL-clean) and a knowledge graph of 3,385,055 triples from a 20K-recipe sample. A forward pipeline joins the two tracks by extracting entities, normalising them and linking them to the graph and to USDA FoodData Central.
+
+We compare FoodoBERT-v1 with stock BERT, CookBERT and RecipeBERT (the Seo et al.\ checkpoint). Full-data NER on a 1,000-sentence gold set places all four models within 0.005 micro F1 (0.6121 to 0.6169); BERT-base and CookBERT are significantly ahead of FoodoBERT-v1 (paired bootstrap), and the silver-label ceiling (0.603) may limit what this task can show, a cause we did not test. Differences appear in few-shot NER and in zero-shot retrieval, where FoodoBERT-v1 has the best title-to-instructions MRR (0.1060) among the four. Contrastive and order-aware training objectives improved their own targets but did not transfer to downstream NER, which we report as a negative result. Ontology constraints used in a self-training loop raised gold micro F1 from 0.6211 to 0.6435 $\pm$ 0.0043 (3 seeds), against 0.6297 $\pm$ 0.0040 for plain self-training. Limitations include an LLM-annotated gold set, models not pretrained under matched conditions, and single-seed comparisons for several experiments.
+\\
+\vspace{0.3in}
+\textbf{Keywords:} domain-adaptive pretraining, food computing, recipe understanding, ontology, knowledge graph, named entity recognition, neuro-symbolic learning
+\endgroup
+\vspace{1em}
+
+
+
+
+\section*{Acknowledgments}\label{section:acknowledgments}
+\pagestyle{plain}
+\pagenumbering{roman}
+We thank our BTP supervisor, \supervisorone, for guidance throughout this project. We also thank the providers of the GPU server used for pretraining and for the knowledge-graph embedding runs. The CookBERT and RecipeBERT authors, and the maintainers of Recipe2M+, USDA FoodData Central and the open-source libraries used here, made the comparisons in this report possible.
+
+\vspace{0.5in}
+\section*{Work Distribution}
+% explain chapterwise when  the reported work has been done.
+This is a team project of three authors. All the work reported in Chapters 3 to 5 was carried out by the three of us, following the 14-week project plan: data preparation and pretraining (Chapters 3 and 4.1), model comparison and improvement attempts (Chapters 4.2, 4.3 and 5), and the ontology, knowledge graph and integration work (Chapters 4.4 to 4.6 and 5). The division of responsibility among the three authors is given in Section~\ref{sec:contrib}. Weekly dates are not recorded in the project sources and are not given here.
+\newpage
+
+{\small\setlength{\parskip}{0pt}\setcounter{tocdepth}{1}\tableofcontents}
+
+%\newpage
+
+%\newpage
+
+\newpage
+\mbox{}
+
+
+%\doublespacing
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\singlespacing
+\linespread{0.95}\selectfont
+\input{chapters/ch1_introduction}
+\input{chapters/ch2_background}
+\input{chapters/ch3_data}
+\input{chapters/ch4_approach}
+\input{chapters/ch5_results}
+\input{chapters/ch6_discussion}
+\input{chapters/ch7_conclusion}
+%\newpage
+%\bibliographystyle{these}
+\apptocmd{\thebibliography}{\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}}{}{}
+{\scriptsize
+\bibliographystyle{acm}
+%\bibliographystyle{elsart-harv}
+%\newpage
+%\section{References}
+%\bibliography{Library}
+\bibliography{references}}
+
+%\chapter*{Appendix}\label{chapter:appendix} 
+
+\end{document}

@@ -1,0 +1,22 @@
+\chapter{Conclusion and Future Work}\label{chapter:conclusion}
+
+\section{Conclusions}
+
+We built FoodoBERT as two tracks joined by a neuro-symbolic pipeline: BERT-base continued-pretrained on 1,782,865 Recipe2M+ documents~\cite{bien2020recipenlg,gururangan2020dont}, and an OWL ontology with a knowledge graph of 3,385,055 triples.
+\begin{itemize}
+\item Domain pretraining improved zero-shot retrieval and few-shot NER at 300 and 800 sentences, tied CookBERT on weak-label cuisine, and did not improve full-data gold NER (BERT-base 0.6169 against 0.6121 micro F1, significant).
+\item Contrastive, grounding and order-aware training changed the targeted embedding properties but not downstream tasks, a negative result. The order-aware embedding method and this negative result are the contributions we can defend.
+\item The ontology passes its checks (37 of 37 competency questions, 4 of 4 injected SHACL errors); KG embeddings do not beat a popularity baseline. Constrained self-training reached 0.6435 $\pm$ 0.0043 against 0.6297 $\pm$ 0.0040 gold micro F1 for plain self-training (3 seeds).
+\end{itemize}
+All gold-set results rest on LLM-annotated labels and few seeds (Chapter~\ref{chapter:discussion}).
+
+\section{Future work}
+
+\begin{enumerate}
+\item \textbf{Controlled same-condition re-pretraining} of FoodoBERT, CookBERT and RecipeBERT recipes on one corpus, format and budget. It was not done here.
+\item \textbf{A human-verified gold set} for NER and cuisine.
+\item \textbf{More seeds and significance tests} for the Phase-3 and order-aware arms, KG embeddings and the feedback loop.
+\item \textbf{The unrun checks and ablations:} ablations E, F, G, I, the partial B, D, H, and GLUE forgetting, CKA, Foodoscope OOD.
+\item \textbf{Validating the integration} with human judgments of substitutions, a human triple-correctness sample, retrieval relevance labels and baselines, and a forward-pipeline rerun with the GPU NER model.
+\item \textbf{A full-corpus knowledge graph} with a curated category taxonomy in place of the rule-based lexicon.
+\end{enumerate}
