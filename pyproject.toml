@@ -1,0 +1,126 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foodobert"
+version = "0.1.0"
+description = "FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based Knowledge Graph using Recipe1M+"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Shivanshu Kumar Singh"},
+]
+
+dependencies = [
+    # Core ML
+    "torch>=2.1.0",
+    "transformers>=4.36.0",
+    "datasets>=2.16.0",
+    "tokenizers>=0.15.0",
+    "accelerate>=0.25.0",
+
+    # Data processing
+    "pandas>=2.1.0",
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.3.0",
+
+    # Visualization
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+
+    # NLP
+    "spacy>=3.7.0",
+    # Week 9: general-English term frequency for PMI-style entity salience
+    "wordfreq>=3.0.0",
+    # Phase 1 / E3: CookBERT's NER metric for the FoodBase head-to-head
+    "seqeval>=1.2.2",
+
+    # Knowledge Graph / Ontology
+    "rdflib>=7.0.0",
+    "owlready2>=0.46",
+    "pyshacl>=0.26.0",
+    "networkx>=3.0",
+    "SPARQLWrapper>=2.0.0",
+
+    # Serving (Week 13e)
+    "fastapi>=0.110.0",
+    "uvicorn>=0.27.0",
+    "streamlit>=1.30.0",
+    "httpx>=0.26.0",
+
+    # Utilities
+    "tqdm>=4.66.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.0",
+    "rich>=13.0.0",
+
+    # Notebooks
+    "jupyter>=1.0.0",
+    "jupyterlab>=4.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "ruff>=0.1.0",
+    "pre-commit>=3.5.0",
+]
+gpu = [
+    # Install these on the university GPU server
+    "pykeen>=1.10.0",
+    "faiss-cpu>=1.7.4",
+    # For GPU FAISS: pip install faiss-gpu (requires CUDA)
+]
+all = ["foodobert[dev,gpu]"]
+
+[project.urls]
+Repository = "https://github.com/Shivanshu-Kr-Singh/BTP"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP"]
+ignore = ["E501"]  # line length handled by formatter
+
+[tool.ruff.lint.per-file-ignores]
+# CLI runners use the standard `sys.path.insert(...)` then `import src...`
+# pattern so they work when invoked as plain scripts; that necessarily puts
+# imports after a statement, which ruff otherwise flags as E402.
+"notebooks/*.py" = ["E402"]
+# Week-3 module grew its sections (Part A/B/C/D) with each section's imports
+# placed just above it rather than hoisted to the top. Functionally correct
+# and fully tested; flagged here as a known style debt rather than silently
+# rewritten mid-file in an unrelated change.
+"src/data/preprocessing.py" = ["E402"]
+# `X` is the standard scikit-learn convention for a feature matrix.
+"src/data/duplicates.py" = ["N806"]
+"src/evaluation/order_probe.py" = ["N803", "N806"]
+# RDF code uses R/S/T/I/P (resource, spec, step, ingredient, property) and the
+# conventional FO/SH/FOS namespace aliases.
+"src/kg/*.py" = ["N803", "N806", "N812", "E741", "E731"]
+"src/linking/*.py" = ["N803", "N806", "N812", "E741", "E731"]
+
+# Report-figure and KG-viewer scripts are one-off plotting code: compact
+# one-line statements and short matplotlib/networkx names (C, G, l) are idiomatic.
+"report/figures/make_figures.py" = ["E701", "E702", "E741", "N806", "F841"]
+"scripts/view_kg.py" = ["N806"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
+markers = [
+    "requires_local_data: needs gitignored data/processed/ artifacts; skipped when absent",
+]

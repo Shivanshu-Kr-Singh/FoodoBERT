@@ -1,0 +1,138 @@
+# ============================================================
+# FoodoBERT Project .gitignore
+# ============================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ---------- Virtual Environments ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Dataset (large CSV - do not commit) ----------
+dataset/
+# ---------- External benchmark datasets (do NOT commit / redistribute) ----------
+# CookBERT's FoodBase (and other) NER benchmark data, fetched for the E3
+# head-to-head. CookBERT's repo carries no data licence, so the copy is for
+# research only and must never be committed to this repo. Downloaded by
+# scripts/fetch_external_models.sh (or copied from a CookBERT checkout).
+datasets/
+
+# ---------- Data (large files - use DVC for versioning) ----------
+data/raw/
+data/interim/
+# data/processed/ holds multi-GB artifacts (recipes_clean.jsonl[.gz], splits.csv,
+# ingredient_vocabulary.json, ...). These are reproducible from the raw dataset
+# via the Week 2-3 pipeline and are far too big for git/GitHub, so ignore the
+# whole directory except the small machine-readable per-week stats JSONs that
+# document each run.
+data/processed/*
+!data/processed/
+!data/processed/week*_stats.json
+
+# ---------- Model Checkpoints (large binary files) ----------
+models/*/pytorch_model.bin
+models/*/model.safetensors
+models/*/optimizer.pt
+models/*/scheduler.pt
+models/*/*.ckpt
+models/*/*/*.safetensors
+models/*/*/*.bin
+# Externally-downloaded comparison models (CookBERT weights etc.) — fetched via
+# scripts/fetch_external_models.sh, never committed.
+models/external/
+*.pt
+*.bin
+*.h5
+*.onnx
+*.safetensors
+
+# ---------- Corpus (large text files) ----------
+corpus/instructions/*.txt
+corpus/structured/*.txt
+corpus/final/*.txt
+corpus/**/*.jsonl
+corpus/**/*.jsonl.gz
+
+# ---------- Experiment Tracking ----------
+wandb/
+mlruns/
+outputs/
+multirun/
+# Run logs from the GPU launch scripts (scripts/run_phase1_gpu.sh writes here).
+logs/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Environment ----------
+.env
+*.log
+
+# ---------- Testing ----------
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# ---------- Misc ----------
+*.bak
+*.tmp
+*.temp
+
+# ---------- Keep empty directories ----------
+!.gitkeep
+.hypothesis/
+
+# generated/downloaded KG artefacts and external data
+data/external/
+knowledge_graph/triples/*.nt
+!knowledge_graph/triples/sample_kg.nt
+knowledge_graph/triples/*.nt.gz
+knowledge_graph/graph/*
+!knowledge_graph/graph/.gitkeep
+
+# generated KG viewer pages
+reports/kg_view.html
+reports/kg_ontology_view.html
+# ---------- Added for the public release ----------
+.ruff_cache/
+.hypothesis/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+# LaTeX build junk
+*.aux
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.lof
+*.lot
+# environment files (keep the template)
+.env.*
+!.env.example

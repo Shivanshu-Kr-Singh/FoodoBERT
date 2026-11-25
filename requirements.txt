@@ -1,0 +1,63 @@
+# FoodoBERT - full dependencies (training, evaluation, KG, serving, notebooks)
+# Install: pip install -r requirements.txt
+# Versions are pinned to the working development environment (direct
+# dependencies only). torch/transformers use lower bounds so pip can pick the
+# build that matches your platform (CPU, CUDA, Apple MPS).
+# For tests and lint only, use the lighter requirements-ci.txt.
+
+# Core ML
+torch>=2.1.0
+transformers>=4.36.0
+tokenizers==0.23.2
+datasets==5.1.0
+accelerate==1.15.0
+
+# Data processing
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+
+# Visualization
+matplotlib==3.11.2
+seaborn>=0.13.0
+python-pptx==1.0.2
+
+# NLP
+spacy>=3.7.0
+wordfreq==3.1.1
+seqeval==1.2.2
+
+# Knowledge Graph / Ontology
+rdflib==7.6.0
+owlready2==0.51  # HermiT reasoner (needs Java)
+pyshacl==0.40.2
+networkx==3.7
+pyvis>=0.3.2
+SPARQLWrapper==2.0.0
+
+# Serving
+fastapi==0.165.0
+uvicorn==0.54.0
+streamlit==1.67.0
+httpx==0.28.1
+
+# Utilities
+tqdm==4.70.1
+python-dotenv>=1.0.0
+pyyaml==6.0.3
+rich==15.0.0
+
+# Notebooks
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+
+# Dev tools
+pytest==9.1.1
+pytest-cov>=4.1.0
+hypothesis==6.168.5
+ruff==0.17.1
+
+# GPU extras (uncomment on GPU server)
+# pykeen==1.11.1
+# faiss-cpu>=1.7.4
