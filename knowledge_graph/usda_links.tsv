@@ -1,0 +1,501 @@
+ingredient	recipe_count	fdc_id	usda_description	score	method
+salt	728806	173468	Salt, table	1.0	exact
+sugar	518218	169655	Sugars, granulated	0.8	alias
+butter	374935	173410	Butter, salted	1.0	exact
+egg	314291	171287	Egg, whole, raw, fresh	0.8	alias
+flour	279093	168893	Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)	0.8	alias
+water	270210	174158	Water, bottled, generic	1.0	exact
+milk	261567	172225	Milk, buttermilk, fluid, whole	0.8	alias
+onion	207861	170000	Onions, raw	1.0	exact
+olive oil	195646			0.38	none
+pepper	195101	170931	Spices, pepper, black	0.8	alias
+garlic	193084	169230	Garlic, raw	1.0	exact
+vanilla	184611	173471	Vanilla extract	0.8	alias
+cinnamon	163193	171320	Spices, cinnamon, ground	0.8	alias
+brown sugar	155403	168833	Sugars, brown	0.8	alias
+baking powder	155396	172805	Leavening agents, baking powder, low-sodium	0.8	alias
+black pepper	148032	170931	Spices, pepper, black	0.8	alias
+lemon juice	145562	167747	Lemon juice, raw	1.0	exact
+all-purpose flour	131986	169761	Wheat flour, white, all-purpose, unenriched	0.8	alias
+salt and pepper	123827			0.24	none
+baking soda	118821	175040	Leavening agents, baking soda	0.8	alias
+sour cream	102888	171257	Cream, sour, cultured	0.8	alias
+cream cheese	98540	173418	Cheese, cream	0.8	alias
+parsley	98488	170416	Parsley, fresh	1.0	exact
+celery	95930	169988	Celery, raw	1.0	exact
+garlic clove	94293			0.343	none
+margarine	93886	171018	Margarine, regular, hard, soybean (hydrogenated)	1.0	exact
+vegetable oil	92698	172370	Oil, vegetable, soybean, refined	0.8	alias
+vanilla extract	88082	173471	Vanilla extract	1.0	exact
+parmesan cheese	84053	170848	Cheese, parmesan, hard	0.652	overlap
+oil	79459	173576	Oil, oat	0.8	alias
+tomato	79271	170456	Tomatoes, green, raw	1.0	exact
+mayonnaise	76605	167695	Mayonnaise, made with tofu	1.0	exact
+nutmeg	75297	171326	Spices, nutmeg, ground	0.8	alias
+pecan	74386			0.49	none
+unsalted butter	74036	173430	Butter, without salt	1.0	exact
+cheddar cheese	73657			0.48	none
+ginger	70286			0.343	none
+large egg	69024	171287	Egg, whole, raw, fresh	1.0	exact
+nut	65609	170182	Nuts, pecans	1.0	exact
+garlic powder	65096	171325	Spices, garlic powder	0.657	overlap
+beef	63992	170204	Beef, cured, pastrami	1.0	exact
+worcestershire sauce	62552	171610	Sauce, worcestershire	0.99	overlap
+oregano	62513			0.258	none
+honey	62466	169640	Honey	1.0	exact
+kosher salt	59895	173468	Salt, table	0.8	alias
+soy sauce	59510	172474	Soy sauce, reduced sodium, made from hydrolyzed vegetable protein	1.0	exact
+medium onion	58674	170000	Onions, raw	1.0	exact
+cornstarch	57336	169698	Cornstarch	0.8	alias
+paprika	56664			0.49	none
+cumin	55490			0.323	none
+powdered sugar	55367	169656	Sugars, powdered	0.8	alias
+carrot	55104	170393	Carrots, raw	1.0	exact
+vinegar	54041	173469	Vinegar, cider	1.0	exact
+thyme	53916	173470	Thyme, fresh	1.0	exact
+green onion	52297	170006	Onions, young green, tops only	0.8	alias
+mushroom	51890	168423	Mushrooms, morel, raw	1.0	exact
+basil	51027	172232	Basil, fresh	1.0	exact
+granulated sugar	49218	169655	Sugars, granulated	1.01	overlap
+cilantro	48900	169997	Coriander (cilantro) leaves, raw	0.8	alias
+shortening	47820	172334	Shortening, confectionery, fractionated palm	1.0	exact
+chicken broth	46253			0.425	none
+green pepper	45701			0.5	none
+bacon	45697	171639	Bacon, turkey, microwaved	1.0	exact
+heavy cream	45533	170859	Cream, fluid, heavy whipping	0.8	alias
+walnut	45176			0.49	none
+chili powder	45156	171319	Spices, chili powder	0.8	alias
+small onion	44517	170000	Onions, raw	1.0	exact
+butter or margarine	43979			0.24	none
+soda	41852			0.24	none
+raisin	41281	168166	Raisins, seeded	1.0	exact
+buttermilk	41203			0.258	none
+large onion	40824	170000	Onions, raw	1.0	exact
+white sugar	39403			0.343	none
+chicken	39164	171116	Chicken, ground, raw	1.0	exact
+clove	38972			0.318	none
+orange juice	37229	169098	Orange juice, raw (Includes foods for USDA's Food Distribution Program)	1.0	exact
+cayenne pepper	36812			0.385	none
+pineapple	36440	169124	Pineapple, raw, all varieties	1.0	exact
+lime juice	35220	168156	Lime juice, raw	1.0	exact
+boiling water	35034			0.26	none
+extra virgin olive oil	34900			0.313	none
+cream of mushroom soup	34730	172901	CAMPBELL'S, Cream of Mushroom Soup, condensed	0.652	overlap
+cheese	33800	173413	Cheese, caraway	1.0	exact
+potato	33546	170032	Potatoes, raw, skin	1.0	exact
+tomato sauce	33286	169074	Tomato sauce, canned, no salt added	1.0	exact
+rice	33269	169703	Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)	1.0	exact
+dijon mustard	32635			0.323	none
+cream of chicken soup	32182			0.587	none
+mozzarella cheese	31466			0.597	none
+lemon	30819	167746	Lemons, raw, without peel	1.0	exact
+coconut	30545	170169	Nuts, coconut meat, raw	0.8	alias
+extra-virgin olive oil	30511			0.266	none
+red pepper	30246			0.5	none
+canola oil	29794	172336	Oil, canola	0.99	overlap
+strawberry	28958	167762	Strawberries, raw	1.0	exact
+tomato paste	28605			0.328	none
+almond	27389			0.49	none
+broccoli	27284	170379	Broccoli, raw	1.0	exact
+peanut butter	26904	174294	Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)	1.0	exact
+cocoa	26896	169593	Cocoa, dry powder, unsweetened	1.0	exact
+cool whip	26839			0.03	none
+spinach	26339	168462	Spinach, raw	1.0	exact
+red onion	26118			0.343	none
+ketchup	25996			0.03	none
+dry mustard	25529	172234	Mustard, prepared, yellow	1.0	exact
+egg white	25306			0.592	none
+garlic salt	25293	173468	Salt, table	0.8	alias
+red pepper flake	25168			0.4	none
+egg yolk	24751			0.592	none
+light brown sugar	24271	168833	Sugars, brown	0.99	overlap
+cold water	24221			0.26	none
+oleo	23710			0.03	none
+chocolate chip	23688	170272	Chocolate, dark, 60-69% cacao solids	0.8	alias
+rosemary	23567	173473	Rosemary, fresh	1.0	exact
+bay leaf	22884	170917	Spices, bay leaf	0.657	overlap
+allspice	22799			0.318	none
+whipping cream	21715	170858	Cream, fluid, light whipping	0.8	alias
+chive	21695	169994	Chives, raw	1.0	exact
+scallion	21587	170005	Onions, spring or scallions (includes tops and bulb), raw	0.8	alias
+chicken breast	21460	172962	Chicken breast, fat-free, mesquite flavor, sliced	1.0	exact
+salt and black pepper	21451			0.385	none
+evaporated milk	21344			0.323	none
+zucchini	21325			0.25	none
+red wine vinegar	21268	172240	Vinegar, red wine	0.99	overlap
+sea salt	21181	173468	Salt, table	0.8	alias
+dry white wine	20982			0.38	none
+chicken stock	20794			0.323	none
+balsamic vinegar	20596	172241	Vinegar, balsamic	0.99	overlap
+apple	20554	171689	Apples, raw, without skin	1.0	exact
+warm water	20185			0.26	none
+corn	20053	168538	Corn, sweet, white, raw	1.0	exact
+ounce	19726			0.105	none
+sesame oil	19520			0.325	none
+bay leave	19502			0.26	none
+onion powder	19462	171327	Spices, onion powder	0.657	overlap
+banana	19403	173944	Bananas, raw	1.0	exact
+red bell pepper	19378			0.4	none
+hot water	19097			0.26	none
+mustard	18532	172234	Mustard, prepared, yellow	1.0	exact
+cranberry	17723	171722	Cranberries, raw	1.0	exact
+confectioners' sugar	17710			0.343	none
+cider vinegar	17413	173469	Vinegar, cider	0.99	overlap
+pea	17315	170419	Peas, green, raw	1.0	exact
+curry powder	17267	170924	Spices, curry powder	0.657	overlap
+wheat flour	17252	168893	Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)	1.0	exact
+sharp cheddar cheese	17202	170899	Cheese, cheddar, sharp, sliced	0.73	overlap
+coriander	17133			0.323	none
+lemon zest	17125			0.26	none
+white pepper	16969	170933	Spices, pepper, white	0.652	overlap
+ham	16826	173865	Ham, minced	1.0	exact
+self-rising flour	16657			0.37	none
+bread crumb	16645			0.395	none
+shrimp	16517	175179	Crustaceans, shrimp, raw	0.8	alias
+shallot	16185	170499	Shallots, raw	1.0	exact
+white wine	16069	174837	Alcoholic beverage, wine, table, white	0.8	alias
+blueberry	15845	171711	Blueberries, raw	1.0	exact
+white vinegar	15639			0.323	none
+basil leave	15626			0.323	none
+almond extract	15502			0.328	none
+cooking spray	15433			0.385	none
+molass	15286	168820	Molasses	1.0	exact
+plain flour	15079			0.495	none
+turmeric	15075			0.318	none
+bell pepper	14923			0.255	none
+green bean	14738			0.5	none
+hamburger	14464			0.49	none
+cream of tartar	14309	175041	Leavening agents, cream of tartar	0.8	alias
+dill	14259			0.323	none
+green bell pepper	14199			0.4	none
+cabbage	14109	169975	Cabbage, raw	1.0	exact
+confectioners sugar	14033			0.343	none
+swiss cheese	13978	171251	Cheese, swiss	0.99	overlap
+sesame seed	13838			0.485	none
+black bean	13821			0.4	none
+cooking oil	13772	171430	Oil, PAM cooking spray, original	0.8	alias
+lettuce	13756	168431	Lettuce, red leaf, raw	1.0	exact
+maple syrup	13221	169661	Syrups, maple	0.99	overlap
+medium potato	13196	170032	Potatoes, raw, skin	1.0	exact
+yellow cake mix	13165			0.485	none
+black olive	13154			0.24	none
+mint	13127			0.185	none
+catsup	13097	168556	Catsup	1.0	exact
+pumpkin	13081	168448	Pumpkin, raw	1.0	exact
+sweetened condensed milk	13067	171275	Milk, canned, condensed, sweetened	0.67	overlap
+lean beef	12788	170204	Beef, cured, pastrami	1.0	exact
+salad oil	12628			0.385	none
+celery seed	12583	170920	Spices, celery seed	0.657	overlap
+sage	12504			0.318	none
+italian seasoning	12480			0.323	none
+cherry tomato	12436			0.328	none
+bread	12407	168013	Bread, multi-grain (includes whole-grain)	1.0	exact
+date	12266	168191	Dates, medjool	1.0	exact
+monterey jack cheese	12183	170844	Cheese, monterey	0.657	overlap
+lime	12144	168155	Limes, raw	1.0	exact
+light corn syrup	12144	168836	Syrups, corn, dark	0.652	overlap
+pineapple juice	11979	169948	Pineapple juice, frozen concentrate, unsweetened, undiluted	1.0	exact
+dark brown sugar	11881	168833	Sugars, brown	0.657	overlap
+cream	11864	171257	Cream, sour, cultured	1.0	exact
+cake flour	11853			0.38	none
+hot sauce	11692			0.485	none
+green chily	11650			0.26	none
+semi-sweet chocolate chip	11556			0.39	none
+prepared mustard	11556	172234	Mustard, prepared, yellow	0.652	overlap
+feta cheese	11485	173420	Cheese, feta	0.99	overlap
+graham cracker crumb	11450			0.49	none
+cucumber	11383	169225	Cucumber, peeled, raw	1.0	exact
+all purpose flour	11375			0.5	none
+yeast	11233			0.268	none
+salsa	11219			0.185	none
+water chestnut	11117			0.26	none
+velveeta cheese	11090			0.343	none
+hard- egg	11007			0.34	none
+heavy whipping cream	10971			0.485	none
+kidney bean	10883			0.39	none
+slivered almond	10880			0.49	none
+turkey	10874	171505	Turkey, Ground, raw	1.0	exact
+caper	10852	172238	Capers, canned	1.0	exact
+sausage	10811	169781	Sausage, egg and cheese breakfast biscuit	1.0	exact
+pure vanilla extract	10785	173471	Vanilla extract	1.0	exact
+cornmeal	10718	167628	Cornmeal, blue (Navajo)	1.0	exact
+cottage cheese	10520			0.485	none
+white wine vinegar	10434			0.49	none
+tabasco sauce	10432			0.323	none
+beef broth	10399			0.38	none
+apple cider vinegar	10331	173469	Vinegar, cider	0.657	overlap
+active dry yeast	10310			0.313	none
+kernel corn	10294			0.268	none
+tomato soup	10278			0.485	none
+parsley flake	10247			0.323	none
+crisco	10179			0.03	none
+boneless skinless chicken breast	10134	172962	Chicken breast, fat-free, mesquite flavor, sliced	1.0	exact
+pine nut	10073			0.592	none
+orange zest	9919			0.323	none
+avocado	9800	171707	Avocados, raw, Florida	1.0	exact
+skim milk	9770			0.505	none
+miniature marshmallow	9726			0.323	none
+salt pepper	9711			0.323	none
+ice	9637			0.343	none
+breadcrumb	9613			0.03	none
+dill weed	9595	172233	Dill weed, fresh	1.0	exact
+parmesan	9569			0.318	none
+peanut	9485	174263	Peanuts, spanish, raw	1.0	exact
+raspberry	9450	167755	Raspberries, raw	1.0	exact
+pork	9449	169157	Pork, pickled pork hocks	1.0	exact
+oatmeal	9441			0.49	none
+cream of celery soup	9424			0.587	none
+cayenne	9414			0.185	none
+spaghetti	9353	168911	Spaghetti, spinach, dry	1.0	exact
+cocoa powder	9348			0.485	none
+flat-leaf parsley	9345			0.24	none
+mint leave	9327			0.26	none
+sweet potato	9272	170032	Potatoes, raw, skin	1.0	exact
+rolled oat	9233			0.323	none
+peach	9190	169928	Peaches, yellow, raw	1.0	exact
+flour tortilla	9158			0.328	none
+thyme leave	8998			0.323	none
+medium tomato	8972	170456	Tomatoes, green, raw	1.0	exact
+ricotta cheese	8942			0.505	none
+mushroom soup	8890			0.32	none
+mandarin orange	8813			0.505	none
+whipped cream	8807			0.48	none
+plain yogurt	8727	171284	Yogurt, plain, whole milk	1.0	exact
+red wine	8618	169071	Alcoholic beverage, wine, light	0.8	alias
+coconut milk	8612			0.323	none
+rice vinegar	8603			0.328	none
+asparagus	8451	168389	Asparagus, raw	1.0	exact
+medium carrot	8447	170393	Carrots, raw	1.0	exact
+jalapeno pepper	8434	168576	Peppers, jalapeno, raw	0.672	overlap
+vanilla ice cream	8423	167575	Ice creams, vanilla	0.99	overlap
+cilantro leave	8394			0.51	none
+half-and-half	8377			0.485	none
+tarragon	8301			0.258	none
+cherry pie filling	8295	168824	Pie fillings, canned, cherry	0.675	overlap
+cauliflower	8255	169986	Cauliflower, raw	1.0	exact
+flaked coconut	8254			0.49	none
+orange	8082	169918	Oranges, raw, Florida	1.0	exact
+applesauce	8071	167773	Applesauce, canned, sweetened, with salt	1.0	exact
+yellow onion	8056	170000	Onions, raw	1.0	exact
+unsweetened cocoa powder	7992	169593	Cocoa, dry powder, unsweetened	0.735	overlap
+boneless	7965			0.128	none
+whipped topping	7819	167687	Whipped topping, frozen, low fat	1.0	exact
+kosher salt and black pepper	7791			0.318	none
+dry yeast	7785			0.268	none
+peanut oil	7774			0.38	none
+seasoned salt	7687			0.323	none
+parsley leave	7615			0.323	none
+bisquick	7490			0.03	none
+fish sauce	7329			0.385	none
+margarine or butter	7315			0.24	none
+hot pepper sauce	7274			0.414	none
+lemon peel	7142	167749	Lemon peel, raw	1.0	exact
+eagle brand milk	7123			0.24	none
+large egg yolk	7098			0.592	none
+small red onion	7098			0.343	none
+lemon rind	7095			0.26	none
+ice cube	7095			0.26	none
+stewed tomato	7022			0.328	none
+celery salt	7018			0.343	none
+tomato juice	6996	170458	Tomato juice, canned, with salt added	1.0	exact
+celery rib	6904			0.343	none
+graham cracker	6902	175083	Nabisco, Nabisco Grahams Crackers	0.657	overlap
+lowfat milk	6881			0.375	none
+black peppercorn	6842			0.235	none
+large tomato	6782	170456	Tomatoes, green, raw	1.0	exact
+american cheese	6735			0.425	none
+corn tortilla	6716			0.385	none
+barbecue sauce	6710	174523	Sauce, barbecue	0.99	overlap
+taco seasoning	6655			0.32	none
+plum tomato	6655			0.343	none
+jalapeno	6641			0.338	none
+coarse salt	6620	173468	Salt, table	0.8	alias
+maraschino cherry	6608	167766	Maraschino cherries, canned, drained	1.0	exact
+large garlic clove	6608			0.343	none
+marjoram	6607			0.258	none
+cherry	6475	171719	Cherries, sweet, raw	1.0	exact
+oat	6401	169705	Oats (Includes foods for USDA's Food Distribution Program)	1.0	exact
+brandy	6398			0.03	none
+g butter	6373			0.49	none
+creamy peanut butter	6349			0.59	none
+chili sauce	6330			0.323	none
+elbow macaroni	6255			0.19	none
+bread flour	6237			0.485	none
+tuna	6228	173706	Fish, tuna, fresh, bluefin, raw	0.8	alias
+medium zucchini	6223			0.25	none
+chickpea	6206			0.328	none
+blue cheese	6194	172175	Cheese, blue	0.99	overlap
+beer	6178			0.235	none
+pineapple chunk	6151			0.42	none
+baby spinach	6138			0.343	none
+pork chop	6128			0.323	none
+skinless	6114			0.167	none
+large potato	6110	170032	Potatoes, raw, skin	1.0	exact
+pecan halve	6081			0.323	none
+large egg white	6062			0.592	none
+vegetable stock	6027			0.205	none
+dry sherry	5974			0.03	none
+broccoli floret	5972			0.343	none
+pinto bean	5929			0.328	none
+apple juice	5910	167771	Apple juice, canned or bottled, unsweetened, with added ascorbic acid	1.0	exact
+cardamom	5889			0.49	none
+dry red wine	5873	172240	Vinegar, red wine	0.657	overlap
+spaghetti sauce	5872			0.323	none
+cream-style corn	5855			0.295	none
+mixed vegetable	5847			0.36	none
+ginger ale	5840			0.485	none
+macaroni	5839	168903	Macaroni, vegetable, enriched, dry	1.0	exact
+salmon	5837	169813	Salmon, red (sockeye), filets with skin, smoked (Alaska Native)	1.0	exact
+sharp cheese	5836			0.48	none
+corn syrup	5834	168836	Syrups, corn, dark	0.652	overlap
+horseradish	5815	173472	Horseradish, prepared	1.0	exact
+salt black pepper	5790			0.485	none
+ripe olive	5693	169094	Olives, ripe, canned (small-extra large)	1.0	exact
+vodka	5635			0.18	none
+large can pineapple	5621	169124	Pineapple, raw, all varieties	1.0	exact
+pumpkin pie spice	5596	171332	Spices, pumpkin pie spice	0.99	overlap
+tortilla chip	5583	173143	Tortilla chips, yellow, plain, salted	1.0	exact
+vegetable broth	5580			0.485	none
+half and half	5564			0.485	none
+large shrimp	5547			0.338	none
+chuck	5537			0.095	none
+vanilla wafer	5519			0.385	none
+white bread	5513	167532	Bread, white wheat	0.657	overlap
+cracked black pepper	5478			0.485	none
+artichoke heart	5469			0.26	none
+unflavored gelatin	5463			0.185	none
+italian parsley	5429			0.323	none
+large carrot	5416	170393	Carrots, raw	1.0	exact
+cinnamon stick	5413			0.323	none
+pimento	5410	168559	Pimento, canned	1.0	exact
+philadelphia cream cheese	5405	173418	Cheese, cream	0.657	overlap
+small can pineapple	5350	169124	Pineapple, raw, all varieties	1.0	exact
+cumin seed	5343	170923	Spices, cumin seed	0.657	overlap
+apricot	5333	171697	Apricots, raw	1.0	exact
+filling	5329			0.185	none
+goat cheese	5328			0.485	none
+cold milk	5323			0.323	none
+ritz cracker	5292	173258	Nabisco, Nabisco Ritz Crackers	0.657	overlap
+pasta	5246	169738	Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)	1.0	exact
+poultry seasoning	5241	171331	Spices, poultry seasoning	0.657	overlap
+seasoning salt	5218			0.323	none
+coconut oil	5216	171412	Oil, coconut	0.99	overlap
+rhubarb	5192	167758	Rhubarb, raw	1.0	exact
+onion soup mix	5191	171165	Soup, onion, dry, mix	0.73	overlap
+white rice	5160			0.485	none
+crabmeat	5126			0.03	none
+corn flake	5108			0.276	none
+orange rind	5101			0.323	none
+orange peel	5083	169103	Orange peel, raw	1.0	exact
+corn kernel	5080			0.268	none
+lasagna noodle	5055			0.24	none
+medium shrimp	5051			0.338	none
+oregano leave	5022			0.26	none
+ripe banana	4988	173944	Bananas, raw	1.0	exact
+white onion	4985			0.343	none
+pepperoni	4965	174575	Pepperoni, beef and pork, sliced	1.0	exact
+gingerroot	4852			0.03	none
+red food coloring	4744			0.205	none
+bean sprout	4738			0.26	none
+boneless chicken breast	4712	172962	Chicken breast, fat-free, mesquite flavor, sliced	1.0	exact
+brown rice	4708	168898	Rice flour, brown	0.657	overlap
+yellow cornmeal	4701	167628	Cornmeal, blue (Navajo)	1.0	exact
+medium green pepper	4698			0.5	none
+mirin	4695			0.03	none
+refried bean	4694	172465	Refried beans, canned, fat-free	1.0	exact
+rice krispy	4690			0.328	none
+icing sugar	4650			0.343	none
+dry bread crumb	4619			0.395	none
+light cream	4618	171257	Cream, sour, cultured	1.0	exact
+vanilla bean	4617			0.328	none
+lemon extract	4609			0.328	none
+liquid smoke	4601			0.323	none
+meat	4592			0.495	none
+golden raisin	4555	168164	Raisins, golden, seedless	0.652	overlap
+leek	4553	169246	Leeks, (bulb and lower leaf-portion), raw	1.0	exact
+sauerkraut	4512	169279	Sauerkraut, canned, solids and liquids	1.0	exact
+prepared horseradish	4509	173472	Horseradish, prepared	0.99	overlap
+tomato puree	4504			0.328	none
+hazelnut	4499	169827	Hazelnuts, beaked (Northern Plains Indians)	1.0	exact
+semisweet chocolate chip	4497	170272	Chocolate, dark, 60-69% cacao solids	0.8	alias
+beef stock	4484			0.323	none
+ice water	4481			0.26	none
+marshmallow	4447			0.49	none
+boneless skinless chicken breast halve	4435			0.276	none
+apple cider	4433			0.323	none
+mozzarella	4425			0.323	none
+flat leaf parsley	4423			0.24	none
+bourbon	4409			0.03	none
+butter or oleo	4400			0.24	none
+onion salt	4398			0.343	none
+mustard seed	4393			0.485	none
+squeezed lemon juice	4388	167747	Lemon juice, raw	1.0	exact
+pork and bean	4386			0.39	none
+cold butter	4357			0.323	none
+red kidney bean	4351			0.495	none
+vegetable shortening	4348			0.48	none
+cashew	4348			0.338	none
+poppy seed	4346	171330	Spices, poppy seed	0.657	overlap
+creamed corn	4335			0.255	none
+egg noodle	4334			0.48	none
+condensed milk	4326			0.42	none
+miracle whip	4321			0.156	none
+romaine lettuce	4302			0.405	none
+butternut squash	4301	169295	Squash, winter, butternut, raw	0.8	alias
+rum	4299			0.18	none
+pork tenderloin	4287			0.323	none
+long grain rice	4253			0.419	none
+rice wine vinegar	4212			0.49	none
+caster sugar	4210			0.343	none
+sake	4208			0.24	none
+medium red onion	4207			0.343	none
+sweet onion	4195	170000	Onions, raw	1.0	exact
+taco seasoning mix	4188			0.58	none
+noodle	4186	168905	Noodles, chinese, chow mein	1.0	exact
+pumpkin puree	4148			0.343	none
+wesson oil	4144			0.323	none
+green pea	4142	170419	Peas, green, raw	0.672	overlap
+wheat germ	4115	168892	Wheat germ, crude	1.0	exact
+minute rice	4109			0.328	none
+instant vanilla pudding	4094			0.52	none
+radish	4073	169276	Radishes, raw	1.0	exact
+quinoa	4044	168917	Quinoa, cooked	1.0	exact
+topping	4044	168758	Toppings, strawberry	1.0	exact
+arugula	4023	169387	Arugula, raw	1.0	exact
+lukewarm water	4013			0.26	none
+garam masala	4005			0.157	none
+roma tomato	4004			0.328	none
+sunflower seed	4003	170155	Seeds, sunflower seed butter, without salt	0.8	alias
+hoisin sauce	3996			0.385	none
+strips bacon	3987			0.263	none
+fruit	3984			0.495	none
+baby carrot	3975	168568	Carrots, baby, raw	0.672	overlap
+cracker crumb	3949			0.328	none
+green olive	3922			0.26	none
+mango	3880	169910	Mangos, raw	1.0	exact
+semisweet chocolate	3879	167976	Candies, semisweet chocolate	0.657	overlap
+oyster sauce	3875			0.385	none
+baking pwdr	3841			0.19	none
+grape tomato	3822			0.328	none
+crescent roll	3815	172795	Rolls, french	0.8	alias
+unsweetened applesauce	3814			0.24	none
+bittersweet chocolate	3806			0.24	none
+chicken wing	3777			0.323	none
+quick oat	3764			0.38	none
+kalamata olive	3757			0.24	none
+dark rum	3743			0.24	none
+prosciutto	3730			0.03	none
+juice of lemon	3726			0.51	none
+yellow squash	3717	168040	Squash, Indian, raw (Navajo)	1.0	exact
+yogurt	3711	171284	Yogurt, plain, whole milk	1.0	exact
+red potato	3707			0.333	none
+lime zest	3698			0.343	none
+olive	3696	169094	Olives, ripe, canned (small-extra large)	1.0	exact
+orange juice concentrate	3693			0.495	none
+butterscotch chip	3670			0.323	none
+small zucchini	3664			0.25	none
+tabasco	3656			0.147	none
+pizza sauce	3637			0.323	none
+white cake mix	3634			0.404	none
+lemon pepper	3629			0.26	none
+fennel seed	3593	171323	Spices, fennel seed	0.657	overlap

@@ -1,0 +1,42 @@
+@prefix fo: <http://foodobert.org/ontology#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Activities referenced by prov:wasGeneratedBy on reified assertions in kg_*.nt
+# (src/kg/build_kg.py). Reification is used because rdflib has no RDF-star.
+
+fo:run_parser_v1 a prov:Activity ;
+    rdfs:label "Ingredient state parsing (hasState)" ;
+    prov:wasAssociatedWith fo:agent_build_kg ;
+    prov:used fo:src_recipes_clean ;
+    dcterms:description "Word-list match of preparation states (chopped, minced, ...) in ingredient phrases. Fixed confidence 0.9." .
+
+fo:run_weak_cuisine_v1 a prov:Activity ;
+    rdfs:label "Weak cuisine labelling (belongsToCuisine)" ;
+    prov:wasAssociatedWith fo:agent_build_kg ;
+    prov:used fo:src_recipes_clean ;
+    dcterms:description "Keyword/heuristic cuisine label from src/extraction/cuisine.py. Weak, unaudited labels. Confidence = min(1, 0.4 + 0.2 * heuristic score)." .
+
+fo:run_gazetteer_v1 a prov:Activity ;
+    rdfs:label "Utensil gazetteer match (usesUtensil)" ;
+    prov:wasAssociatedWith fo:agent_build_kg ;
+    prov:used fo:src_recipes_clean ;
+    dcterms:description "Gazetteer match (UTENSIL_GAZETTEER) in instruction text. Fixed confidence 0.8." .
+
+# Rule-derived facts (not reified): hasDietaryAttribute Vegan / Vegetarian / GlutenFree
+fo:run_dietary_rules_v1 a prov:Activity ;
+    rdfs:label "Dietary attribute rules (hasDietaryAttribute)" ;
+    prov:wasAssociatedWith fo:agent_build_kg ;
+    prov:used fo:lexicon_ingredient_category ;
+    dcterms:description "Rules mirroring the OWL definitions of VeganRecipe, VegetarianRecipe and GlutenFreeRecipe, applied to the rule-based ingredient category lexicon (src/kg/lexicon.py). Ingredients in OtherFood count as unclassified, so rules can say 'yes' where HermiT says 'unknown'." .
+
+fo:agent_build_kg a prov:SoftwareAgent ;
+    rdfs:label "src/kg/build_kg.py" .
+
+fo:src_recipes_clean a prov:Entity ;
+    rdfs:label "data/processed/recipes_clean.jsonl (20K random sample, seed 13)" .
+
+fo:lexicon_ingredient_category a prov:Entity ;
+    rdfs:label "src/kg/lexicon.py rule-based category lexicon" .

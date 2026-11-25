@@ -1,0 +1,2455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:nodeID="Ne79e33d0c1b9409aa7779790f79588c8">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdf:rest rdf:nodeID="N62766a65253d4b79827f3ca18d621494"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>hasDuration</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment>Duration in minutes.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_mixed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>mixed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_bottle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>bottle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_kilogram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>kilogram</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#PlantProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PlantProduct</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#FoodCategory"/>
+    <rdfs:comment>Ingredient of plant origin.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_roasting_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>roasting pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne27b5639aeb4482c937bddf4197882ed">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdf:rest rdf:nodeID="N9c1288f213c74a3287ed1bc4611f6d06"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#GlutenSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GlutenSource</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>Ingredient containing gluten (wheat, barley, rye ...).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02e4932a2f3f425f9ecfa53d5661f77e">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdf:rest rdf:nodeID="N59e5f27a1a464dc5b2ee2503d225ca6b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_cake_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>cake pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#usesUtensil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>usesUtensil</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:comment>Utensil mentioned in a step.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_stew">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>stew</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#usesProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>usesProcess</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Cooking process mentioned in a step.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_measuring_spoon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>measuring spoon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_plastic_wrap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>plastic wrap</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#BakingIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>BakingIngredient</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Leaveners, cocoa, chocolate, thickeners.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#StateTransition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>StateTransition</rdfs:label>
+    <rdfs:comment>Reified edge of the procedural state graph: fromState --viaProcess--&gt; toState.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="Nf9211120651f46a98813dc2a33b8f787"/>
+    <rdfs:subClassOf rdf:nodeID="N5d818b65410947bf9b3bb9ac718c5412"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#GlutenFree">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DietaryAttribute"/>
+    <rdfs:label>GlutenFree</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#AnimalProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AnimalProduct</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#FoodCategory"/>
+    <owl:equivalentClass rdf:nodeID="N0764f74410a848ef8d487e1b2444b14d"/>
+    <rdfs:comment>Any ingredient of animal origin.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff7e8ecb942741f5b4832d12cb8c09b5">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#DietaryAttribute"/>
+    <rdf:rest rdf:nodeID="N658e9dea90524a00af04e4a8843e0a61"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_toothpick">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>toothpick</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N022cbdb983844444bd36d4d61b8d79b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#containsIngredient"/>
+    <owl:allValuesFrom rdf:nodeID="N45ec43685f414396805b2da0d2c9c6de"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_jar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>jar</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_bake">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>bake</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_cutting_board">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>cutting board</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_pur_ed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>puréed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_ear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>ear</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_reduced">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>reduced</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_box">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>box</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_greek">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Greek</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_heavily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>heavily</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb6cac9ac6374695a134450dbfb8c1b0">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_trimmed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>trimmed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#confidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>confidence</rdfs:label>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment>Confidence of a reified assertion.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_poached">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>poached</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_skewers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>skewers</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_blended">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>blended</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_grated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>grated</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_baking_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>baking pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_mix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>mix</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_grill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>grill</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasQuantity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>hasQuantity</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment>Numeric quantity of a specification.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_bunch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>bunch</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_chopped">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>chopped</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_tablespoon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>tablespoon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_slice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>slice</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_rinsed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>rinsed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Recipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Recipe</rdfs:label>
+    <rdfs:comment>A cooking recipe (document-level entity).</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="Na5947263b69f4f5496e81a8463a90c9b"/>
+    <rdfs:subClassOf rdf:nodeID="Nf30b5ae61383463a9d1ac36ac51a7624"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Egg">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Egg</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Eggs and egg products (including mayonnaise).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#processOfStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>processOfStep</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:comment>Inverse of usesProcess.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#usesProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_coat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>coat</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_parboiling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>parboiling</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na7f69f399f3c42a8a5b884f0dd268c6e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N7f8cae16cadd4c1da0ab42882a5b74c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_baking_dish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>baking dish</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_carton">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>carton</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_saut_ed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>sautéed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N67b16c6c8d5a4672b1168f279b7613a5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#containsIngredient"/>
+    <owl:allValuesFrom rdf:nodeID="Ne9a4333d036f4dc782482e23f25c93d0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#toState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>toState</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#StateTransition"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:comment>Target state of a transition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_lightly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>lightly</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_frozen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>frozen</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_browned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>browned</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_spatula">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>spatula</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_mince">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>mince</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Utensil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Utensil</rdfs:label>
+    <rdfs:comment>Cooking equipment.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_sliced">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>sliced</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_griddle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>griddle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>hasStep</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:comment>Recipe has an instruction step.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_deboned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>deboned</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#HeatControlProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>HeatControlProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: heat_control.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_broil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>broil</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_press">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>press</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd681321cedc14a08afc44d7efbc23398">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdf:rest rdf:nodeID="N02e4932a2f3f425f9ecfa53d5661f77e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_drain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>drain</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#VeganRecipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>VeganRecipe</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:subClassOf rdf:nodeID="Ne33283b6bf4740f58cc54058d5320d89"/>
+    <rdfs:comment>Recipe whose (closed) ingredient list has no animal product.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N417e63e3678f44f18d7f880316477609"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcterms:title>FoodoBERT Recipe Ontology</dcterms:title>
+    <dcterms:creator>Shivanshu Kumar Singh</dcterms:creator>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <rdfs:comment>Ontology for recipes: reified ingredient specifications, procedural steps, state transitions and reasoner-derived dietary attributes. Built with SAMOD (test-driven: every Week-5 competency question is a SPARQL test).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#refersToIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>refersToIngredient</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>The ingredient a specification is about.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_debone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>debone</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nextStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:label>nextStep</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:comment>Immediate successor step.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="http://foodobert.org/ontology#precedes"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N84d9b556193b42fbb820668ac8f2aa30">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Dairy"/>
+    <rdf:rest rdf:nodeID="N15fc80e82762489bb8dd8f52d7fcd412"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#stateOfSpecification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>stateOfSpecification</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:comment>Inverse of hasState.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#hasState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_wooden_spoon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>wooden spoon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#amountPer100g">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>amountPer100g</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#NutrientAmount"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment>Nutrient amount per 100 g.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_deveined">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>deveined</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97e1ee0bda2a466a81e2a5b4d3bfe033">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nf8235164004c4d4893ac16ca08b1f4e5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_fiber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Fiber</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_ounce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>ounce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#ingredientOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>ingredientOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#containsIngredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_american">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>American</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c4522a2bc1540fa881d6e327aafae75">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#refersToIngredient"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf30b5ae61383463a9d1ac36ac51a7624">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#hasStep"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_fried">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>fried</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_coated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>coated</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_sprinkle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>sprinkle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_plate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>plate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#NonVeganRecipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>NonVeganRecipe</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:comment>Recipe with at least one animal-product ingredient (open-world safe).</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="Nd3796703d0f34188b786d0d7fb3b9552"/>
+    <owl:disjointWith rdf:resource="http://foodobert.org/ontology#VeganRecipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_preheat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>preheat</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_thinly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>thinly</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_cookie_sheet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>cookie sheet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#canonicalName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>canonicalName</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment>Normalised ingredient name.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_shred">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>shred</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasTemperature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>hasTemperature</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment>Temperature in the step text (as written).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrientAmountOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>nutrientAmountOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#NutrientAmount"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>Inverse of hasNutrientAmount.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#hasNutrientAmount"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_bowl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>bowl</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_handful">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>handful</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_score">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>score</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_minced">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>minced</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_combined">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>combined</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#OilFat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>OilFat</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Cooking oils and plant fats.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd7c15210a7d44476ac9bd536cec4a0fb">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdf:rest rdf:nodeID="Nc2fc3ff3cb1d42d9ad9d72b5afb24e02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_stovetop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>stovetop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne61e55cdc33246b2af0dbd51651ec484">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Egg"/>
+    <rdf:rest rdf:nodeID="N641cb824b1604baba1bdc28afb0f908f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_rest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>rest</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>hasState</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:comment>Preparation state stated on the ingredient line.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3db7eb1a83464ff6a52b87507bc07def">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdf:rest rdf:nodeID="N2e41ddb8cf50413e80787d2681667692"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Seafood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Seafood</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Fish and shellfish.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5d818b65410947bf9b3bb9ac718c5412">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#toState"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_cheesecloth">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>cheesecloth</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_combine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>combine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_tongs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>tongs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#support">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>support</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#StateTransition"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:comment>Number of recipes supporting the transition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_casserole_dish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>casserole dish</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_whipped">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>whipped</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_saucepan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>saucepan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne33283b6bf4740f58cc54058d5320d89">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#hasDietaryAttribute"/>
+    <owl:hasValue rdf:resource="http://foodobert.org/ontology#Vegan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#previousStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>previousStep</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#nextStep"/>
+    <rdfs:comment>Immediate predecessor step.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_ramekin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>ramekin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#CookingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CookingProcess</rdfs:label>
+    <rdfs:comment>A cooking action/technique (bake, saute ...).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_peel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>peel</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3796703d0f34188b786d0d7fb3b9552">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6b41f944857d4274ba87e89fc71e9ab4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_loaf_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>loaf pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N658e9dea90524a00af04e4a8843e0a61">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdf:rest rdf:nodeID="N90404ecabe55434492c3a8ecfa5777df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_burner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>burner</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_uncooked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>uncooked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e41ddb8cf50413e80787d2681667692">
+    <rdf:first rdf:nodeID="N3146e178217a46c7b6e2e660e2550623"/>
+    <rdf:rest rdf:nodeID="N8613426318db4a8c85222ea83a6394c7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_quartered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>quartered</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_braise">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>braise</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_double_boiler">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>double boiler</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5410ae43c3ac4d96b49413cad9f6f315">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#GlutenFreeIngredient"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#isIngredientSpecOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>isIngredientSpecOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:comment>Inverse of hasIngredient.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#hasIngredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_fresh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>fresh</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#TextureProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TextureProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: texture.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_dash">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>dash</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_grill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>grill</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_dice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>dice</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#GlutenFreeRecipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GlutenFreeRecipe</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:subClassOf rdf:nodeID="Nc3362a80c6ad4f139df75d12d59d5014"/>
+    <rdfs:comment>Recipe whose (closed) ingredient list contains only known gluten-free ingredients.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N273ac7d236a948168f6155fc2156c861"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_crumble">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>crumble</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_strain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>strain</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f8c1d798bfc4c77b7e0f1569510c244">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#containsIngredient"/>
+    <owl:someValuesFrom rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_cool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>cool</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na4249e1a89104277b8b7e53c140858c5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#hasDietaryAttribute"/>
+    <owl:hasValue rdf:resource="http://foodobert.org/ontology#Vegetarian"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_ground">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>ground</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_thicken">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>thicken</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_soak">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>soak</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#stepOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>stepOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#hasStep"/>
+    <rdfs:comment>The recipe a step belongs to.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#SpiceHerb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SpiceHerb</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Spices, herbs, flavourings and salt.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisineOfRecipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>cuisineOfRecipe</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:comment>Inverse of belongsToCuisine.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#belongsToCuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_stick">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>stick</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc07b7c962a8e4cb28abe675ee4f12bc6">
+    <rdf:first rdf:nodeID="N022cbdb983844444bd36d4d61b8d79b1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_pressure_cooker">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>pressure cooker</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_roasted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>roasted</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_peeled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>peeled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_knife">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>knife</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_finely">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>finely</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_marinated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>marinated</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_mash">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>mash</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_caramelise">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>caramelise</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Dairy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Dairy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Milk and milk products.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#CookingStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CookingStep</rdfs:label>
+    <rdfs:comment>One instruction step of a recipe.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#VegetarianRecipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>VegetarianRecipe</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:subClassOf rdf:nodeID="Na4249e1a89104277b8b7e53c140858c5"/>
+    <rdfs:comment>Recipe whose (closed) ingredient list has no meat, seafood or animal-derived additive.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N3015dceb4ca645fba4bab9112fedd41e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_package">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>package</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#stepIndex">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>stepIndex</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:comment>Zero-based position of a step in its recipe.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_cooled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>cooled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_indian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Indian</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_chop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>chop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_food_processor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>food processor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_cup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>cup</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0eb98f09a2ee426892a8b549f3d4ee87">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Seafood"/>
+    <rdf:rest rdf:nodeID="N84d9b556193b42fbb820668ac8f2aa30"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3362a80c6ad4f139df75d12d59d5014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#hasDietaryAttribute"/>
+    <owl:hasValue rdf:resource="http://foodobert.org/ontology#GlutenFree"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_flambe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>flambe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_strained">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>strained</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea5e24473a874772b9229298e2381792">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N1bed764b09fa429ea32038af93dccfb4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Honey">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Honey</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Honey.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_fat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Fat</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#NutSeed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>NutSeed</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Nuts and seeds.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_milligram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>milligram</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_teaspoon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>teaspoon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_paring_knife">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>paring knife</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff7ac49a4db64e1bacf4b71c0f2c17e2">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdf:rest rdf:nodeID="N45b3398de5ff46a3a357a31ba60f8b15"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_sifted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>sifted</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_deglazing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>deglazing</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_wok">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>wok</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N273ac7d236a948168f6155fc2156c861">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N49b5a3b63a214f99a1b4d3f9a54d50ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_julienned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>julienned</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_carbohydrate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Carbohydrate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_garnish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>garnish</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_simmer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>simmer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_thickened">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>thickened</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_thawed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>thawed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#DietaryAttribute">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>DietaryAttribute</rdfs:label>
+    <rdfs:comment>A dietary property (Vegan, Vegetarian, GlutenFree).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_stockpot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>stockpot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_fillet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>fillet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_room_temperature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>room temperature</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_sift">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>sift</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_drop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>drop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_baking_sheet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>baking sheet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_measuring_cup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>measuring cup</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>hasIngredient</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:comment>Recipe uses an ingredient specification.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_trim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>trim</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_stir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>stir</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_dutch_oven">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>dutch oven</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb1eb674ca1f046568c54a5234903f353">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdf:rest rdf:nodeID="Nfb6cac9ac6374695a134450dbfb8c1b0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_boiled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>boiled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_chilled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>chilled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_fry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdfs:label>fry</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#ofNutrient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>ofNutrient</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#NutrientAmount"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:comment>Which nutrient an amount is for.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf8235164004c4d4893ac16ca08b1f4e5">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdf:rest rdf:nodeID="Ne27b5639aeb4482c937bddf4197882ed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_crock_pot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>crock pot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5947263b69f4f5496e81a8463a90c9b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#hasIngredient"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Vegetarian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DietaryAttribute"/>
+    <rdfs:label>Vegetarian</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_cubed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>cubed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_oven">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>oven</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#fromState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>fromState</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#StateTransition"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:comment>Source state of a transition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_stove">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>stove</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_seared">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>seared</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#NutrientAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>NutrientAmount</rdfs:label>
+    <rdfs:comment>Amount of a nutrient per 100 g of an ingredient.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_strainer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>strainer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_soaked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>soaked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_blender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>blender</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_crumbled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>crumbled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_head">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>head</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Meat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Meat</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Meat and meat products (beef, pork, poultry, cured meats).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Sweetener">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Sweetener</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Sugars, syrups and sweet preserves.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_braised">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>braised</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_halve">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>halve</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_pot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>pot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_caramelized">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>caramelized</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Beverage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Beverage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Liquids: juices, wines, spirits, broths.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_box_grater">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>box grater</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_cored">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>cored</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_fluid_ounce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>fluid ounce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#substitutableWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:label>substitutableWith</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>Plausible substitute (symmetric); populated in Week 13.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_hand_mixer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>hand mixer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31cfea2daff1406faa644c8cf04eaac7">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#AnimalDerivedOther"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_smoked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>smoked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>hasUnit</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:comment>Unit of measure of a specification.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_microwave">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>microwave</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_refrigerate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>refrigerate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasNutrientAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>hasNutrientAmount</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#NutrientAmount"/>
+    <rdfs:comment>Links an ingredient to a nutrient amount per 100 g.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_dried">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>dried</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_seasoned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>seasoned</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_pie_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>pie pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_slotted_spoon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>slotted spoon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensilOfStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>utensilOfStep</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:comment>Inverse of usesUtensil.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#usesUtensil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_grate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>grate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ecb8f3b872a49d883a50f5596c5d2b3">
+    <rdf:first rdf:nodeID="N3146e178217a46c7b6e2e660e2550623"/>
+    <rdf:rest rdf:nodeID="Nda53f0163a724bde9d692e3c4ffface8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#FoodCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>FoodCategory</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>Group of ingredients; individuals are ingredients of that group.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_deep_fry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdfs:label>deep-fry</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_core">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>core</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_simmered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>simmered</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_crushed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>crushed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_halved">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>halved</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_gallon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>gallon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_grater">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>grater</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_mixing_bowl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>mixing bowl</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#containsIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>containsIngredient</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>Derived: recipe contains ingredient (chain hasIngredient o refersToIngredient).</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="N9ac0d4f625c04ff9ba759ed574013daa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_roughly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>roughly</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95b4bc5c130841308e5fb70cc4e7717a">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#GlutenSource"/>
+    <rdf:rest rdf:nodeID="N5410ae43c3ac4d96b49413cad9f6f315"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#dietaryAttributeOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>dietaryAttributeOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#DietaryAttribute"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:comment>Inverse of hasDietaryAttribute.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#hasDietaryAttribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_frying_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>frying pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_thermometer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>thermometer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_pint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>pint</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#hasDietaryAttribute">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>hasDietaryAttribute</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#DietaryAttribute"/>
+    <rdfs:comment>Reasoner-derived dietary attribute.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_pinch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>pinch</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_toss">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>toss</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_skewer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>skewer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#precedes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label>precedes</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:comment>Transitive step ordering.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_parchment_paper">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>parchment paper</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#viaProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>viaProcess</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#StateTransition"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Process that effects a transition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_saut">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdfs:label>sauté</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_deglaze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>deglaze</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3146e178217a46c7b6e2e660e2550623">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#containsIngredient"/>
+    <owl:someValuesFrom rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N45ec43685f414396805b2da0d2c9c6de">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="http://foodobert.org/ontology#NonVegetarianIngredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_parboiled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>parboiled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_beat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>beat</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_marinate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>marinate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#MoistHeatProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>MoistHeatProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: moist_heat.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_grind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>grind</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_quart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>quart</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_crockpot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>crockpot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_blanched">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>blanched</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_liter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>liter</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90404ecabe55434492c3a8ecfa5777df">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#NutrientAmount"/>
+    <rdf:rest rdf:nodeID="N56b0827fed554cef93a4e6c59f4971ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_pound">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>pound</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#NonVegetarianIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>NonVegetarianIngredient</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Meat, seafood or animal-derived (gelatin, stock) ingredient.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="Na7f69f399f3c42a8a5b884f0dd268c6e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Ingredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Ingredient</rdfs:label>
+    <rdfs:comment>A food item, independent of any recipe.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_pur_e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>purée</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#belongsToCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>belongsToCuisine</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:comment>Cuisine of a recipe (weak label).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_grilled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>grilled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#GlutenFreeIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GlutenFreeIngredient</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#Ingredient"/>
+    <rdfs:comment>Ingredient known to contain no gluten.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_raw">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>raw</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_baked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>baked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_shallow_fry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdfs:label>shallow-fry</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_peeler">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>peeler</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_fold">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>fold</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N50498526a9144140a753e531b071bd30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb1eb674ca1f046568c54a5234903f353"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_milliliter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>milliliter</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_broiler">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>broiler</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncceca033d1ca49f796e909b7db05a9e9">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdf:rest rdf:nodeID="Na64388546e654a22b6052af8e9fb4192"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_steamer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>steamer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_chef_s_knife">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>chef's knife</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb7f082a6cc94817949add845d7dcc62">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdf:rest rdf:nodeID="Nd7c15210a7d44476ac9bd536cec4a0fb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_serve">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>serve</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_zester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>zester</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_casserole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>casserole</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_chinese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Chinese</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#specAffectedByStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>specAffectedByStep</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:comment>Inverse of affectsSpecification.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://foodobert.org/ontology#affectsSpecification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_thai">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Thai</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_immersion_blender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>immersion blender</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_bag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>bag</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b1f98ec926b4670b52b8182d7680fab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N95b4bc5c130841308e5fb70cc4e7717a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_poach">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>poach</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_clove">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>clove</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_blend">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>blend</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#FinishingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>FinishingProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: finishing.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#IngredientSpecification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>IngredientSpecification</rdfs:label>
+    <rdfs:comment>Reified per-recipe use of an ingredient: carries quantity, unit and state.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N6c4522a2bc1540fa881d6e327aafae75"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_julienne">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>julienne</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_whip">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>whip</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_slice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>slice</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_french">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>French</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Grain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Grain</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Cereals, flours, pasta, bread.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_cube">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>cube</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N417e63e3678f44f18d7f880316477609">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N3db7eb1a83464ff6a52b87507bc07def"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_cooked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>cooked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_stalk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>stalk</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_whisked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>whisked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_pre_cooked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>pre-cooked</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#transformsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>transformsTo</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:comment>Direct state transition (acyclic by construction, see state_graph).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_knead">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>knead</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Nutrient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Nutrient</rdfs:label>
+    <rdfs:comment>A nutrient (energy, protein ...), values come from USDA FoodData Central.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#FatCookingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>FatCookingProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: fat_cooking.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_kneaded">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>kneaded</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ac0d4f625c04ff9ba759ed574013daa">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#hasIngredient"/>
+    <rdf:rest rdf:nodeID="N24d8f846485a480c845ed37cbbd20ae4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Legume">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Legume</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Beans, lentils, peas, soy products.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_canned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>canned</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_skillet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>skillet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#resultsInState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>resultsInState</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:comment>State the affected ingredient is in after the step.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_piece">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>piece</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_melted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>melted</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#DryHeatProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>DryHeatProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: dry_heat.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_can">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>can</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_sprig">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>sprig</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_brown">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>brown</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_pureed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>pureed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_softened">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>softened</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Unit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Unit</rdfs:label>
+    <rdfs:comment>A measurement unit.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf9211120651f46a98813dc2a33b8f787">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#fromState"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_italian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Italian</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_whisk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>whisk</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_drained">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>drained</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_shredded">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>shredded</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_steamed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>steamed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#CuttingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CuttingProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: cutting.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_quarter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdfs:label>quarter</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Vegetable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Vegetable</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Vegetables and fungi.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N49b5a3b63a214f99a1b4d3f9a54d50ac">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdf:rest rdf:nodeID="N2ecb8f3b872a49d883a50f5596c5d2b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_sieve">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>sieve</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_energy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Energy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb439838259304d4d8170ef242aab369c">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#AnimalDerivedOther"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24d8f846485a480c845ed37cbbd20ae4">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#refersToIngredient"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_pie_plate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>pie plate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9a4333d036f4dc782482e23f25c93d0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_diced">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>diced</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#affectsSpecification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>affectsSpecification</rdfs:label>
+    <rdfs:domain rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdfs:range rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdfs:comment>The step acts on this ingredient specification.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_container">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>container</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Condiment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Condiment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Sauces, vinegars, pastes.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_roast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>roast</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_broiled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>broiled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_reduce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>reduce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_colander">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>colander</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_whisk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>whisk</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_mashed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>mashed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_blanch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>blanch</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68220784c29842f083d1dd280aa82c5f">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Seafood"/>
+    <rdf:rest rdf:nodeID="Nb439838259304d4d8170ef242aab369c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_mixer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>mixer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_gram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>gram</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#IngredientState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>IngredientState</rdfs:label>
+    <rdfs:comment>A preparation/processing state of an ingredient (chopped, melted ...).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a912b7da6f2478ea1b1d61c101f7232">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Honey"/>
+    <rdf:rest rdf:nodeID="N1b5977eb182b4e30a86db8e643903e4a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f8cae16cadd4c1da0ab42882a5b74c1">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Meat"/>
+    <rdf:rest rdf:nodeID="N68220784c29842f083d1dd280aa82c5f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_sheet_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>sheet pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0764f74410a848ef8d487e1b2444b14d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nb2023767fcd94f668eac4dbffcdb45a4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_sodium">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Sodium</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_deep_fryer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>deep fryer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf0259405be5b4cdd9dd513dae76182f6">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#StateTransition"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Fruit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Fruit</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#PlantProduct"/>
+    <rdfs:comment>Fruit (botanical fruit incl. tomato).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_beaten">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>beaten</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_grease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>grease</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_levelled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>levelled</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_pan_fry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdfs:label>pan-fry</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_freeze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>freeze</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_crush">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdfs:label>crush</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6906990207d64f0497018d3271bd3bc8">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdf:rest rdf:nodeID="Ne79e33d0c1b9409aa7779790f79588c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#MixingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>MixingProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: mixing.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N452a649b115b47639d995e4c0beec63a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nfe9c0ed7617e4f25854ad394d1a6d3a8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1b5977eb182b4e30a86db8e643903e4a">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#AnimalDerivedOther"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe9c0ed7617e4f25854ad394d1a6d3a8">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Meat"/>
+    <rdf:rest rdf:nodeID="N6c81017f9e624a33abc6ab44ffaeac4c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_pestle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>pestle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Vegan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DietaryAttribute"/>
+    <rdfs:label>Vegan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_packed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>packed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#PreparationProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PreparationProcess</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#CookingProcess"/>
+    <rdfs:comment>Technique family: preparation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_instant_pot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>instant pot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_protein">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Protein</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_slow_cooker">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>slow cooker</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_stuffed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>stuffed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N45b3398de5ff46a3a357a31ba60f8b15">
+    <rdf:first rdf:nodeID="N3146e178217a46c7b6e2e660e2550623"/>
+    <rdf:rest rdf:nodeID="Nc07b7c962a8e4cb28abe675ee4f12bc6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#Cuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Cuisine</rdfs:label>
+    <rdfs:comment>A regional cuisine.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N15fc80e82762489bb8dd8f52d7fcd412">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Egg"/>
+    <rdf:rest rdf:nodeID="N8a912b7da6f2478ea1b1d61c101f7232"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_whole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>whole</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_mortar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>mortar</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_stand_mixer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>stand mixer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_boil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>boil</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_chill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdfs:label>chill</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8613426318db4a8c85222ea83a6394c7">
+    <rdf:first rdf:nodeID="N67b16c6c8d5a4672b1168f279b7613a5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_toasted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>toasted</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_stir_fried">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>stir-fried</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc2fc3ff3cb1d42d9ad9d72b5afb24e02">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#CookingStep"/>
+    <rdf:rest rdf:nodeID="Ncceca033d1ca49f796e909b7db05a9e9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N641cb824b1604baba1bdc28afb0f908f">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Honey"/>
+    <rdf:rest rdf:nodeID="N31cfea2daff1406faa644c8cf04eaac7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_flour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>flour</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1bed764b09fa429ea32038af93dccfb4">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdf:rest rdf:nodeID="N6906990207d64f0497018d3271bd3bc8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_line">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>line</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_mexican">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Mexican</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#cuisine_japanese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Cuisine"/>
+    <rdfs:label>Japanese</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6d497461bc84fc285c1d451bf9122f4">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#TextureProcess"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#AnimalDerivedOther">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AnimalDerivedOther</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#AnimalProduct"/>
+    <rdfs:comment>Other animal-derived items (gelatin, bone/meat stock, rennet).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_toast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>toast</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2616dc4bc11d49d0973c21c28063d7c5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://foodobert.org/ontology#containsIngredient"/>
+    <owl:allValuesFrom rdf:resource="http://foodobert.org/ontology#GlutenFreeIngredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_parboil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>parboil</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_cream">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdfs:label>cream</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2023767fcd94f668eac4dbffcdb45a4">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Meat"/>
+    <rdf:rest rdf:nodeID="N0eb98f09a2ee426892a8b549f3d4ee87"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59e5f27a1a464dc5b2ee2503d225ca6b">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#FinishingProcess"/>
+    <rdf:rest rdf:nodeID="Na6d497461bc84fc285c1d451bf9122f4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_rinse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>rinse</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_coarsely">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>coarsely</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_stir_fry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#FatCookingProcess"/>
+    <rdfs:label>stir-fry</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#OtherFood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>OtherFood</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://foodobert.org/ontology#FoodCategory"/>
+    <rdfs:comment>Unclassified ingredient (fallback).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_steam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#MoistHeatProcess"/>
+    <rdfs:label>steam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#state_pitted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#IngredientState"/>
+    <rdfs:label>pitted</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_season">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>season</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_muffin_pan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>muffin pan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_aluminum_foil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>aluminum foil</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_ladle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>ladle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_dust">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>dust</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_rolling_pin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>rolling pin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_sear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#DryHeatProcess"/>
+    <rdfs:label>sear</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N852950ff7f6145ff82d2aa268a72e019">
+    <rdf:first rdf:nodeID="N4f8c1d798bfc4c77b7e0f1569510c244"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#utensil_muffin_tin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdfs:label>muffin tin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_caramelize">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#HeatControlProcess"/>
+    <rdfs:label>caramelize</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na64388546e654a22b6052af8e9fb4192">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Utensil"/>
+    <rdf:rest rdf:nodeID="Nff7e8ecb942741f5b4832d12cb8c09b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#proc_stuff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#PreparationProcess"/>
+    <rdfs:label>stuff</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda53f0163a724bde9d692e3c4ffface8">
+    <rdf:first rdf:nodeID="N2616dc4bc11d49d0973c21c28063d7c5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56b0827fed554cef93a4e6c59f4971ac">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdf:rest rdf:nodeID="Nf0259405be5b4cdd9dd513dae76182f6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3df67a63a8c04cef9577f1e006fa2b79">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Dairy"/>
+    <rdf:rest rdf:nodeID="Ne61e55cdc33246b2af0dbd51651ec484"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3015dceb4ca645fba4bab9112fedd41e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nff7ac49a4db64e1bacf4b71c0f2c17e2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N62766a65253d4b79827f3ca18d621494">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#CuttingProcess"/>
+    <rdf:rest rdf:nodeID="N19261b0082bd456cadb8a95155a5ebe7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#unit_envelope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Unit"/>
+    <rdfs:label>envelope</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foodobert.org/ontology#nutrient_sugar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://foodobert.org/ontology#Nutrient"/>
+    <rdfs:label>Sugar</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c81017f9e624a33abc6ab44ffaeac4c">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Seafood"/>
+    <rdf:rest rdf:nodeID="N3df67a63a8c04cef9577f1e006fa2b79"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b41f944857d4274ba87e89fc71e9ab4">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#Recipe"/>
+    <rdf:rest rdf:nodeID="N852950ff7f6145ff82d2aa268a72e019"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9c1288f213c74a3287ed1bc4611f6d06">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#IngredientSpecification"/>
+    <rdf:rest rdf:nodeID="Nfb7f082a6cc94817949add845d7dcc62"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19261b0082bd456cadb8a95155a5ebe7">
+    <rdf:first rdf:resource="http://foodobert.org/ontology#MixingProcess"/>
+    <rdf:rest rdf:nodeID="Nd681321cedc14a08afc44d7efbc23398"/>
+  </rdf:Description>
+</rdf:RDF>

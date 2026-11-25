@@ -1,0 +1,2689 @@
+{
+ "salt": {
+  "fdc_id": "173468",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 38758.0,
+   "Protein": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "sugar": {
+  "fdc_id": "169655",
+  "per100g": {
+   "Protein": 0.0,
+   "Sodium": 1.0,
+   "Fat": 0.0,
+   "Energy": 387.0,
+   "Sugar": 99.8,
+   "Carbohydrate": 99.98,
+   "Fiber": 0.0
+  }
+ },
+ "butter": {
+  "fdc_id": "173410",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 643.0,
+   "Energy": 717.0,
+   "Fat": 81.11,
+   "Carbohydrate": 0.06,
+   "Protein": 0.85,
+   "Sugar": 0.06
+  }
+ },
+ "egg": {
+  "fdc_id": "171287",
+  "per100g": {
+   "Energy": 143.0,
+   "Protein": 12.56,
+   "Sodium": 142.0,
+   "Sugar": 0.37,
+   "Fat": 9.51,
+   "Carbohydrate": 0.72,
+   "Fiber": 0.0
+  }
+ },
+ "flour": {
+  "fdc_id": "168893",
+  "per100g": {
+   "Fat": 2.5,
+   "Carbohydrate": 71.97,
+   "Energy": 340.0,
+   "Sugar": 0.41,
+   "Protein": 13.21,
+   "Fiber": 10.7,
+   "Sodium": 2.0
+  }
+ },
+ "water": {
+  "fdc_id": "174158",
+  "per100g": {
+   "Protein": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 2.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "milk": {
+  "fdc_id": "172225",
+  "per100g": {
+   "Protein": 3.21,
+   "Fiber": 0.0,
+   "Fat": 3.31,
+   "Carbohydrate": 4.88,
+   "Energy": 62.0,
+   "Sugar": 4.88,
+   "Sodium": 105.0
+  }
+ },
+ "onion": {
+  "fdc_id": "170000",
+  "per100g": {
+   "Sugar": 4.24,
+   "Fat": 0.1,
+   "Carbohydrate": 9.34,
+   "Energy": 40.0,
+   "Protein": 1.1,
+   "Fiber": 1.7,
+   "Sodium": 4.0
+  }
+ },
+ "pepper": {
+  "fdc_id": "170931",
+  "per100g": {
+   "Fat": 3.26,
+   "Sugar": 0.64,
+   "Carbohydrate": 63.95,
+   "Energy": 251.0,
+   "Protein": 10.39,
+   "Fiber": 25.3,
+   "Sodium": 20.0
+  }
+ },
+ "garlic": {
+  "fdc_id": "169230",
+  "per100g": {
+   "Carbohydrate": 33.06,
+   "Energy": 149.0,
+   "Sugar": 1.0,
+   "Fiber": 2.1,
+   "Sodium": 17.0,
+   "Protein": 6.36,
+   "Fat": 0.5
+  }
+ },
+ "vanilla": {
+  "fdc_id": "173471",
+  "per100g": {
+   "Fat": 0.06,
+   "Carbohydrate": 12.65,
+   "Energy": 288.0,
+   "Protein": 0.06,
+   "Fiber": 0.0,
+   "Sodium": 9.0,
+   "Sugar": 12.65
+  }
+ },
+ "cinnamon": {
+  "fdc_id": "171320",
+  "per100g": {
+   "Sugar": 2.17,
+   "Fiber": 53.1,
+   "Protein": 3.99,
+   "Sodium": 10.0,
+   "Fat": 1.24,
+   "Carbohydrate": 80.59,
+   "Energy": 247.0
+  }
+ },
+ "brown sugar": {
+  "fdc_id": "168833",
+  "per100g": {
+   "Fat": 0.0,
+   "Carbohydrate": 98.09,
+   "Energy": 380.0,
+   "Sugar": 97.02,
+   "Protein": 0.12,
+   "Fiber": 0.0,
+   "Sodium": 28.0
+  }
+ },
+ "baking powder": {
+  "fdc_id": "172805",
+  "per100g": {
+   "Protein": 0.1,
+   "Fiber": 2.2,
+   "Sodium": 90.0,
+   "Fat": 0.4,
+   "Carbohydrate": 46.9,
+   "Energy": 97.0,
+   "Sugar": 0.0
+  }
+ },
+ "black pepper": {
+  "fdc_id": "170931",
+  "per100g": {
+   "Fat": 3.26,
+   "Sugar": 0.64,
+   "Carbohydrate": 63.95,
+   "Energy": 251.0,
+   "Protein": 10.39,
+   "Fiber": 25.3,
+   "Sodium": 20.0
+  }
+ },
+ "lemon juice": {
+  "fdc_id": "167747",
+  "per100g": {
+   "Protein": 0.35,
+   "Fiber": 0.3,
+   "Sodium": 1.0,
+   "Sugar": 2.52,
+   "Fat": 0.24,
+   "Carbohydrate": 6.9,
+   "Energy": 22.0
+  }
+ },
+ "all-purpose flour": {
+  "fdc_id": "169761",
+  "per100g": {
+   "Fat": 0.98,
+   "Carbohydrate": 76.31,
+   "Energy": 364.0,
+   "Fiber": 2.7,
+   "Sodium": 2.0,
+   "Protein": 10.33,
+   "Sugar": 0.27
+  }
+ },
+ "baking soda": {
+  "fdc_id": "175040",
+  "per100g": {
+   "Fiber": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Protein": 0.0,
+   "Sodium": 27360.0,
+   "Sugar": 0.0
+  }
+ },
+ "sour cream": {
+  "fdc_id": "171257",
+  "per100g": {
+   "Sodium": 31.0,
+   "Protein": 2.44,
+   "Sugar": 3.41,
+   "Fat": 19.35,
+   "Carbohydrate": 4.63,
+   "Energy": 198.0,
+   "Fiber": 0.0
+  }
+ },
+ "cream cheese": {
+  "fdc_id": "173418",
+  "per100g": {
+   "Protein": 6.15,
+   "Fat": 34.44,
+   "Carbohydrate": 5.52,
+   "Energy": 350.0,
+   "Sugar": 3.76,
+   "Sodium": 314.0,
+   "Fiber": 0.0
+  }
+ },
+ "parsley": {
+  "fdc_id": "170416",
+  "per100g": {
+   "Carbohydrate": 6.33,
+   "Energy": 36.0,
+   "Fat": 0.79,
+   "Protein": 2.97,
+   "Fiber": 3.3,
+   "Sodium": 56.0,
+   "Sugar": 0.85
+  }
+ },
+ "celery": {
+  "fdc_id": "169988",
+  "per100g": {
+   "Energy": 14.0,
+   "Carbohydrate": 2.97,
+   "Fat": 0.17,
+   "Sugar": 1.34,
+   "Sodium": 80.0,
+   "Fiber": 1.6,
+   "Protein": 0.69
+  }
+ },
+ "margarine": {
+  "fdc_id": "171018",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 943.0,
+   "Protein": 0.9,
+   "Fat": 80.5,
+   "Carbohydrate": 0.9,
+   "Energy": 719.0,
+   "Sugar": 0.0
+  }
+ },
+ "vegetable oil": {
+  "fdc_id": "172370",
+  "per100g": {
+   "Protein": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 0.0,
+   "Fat": 100.0,
+   "Carbohydrate": 0.0,
+   "Energy": 884.0,
+   "Sugar": 0.0
+  }
+ },
+ "vanilla extract": {
+  "fdc_id": "173471",
+  "per100g": {
+   "Fat": 0.06,
+   "Carbohydrate": 12.65,
+   "Energy": 288.0,
+   "Protein": 0.06,
+   "Fiber": 0.0,
+   "Sodium": 9.0,
+   "Sugar": 12.65
+  }
+ },
+ "parmesan cheese": {
+  "fdc_id": "170848",
+  "per100g": {
+   "Sodium": 1175.0,
+   "Sugar": 0.11,
+   "Fat": 25.0,
+   "Fiber": 0.0,
+   "Protein": 35.75,
+   "Carbohydrate": 3.22,
+   "Energy": 392.0
+  }
+ },
+ "oil": {
+  "fdc_id": "173576",
+  "per100g": {
+   "Protein": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 0.0,
+   "Fat": 100.0,
+   "Carbohydrate": 0.0,
+   "Energy": 884.0,
+   "Sugar": 0.0
+  }
+ },
+ "tomato": {
+  "fdc_id": "170456",
+  "per100g": {
+   "Fiber": 1.1,
+   "Sugar": 4.0,
+   "Carbohydrate": 5.1,
+   "Energy": 23.0,
+   "Protein": 1.2,
+   "Sodium": 13.0,
+   "Fat": 0.2
+  }
+ },
+ "mayonnaise": {
+  "fdc_id": "167695",
+  "per100g": {
+   "Sugar": 0.85,
+   "Fat": 31.79,
+   "Carbohydrate": 3.06,
+   "Energy": 322.0,
+   "Protein": 5.95,
+   "Fiber": 1.1,
+   "Sodium": 773.0
+  }
+ },
+ "nutmeg": {
+  "fdc_id": "171326",
+  "per100g": {
+   "Protein": 5.84,
+   "Sodium": 16.0,
+   "Fat": 36.31,
+   "Carbohydrate": 49.29,
+   "Energy": 525.0,
+   "Sugar": 2.99,
+   "Fiber": 20.8
+  }
+ },
+ "unsalted butter": {
+  "fdc_id": "173430",
+  "per100g": {
+   "Sugar": 0.06,
+   "Energy": 717.0,
+   "Fat": 81.11,
+   "Carbohydrate": 0.06,
+   "Protein": 0.85,
+   "Fiber": 0.0,
+   "Sodium": 11.0
+  }
+ },
+ "large egg": {
+  "fdc_id": "171287",
+  "per100g": {
+   "Energy": 143.0,
+   "Protein": 12.56,
+   "Sodium": 142.0,
+   "Sugar": 0.37,
+   "Fat": 9.51,
+   "Carbohydrate": 0.72,
+   "Fiber": 0.0
+  }
+ },
+ "nut": {
+  "fdc_id": "170182",
+  "per100g": {
+   "Fat": 71.97,
+   "Protein": 9.17,
+   "Fiber": 9.6,
+   "Sodium": 0.0,
+   "Carbohydrate": 13.86,
+   "Energy": 691.0,
+   "Sugar": 3.97
+  }
+ },
+ "garlic powder": {
+  "fdc_id": "171325",
+  "per100g": {
+   "Fiber": 9.0,
+   "Sodium": 60.0,
+   "Protein": 16.55,
+   "Sugar": 2.43,
+   "Fat": 0.73,
+   "Carbohydrate": 72.73,
+   "Energy": 331.0
+  }
+ },
+ "beef": {
+  "fdc_id": "170204",
+  "per100g": {
+   "Fiber": 0.0,
+   "Protein": 21.8,
+   "Fat": 5.82,
+   "Carbohydrate": 0.36,
+   "Energy": 147.0,
+   "Sugar": 0.1,
+   "Sodium": 1078.0
+  }
+ },
+ "worcestershire sauce": {
+  "fdc_id": "171610",
+  "per100g": {
+   "Protein": 0.0,
+   "Fiber": 0.0,
+   "Fat": 0.0,
+   "Sodium": 1300.0,
+   "Carbohydrate": 19.17,
+   "Energy": 77.0,
+   "Sugar": 10.03
+  }
+ },
+ "honey": {
+  "fdc_id": "169640",
+  "per100g": {
+   "Protein": 0.3,
+   "Fiber": 0.2,
+   "Sodium": 4.0,
+   "Fat": 0.0,
+   "Carbohydrate": 82.4,
+   "Energy": 304.0,
+   "Sugar": 82.12
+  }
+ },
+ "kosher salt": {
+  "fdc_id": "173468",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 38758.0,
+   "Protein": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "soy sauce": {
+  "fdc_id": "172474",
+  "per100g": {
+   "Fat": 0.31,
+   "Carbohydrate": 14.44,
+   "Energy": 90.0,
+   "Sugar": 5.63,
+   "Protein": 8.19,
+   "Fiber": 0.3,
+   "Sodium": 2890.0
+  }
+ },
+ "medium onion": {
+  "fdc_id": "170000",
+  "per100g": {
+   "Sugar": 4.24,
+   "Fat": 0.1,
+   "Carbohydrate": 9.34,
+   "Energy": 40.0,
+   "Protein": 1.1,
+   "Fiber": 1.7,
+   "Sodium": 4.0
+  }
+ },
+ "cornstarch": {
+  "fdc_id": "169698",
+  "per100g": {
+   "Sugar": 0.0,
+   "Fat": 0.05,
+   "Carbohydrate": 91.27,
+   "Energy": 381.0,
+   "Protein": 0.26,
+   "Fiber": 0.9,
+   "Sodium": 9.0
+  }
+ },
+ "powdered sugar": {
+  "fdc_id": "169656",
+  "per100g": {
+   "Fat": 0.0,
+   "Energy": 389.0,
+   "Protein": 0.0,
+   "Sodium": 2.0,
+   "Carbohydrate": 99.77,
+   "Sugar": 97.81,
+   "Fiber": 0.0
+  }
+ },
+ "carrot": {
+  "fdc_id": "170393",
+  "per100g": {
+   "Sodium": 69.0,
+   "Protein": 0.93,
+   "Fat": 0.24,
+   "Sugar": 4.74,
+   "Carbohydrate": 9.58,
+   "Energy": 41.0,
+   "Fiber": 2.8
+  }
+ },
+ "vinegar": {
+  "fdc_id": "173469",
+  "per100g": {
+   "Fiber": 0.0,
+   "Fat": 0.0,
+   "Protein": 0.0,
+   "Carbohydrate": 0.93,
+   "Energy": 21.0,
+   "Sugar": 0.4,
+   "Sodium": 5.0
+  }
+ },
+ "thyme": {
+  "fdc_id": "173470",
+  "per100g": {
+   "Protein": 5.56,
+   "Fiber": 14.0,
+   "Sodium": 9.0,
+   "Fat": 1.68,
+   "Carbohydrate": 24.45,
+   "Energy": 101.0
+  }
+ },
+ "green onion": {
+  "fdc_id": "170006",
+  "per100g": {
+   "Fiber": 1.8,
+   "Sodium": 15.0,
+   "Protein": 0.97,
+   "Fat": 0.47,
+   "Carbohydrate": 5.74,
+   "Energy": 27.0,
+   "Sugar": 3.91
+  }
+ },
+ "mushroom": {
+  "fdc_id": "168423",
+  "per100g": {
+   "Sugar": 0.6,
+   "Fat": 0.57,
+   "Protein": 3.12,
+   "Fiber": 2.8,
+   "Sodium": 21.0,
+   "Carbohydrate": 5.1,
+   "Energy": 31.0
+  }
+ },
+ "basil": {
+  "fdc_id": "172232",
+  "per100g": {
+   "Sugar": 0.3,
+   "Fat": 0.64,
+   "Carbohydrate": 2.65,
+   "Energy": 23.0,
+   "Fiber": 1.6,
+   "Sodium": 4.0,
+   "Protein": 3.15
+  }
+ },
+ "granulated sugar": {
+  "fdc_id": "169655",
+  "per100g": {
+   "Protein": 0.0,
+   "Sodium": 1.0,
+   "Fat": 0.0,
+   "Energy": 387.0,
+   "Sugar": 99.8,
+   "Carbohydrate": 99.98,
+   "Fiber": 0.0
+  }
+ },
+ "cilantro": {
+  "fdc_id": "169997",
+  "per100g": {
+   "Protein": 2.13,
+   "Carbohydrate": 3.67,
+   "Energy": 23.0,
+   "Fiber": 2.8,
+   "Sodium": 46.0,
+   "Fat": 0.52,
+   "Sugar": 0.87
+  }
+ },
+ "shortening": {
+  "fdc_id": "172334",
+  "per100g": {
+   "Fat": 100.0,
+   "Carbohydrate": 0.0,
+   "Energy": 884.0,
+   "Protein": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 0.0
+  }
+ },
+ "bacon": {
+  "fdc_id": "171639",
+  "per100g": {
+   "Fat": 25.87,
+   "Carbohydrate": 4.24,
+   "Energy": 368.0,
+   "Sugar": 4.24,
+   "Protein": 29.5,
+   "Fiber": 0.0,
+   "Sodium": 2021.0
+  }
+ },
+ "heavy cream": {
+  "fdc_id": "170859",
+  "per100g": {
+   "Fat": 36.08,
+   "Energy": 340.0,
+   "Sugar": 2.92,
+   "Sodium": 27.0,
+   "Protein": 2.84,
+   "Fiber": 0.0,
+   "Carbohydrate": 2.84
+  }
+ },
+ "chili powder": {
+  "fdc_id": "171319",
+  "per100g": {
+   "Sugar": 7.19,
+   "Sodium": 2867.0,
+   "Fat": 14.28,
+   "Carbohydrate": 49.7,
+   "Energy": 282.0,
+   "Protein": 13.46,
+   "Fiber": 34.8
+  }
+ },
+ "small onion": {
+  "fdc_id": "170000",
+  "per100g": {
+   "Sugar": 4.24,
+   "Fat": 0.1,
+   "Carbohydrate": 9.34,
+   "Energy": 40.0,
+   "Protein": 1.1,
+   "Fiber": 1.7,
+   "Sodium": 4.0
+  }
+ },
+ "raisin": {
+  "fdc_id": "168166",
+  "per100g": {
+   "Protein": 2.52,
+   "Fiber": 6.8,
+   "Sodium": 28.0,
+   "Fat": 0.54,
+   "Carbohydrate": 78.47,
+   "Energy": 296.0
+  }
+ },
+ "large onion": {
+  "fdc_id": "170000",
+  "per100g": {
+   "Sugar": 4.24,
+   "Fat": 0.1,
+   "Carbohydrate": 9.34,
+   "Energy": 40.0,
+   "Protein": 1.1,
+   "Fiber": 1.7,
+   "Sodium": 4.0
+  }
+ },
+ "chicken": {
+  "fdc_id": "171116",
+  "per100g": {
+   "Fat": 8.1,
+   "Sugar": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 60.0,
+   "Protein": 17.44,
+   "Carbohydrate": 0.04,
+   "Energy": 143.0
+  }
+ },
+ "orange juice": {
+  "fdc_id": "169098",
+  "per100g": {
+   "Sugar": 8.4,
+   "Protein": 0.7,
+   "Fiber": 0.2,
+   "Sodium": 1.0,
+   "Fat": 0.2,
+   "Carbohydrate": 10.4,
+   "Energy": 45.0
+  }
+ },
+ "pineapple": {
+  "fdc_id": "169124",
+  "per100g": {
+   "Protein": 0.54,
+   "Sodium": 1.0,
+   "Sugar": 9.85,
+   "Fat": 0.12,
+   "Fiber": 1.4,
+   "Carbohydrate": 13.12,
+   "Energy": 50.0
+  }
+ },
+ "lime juice": {
+  "fdc_id": "168156",
+  "per100g": {
+   "Protein": 0.42,
+   "Fiber": 0.4,
+   "Sodium": 2.0,
+   "Fat": 0.07,
+   "Sugar": 1.69,
+   "Carbohydrate": 8.42,
+   "Energy": 25.0
+  }
+ },
+ "cream of mushroom soup": {
+  "fdc_id": "172901",
+  "per100g": {
+   "Energy": 81.0,
+   "Fiber": 0.6,
+   "Sodium": 697.0,
+   "Protein": 1.29,
+   "Fat": 5.5,
+   "Carbohydrate": 6.59,
+   "Sugar": 0.4
+  }
+ },
+ "cheese": {
+  "fdc_id": "173413",
+  "per100g": {
+   "Protein": 25.18,
+   "Fiber": 0.0,
+   "Sodium": 690.0,
+   "Fat": 29.2,
+   "Carbohydrate": 3.06,
+   "Energy": 376.0
+  }
+ },
+ "potato": {
+  "fdc_id": "170032",
+  "per100g": {
+   "Fiber": 2.5,
+   "Protein": 2.57,
+   "Sodium": 10.0,
+   "Fat": 0.1,
+   "Carbohydrate": 12.44,
+   "Energy": 58.0
+  }
+ },
+ "tomato sauce": {
+  "fdc_id": "169074",
+  "per100g": {
+   "Protein": 1.2,
+   "Energy": 24.0,
+   "Sodium": 11.0,
+   "Fiber": 1.5,
+   "Sugar": 3.56,
+   "Fat": 0.3,
+   "Carbohydrate": 5.31
+  }
+ },
+ "rice": {
+  "fdc_id": "169703",
+  "per100g": {
+   "Sugar": 0.66,
+   "Fat": 3.2,
+   "Carbohydrate": 76.25,
+   "Energy": 367.0,
+   "Fiber": 3.6,
+   "Sodium": 5.0,
+   "Protein": 7.54
+  }
+ },
+ "lemon": {
+  "fdc_id": "167746",
+  "per100g": {
+   "Sugar": 2.5,
+   "Protein": 1.1,
+   "Fiber": 2.8,
+   "Sodium": 2.0,
+   "Fat": 0.3,
+   "Carbohydrate": 9.32,
+   "Energy": 29.0
+  }
+ },
+ "coconut": {
+  "fdc_id": "170169",
+  "per100g": {
+   "Fiber": 9.0,
+   "Sodium": 20.0,
+   "Protein": 3.33,
+   "Fat": 33.49,
+   "Carbohydrate": 15.23,
+   "Energy": 354.0,
+   "Sugar": 6.23
+  }
+ },
+ "canola oil": {
+  "fdc_id": "172336",
+  "per100g": {
+   "Fat": 100.0,
+   "Protein": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 884.0,
+   "Fiber": 0.0,
+   "Sodium": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "strawberry": {
+  "fdc_id": "167762",
+  "per100g": {
+   "Fat": 0.3,
+   "Fiber": 2.0,
+   "Protein": 0.67,
+   "Sodium": 1.0,
+   "Sugar": 4.89,
+   "Carbohydrate": 7.68,
+   "Energy": 32.0
+  }
+ },
+ "broccoli": {
+  "fdc_id": "170379",
+  "per100g": {
+   "Sugar": 1.7,
+   "Carbohydrate": 6.64,
+   "Energy": 34.0,
+   "Fat": 0.37,
+   "Protein": 2.82,
+   "Fiber": 2.6,
+   "Sodium": 33.0
+  }
+ },
+ "peanut butter": {
+  "fdc_id": "174294",
+  "per100g": {
+   "Fat": 49.54,
+   "Fiber": 5.7,
+   "Sodium": 476.0,
+   "Protein": 21.93,
+   "Sugar": 6.5,
+   "Carbohydrate": 23.98,
+   "Energy": 588.0
+  }
+ },
+ "cocoa": {
+  "fdc_id": "169593",
+  "per100g": {
+   "Sugar": 1.75,
+   "Carbohydrate": 57.9,
+   "Energy": 228.0,
+   "Fiber": 37.0,
+   "Sodium": 21.0,
+   "Protein": 19.6,
+   "Fat": 13.7
+  }
+ },
+ "spinach": {
+  "fdc_id": "168462",
+  "per100g": {
+   "Protein": 2.86,
+   "Sodium": 79.0,
+   "Fiber": 2.2,
+   "Sugar": 0.42,
+   "Fat": 0.39,
+   "Carbohydrate": 3.63,
+   "Energy": 23.0
+  }
+ },
+ "dry mustard": {
+  "fdc_id": "172234",
+  "per100g": {
+   "Protein": 3.74,
+   "Fiber": 4.0,
+   "Sodium": 1104.0,
+   "Fat": 3.34,
+   "Carbohydrate": 5.83,
+   "Energy": 60.0,
+   "Sugar": 0.92
+  }
+ },
+ "garlic salt": {
+  "fdc_id": "173468",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 38758.0,
+   "Protein": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "light brown sugar": {
+  "fdc_id": "168833",
+  "per100g": {
+   "Fat": 0.0,
+   "Carbohydrate": 98.09,
+   "Energy": 380.0,
+   "Sugar": 97.02,
+   "Protein": 0.12,
+   "Fiber": 0.0,
+   "Sodium": 28.0
+  }
+ },
+ "chocolate chip": {
+  "fdc_id": "170272",
+  "per100g": {
+   "Fat": 38.31,
+   "Carbohydrate": 52.42,
+   "Energy": 579.0,
+   "Protein": 6.12,
+   "Fiber": 8.0,
+   "Sodium": 10.0,
+   "Sugar": 36.71
+  }
+ },
+ "rosemary": {
+  "fdc_id": "173473",
+  "per100g": {
+   "Fat": 5.86,
+   "Carbohydrate": 20.7,
+   "Energy": 131.0,
+   "Protein": 3.31,
+   "Fiber": 14.1,
+   "Sodium": 26.0
+  }
+ },
+ "bay leaf": {
+  "fdc_id": "170917",
+  "per100g": {
+   "Fiber": 26.3,
+   "Sodium": 23.0,
+   "Protein": 7.61,
+   "Fat": 8.36,
+   "Carbohydrate": 74.97,
+   "Energy": 313.0
+  }
+ },
+ "whipping cream": {
+  "fdc_id": "170858",
+  "per100g": {
+   "Energy": 292.0,
+   "Sugar": 2.96,
+   "Sodium": 34.0,
+   "Fiber": 0.0,
+   "Protein": 2.17,
+   "Fat": 30.91,
+   "Carbohydrate": 2.96
+  }
+ },
+ "chive": {
+  "fdc_id": "169994",
+  "per100g": {
+   "Energy": 30.0,
+   "Protein": 3.27,
+   "Fiber": 2.5,
+   "Sodium": 3.0,
+   "Fat": 0.73,
+   "Sugar": 1.85,
+   "Carbohydrate": 4.35
+  }
+ },
+ "scallion": {
+  "fdc_id": "170005",
+  "per100g": {
+   "Sugar": 2.33,
+   "Energy": 32.0,
+   "Fat": 0.19,
+   "Protein": 1.83,
+   "Fiber": 2.6,
+   "Sodium": 16.0,
+   "Carbohydrate": 7.34
+  }
+ },
+ "chicken breast": {
+  "fdc_id": "172962",
+  "per100g": {
+   "Protein": 16.8,
+   "Fiber": 0.0,
+   "Sodium": 1040.0,
+   "Fat": 0.39,
+   "Carbohydrate": 2.25,
+   "Energy": 80.0,
+   "Sugar": 0.2
+  }
+ },
+ "red wine vinegar": {
+  "fdc_id": "172240",
+  "per100g": {
+   "Fat": 0.0,
+   "Carbohydrate": 0.27,
+   "Energy": 19.0,
+   "Sugar": 0.0,
+   "Protein": 0.04,
+   "Fiber": 0.0,
+   "Sodium": 8.0
+  }
+ },
+ "sea salt": {
+  "fdc_id": "173468",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 38758.0,
+   "Protein": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "balsamic vinegar": {
+  "fdc_id": "172241",
+  "per100g": {
+   "Sugar": 14.95,
+   "Protein": 0.49,
+   "Sodium": 23.0,
+   "Fat": 0.0,
+   "Carbohydrate": 17.03,
+   "Energy": 88.0
+  }
+ },
+ "apple": {
+  "fdc_id": "171689",
+  "per100g": {
+   "Carbohydrate": 12.76,
+   "Energy": 48.0,
+   "Sodium": 0.0,
+   "Fiber": 1.3,
+   "Protein": 0.27,
+   "Sugar": 10.1,
+   "Fat": 0.13
+  }
+ },
+ "corn": {
+  "fdc_id": "168538",
+  "per100g": {
+   "Fiber": 2.7,
+   "Carbohydrate": 19.02,
+   "Energy": 86.0,
+   "Sugar": 3.22,
+   "Protein": 3.22,
+   "Sodium": 15.0,
+   "Fat": 1.18
+  }
+ },
+ "onion powder": {
+  "fdc_id": "171327",
+  "per100g": {
+   "Sugar": 6.63,
+   "Fat": 1.04,
+   "Carbohydrate": 79.12,
+   "Energy": 341.0,
+   "Fiber": 15.2,
+   "Sodium": 73.0,
+   "Protein": 10.41
+  }
+ },
+ "banana": {
+  "fdc_id": "173944",
+  "per100g": {
+   "Carbohydrate": 22.84,
+   "Energy": 89.0,
+   "Fiber": 2.6,
+   "Sodium": 1.0,
+   "Protein": 1.09,
+   "Sugar": 12.23,
+   "Fat": 0.33
+  }
+ },
+ "mustard": {
+  "fdc_id": "172234",
+  "per100g": {
+   "Protein": 3.74,
+   "Fiber": 4.0,
+   "Sodium": 1104.0,
+   "Fat": 3.34,
+   "Carbohydrate": 5.83,
+   "Energy": 60.0,
+   "Sugar": 0.92
+  }
+ },
+ "cranberry": {
+  "fdc_id": "171722",
+  "per100g": {
+   "Energy": 46.0,
+   "Fiber": 3.6,
+   "Protein": 0.46,
+   "Carbohydrate": 11.97,
+   "Sugar": 4.27,
+   "Fat": 0.13,
+   "Sodium": 2.0
+  }
+ },
+ "cider vinegar": {
+  "fdc_id": "173469",
+  "per100g": {
+   "Fiber": 0.0,
+   "Fat": 0.0,
+   "Protein": 0.0,
+   "Carbohydrate": 0.93,
+   "Energy": 21.0,
+   "Sugar": 0.4,
+   "Sodium": 5.0
+  }
+ },
+ "pea": {
+  "fdc_id": "170419",
+  "per100g": {
+   "Carbohydrate": 14.45,
+   "Energy": 81.0,
+   "Sugar": 5.67,
+   "Protein": 5.42,
+   "Sodium": 5.0,
+   "Fat": 0.4,
+   "Fiber": 5.7
+  }
+ },
+ "curry powder": {
+  "fdc_id": "170924",
+  "per100g": {
+   "Energy": 325.0,
+   "Sodium": 52.0,
+   "Sugar": 2.76,
+   "Fiber": 53.2,
+   "Protein": 14.29,
+   "Fat": 14.01,
+   "Carbohydrate": 55.83
+  }
+ },
+ "wheat flour": {
+  "fdc_id": "168893",
+  "per100g": {
+   "Fat": 2.5,
+   "Carbohydrate": 71.97,
+   "Energy": 340.0,
+   "Sugar": 0.41,
+   "Protein": 13.21,
+   "Fiber": 10.7,
+   "Sodium": 2.0
+  }
+ },
+ "sharp cheddar cheese": {
+  "fdc_id": "170899",
+  "per100g": {
+   "Protein": 24.25,
+   "Fiber": 0.0,
+   "Sodium": 644.0,
+   "Fat": 33.82,
+   "Carbohydrate": 2.13,
+   "Energy": 410.0,
+   "Sugar": 0.27
+  }
+ },
+ "white pepper": {
+  "fdc_id": "170933",
+  "per100g": {
+   "Protein": 10.4,
+   "Sodium": 5.0,
+   "Fat": 2.12,
+   "Carbohydrate": 68.61,
+   "Energy": 296.0,
+   "Fiber": 26.2
+  }
+ },
+ "ham": {
+  "fdc_id": "173865",
+  "per100g": {
+   "Sugar": 0.0,
+   "Carbohydrate": 1.84,
+   "Fiber": 0.0,
+   "Sodium": 1245.0,
+   "Protein": 16.28,
+   "Fat": 20.68,
+   "Energy": 263.0
+  }
+ },
+ "shrimp": {
+  "fdc_id": "175179",
+  "per100g": {
+   "Fat": 0.51,
+   "Carbohydrate": 0.0,
+   "Energy": 85.0,
+   "Protein": 20.1,
+   "Sodium": 119.0
+  }
+ },
+ "shallot": {
+  "fdc_id": "170499",
+  "per100g": {
+   "Carbohydrate": 16.8,
+   "Energy": 72.0,
+   "Fat": 0.1,
+   "Sodium": 12.0,
+   "Protein": 2.5,
+   "Sugar": 7.87,
+   "Fiber": 3.2
+  }
+ },
+ "white wine": {
+  "fdc_id": "174837",
+  "per100g": {
+   "Fat": 0.0,
+   "Sugar": 0.96,
+   "Fiber": 0.0,
+   "Sodium": 5.0,
+   "Carbohydrate": 2.6,
+   "Protein": 0.07,
+   "Energy": 82.0
+  }
+ },
+ "blueberry": {
+  "fdc_id": "171711",
+  "per100g": {
+   "Sodium": 1.0,
+   "Carbohydrate": 14.49,
+   "Energy": 57.0,
+   "Sugar": 9.96,
+   "Fat": 0.33,
+   "Fiber": 2.4,
+   "Protein": 0.74
+  }
+ },
+ "molass": {
+  "fdc_id": "168820",
+  "per100g": {
+   "Carbohydrate": 74.73,
+   "Energy": 290.0,
+   "Sodium": 37.0,
+   "Fat": 0.1,
+   "Sugar": 74.72,
+   "Fiber": 0.0,
+   "Protein": 0.0
+  }
+ },
+ "cream of tartar": {
+  "fdc_id": "175041",
+  "per100g": {
+   "Fiber": 0.2,
+   "Sodium": 52.0,
+   "Protein": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 61.5,
+   "Energy": 258.0,
+   "Sugar": 0.0
+  }
+ },
+ "cabbage": {
+  "fdc_id": "169975",
+  "per100g": {
+   "Fat": 0.1,
+   "Carbohydrate": 5.8,
+   "Energy": 25.0,
+   "Sugar": 3.2,
+   "Protein": 1.28,
+   "Fiber": 2.5,
+   "Sodium": 18.0
+  }
+ },
+ "swiss cheese": {
+  "fdc_id": "171251",
+  "per100g": {
+   "Fat": 30.99,
+   "Carbohydrate": 1.44,
+   "Energy": 393.0,
+   "Sugar": 0.0,
+   "Sodium": 187.0,
+   "Protein": 26.96,
+   "Fiber": 0.0
+  }
+ },
+ "cooking oil": {
+  "fdc_id": "171430",
+  "per100g": {
+   "Fat": 78.69,
+   "Carbohydrate": 20.69,
+   "Energy": 792.0,
+   "Sugar": 0.0,
+   "Protein": 0.26,
+   "Fiber": 0.0,
+   "Sodium": 59.0
+  }
+ },
+ "lettuce": {
+  "fdc_id": "168431",
+  "per100g": {
+   "Energy": 13.0,
+   "Carbohydrate": 2.26,
+   "Fat": 0.22,
+   "Sugar": 0.48,
+   "Protein": 1.33,
+   "Fiber": 0.9,
+   "Sodium": 25.0
+  }
+ },
+ "maple syrup": {
+  "fdc_id": "169661",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 12.0,
+   "Protein": 0.04,
+   "Fat": 0.06,
+   "Carbohydrate": 67.04,
+   "Energy": 260.0,
+   "Sugar": 60.46
+  }
+ },
+ "medium potato": {
+  "fdc_id": "170032",
+  "per100g": {
+   "Fiber": 2.5,
+   "Protein": 2.57,
+   "Sodium": 10.0,
+   "Fat": 0.1,
+   "Carbohydrate": 12.44,
+   "Energy": 58.0
+  }
+ },
+ "catsup": {
+  "fdc_id": "168556",
+  "per100g": {
+   "Sodium": 907.0,
+   "Protein": 1.04,
+   "Fiber": 0.3,
+   "Sugar": 21.27,
+   "Fat": 0.1,
+   "Carbohydrate": 27.4,
+   "Energy": 101.0
+  }
+ },
+ "pumpkin": {
+  "fdc_id": "168448",
+  "per100g": {
+   "Carbohydrate": 6.5,
+   "Fiber": 0.5,
+   "Energy": 26.0,
+   "Sugar": 2.76,
+   "Fat": 0.1,
+   "Protein": 1.0,
+   "Sodium": 1.0
+  }
+ },
+ "sweetened condensed milk": {
+  "fdc_id": "171275",
+  "per100g": {
+   "Energy": 321.0,
+   "Sugar": 54.4,
+   "Fat": 8.7,
+   "Carbohydrate": 54.4,
+   "Protein": 7.91,
+   "Fiber": 0.0,
+   "Sodium": 127.0
+  }
+ },
+ "lean beef": {
+  "fdc_id": "170204",
+  "per100g": {
+   "Fiber": 0.0,
+   "Protein": 21.8,
+   "Fat": 5.82,
+   "Carbohydrate": 0.36,
+   "Energy": 147.0,
+   "Sugar": 0.1,
+   "Sodium": 1078.0
+  }
+ },
+ "celery seed": {
+  "fdc_id": "170920",
+  "per100g": {
+   "Fat": 25.27,
+   "Carbohydrate": 41.35,
+   "Energy": 392.0,
+   "Fiber": 11.8,
+   "Sodium": 160.0,
+   "Protein": 18.07,
+   "Sugar": 0.67
+  }
+ },
+ "bread": {
+  "fdc_id": "168013",
+  "per100g": {
+   "Fat": 4.23,
+   "Carbohydrate": 43.34,
+   "Energy": 265.0,
+   "Sugar": 6.39,
+   "Fiber": 7.4,
+   "Protein": 13.36,
+   "Sodium": 381.0
+  }
+ },
+ "date": {
+  "fdc_id": "168191",
+  "per100g": {
+   "Fat": 0.15,
+   "Sugar": 66.47,
+   "Protein": 1.81,
+   "Fiber": 6.7,
+   "Sodium": 1.0,
+   "Carbohydrate": 74.97,
+   "Energy": 277.0
+  }
+ },
+ "monterey jack cheese": {
+  "fdc_id": "170844",
+  "per100g": {
+   "Energy": 373.0,
+   "Sodium": 600.0,
+   "Fat": 30.28,
+   "Carbohydrate": 0.68,
+   "Protein": 24.48,
+   "Fiber": 0.0,
+   "Sugar": 0.5
+  }
+ },
+ "lime": {
+  "fdc_id": "168155",
+  "per100g": {
+   "Fat": 0.2,
+   "Carbohydrate": 10.54,
+   "Sugar": 1.69,
+   "Protein": 0.7,
+   "Sodium": 2.0,
+   "Fiber": 2.8,
+   "Energy": 30.0
+  }
+ },
+ "light corn syrup": {
+  "fdc_id": "168836",
+  "per100g": {
+   "Protein": 0.0,
+   "Carbohydrate": 77.59,
+   "Energy": 286.0,
+   "Sugar": 77.59,
+   "Fat": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 155.0
+  }
+ },
+ "pineapple juice": {
+  "fdc_id": "169948",
+  "per100g": {
+   "Sugar": 43.6,
+   "Fiber": 0.7,
+   "Protein": 1.3,
+   "Sodium": 3.0,
+   "Fat": 0.1,
+   "Carbohydrate": 44.3,
+   "Energy": 179.0
+  }
+ },
+ "dark brown sugar": {
+  "fdc_id": "168833",
+  "per100g": {
+   "Fat": 0.0,
+   "Carbohydrate": 98.09,
+   "Energy": 380.0,
+   "Sugar": 97.02,
+   "Protein": 0.12,
+   "Fiber": 0.0,
+   "Sodium": 28.0
+  }
+ },
+ "cream": {
+  "fdc_id": "171257",
+  "per100g": {
+   "Sodium": 31.0,
+   "Protein": 2.44,
+   "Sugar": 3.41,
+   "Fat": 19.35,
+   "Carbohydrate": 4.63,
+   "Energy": 198.0,
+   "Fiber": 0.0
+  }
+ },
+ "prepared mustard": {
+  "fdc_id": "172234",
+  "per100g": {
+   "Protein": 3.74,
+   "Fiber": 4.0,
+   "Sodium": 1104.0,
+   "Fat": 3.34,
+   "Carbohydrate": 5.83,
+   "Energy": 60.0,
+   "Sugar": 0.92
+  }
+ },
+ "feta cheese": {
+  "fdc_id": "173420",
+  "per100g": {
+   "Sugar": 0.0,
+   "Fat": 21.49,
+   "Carbohydrate": 3.88,
+   "Energy": 265.0,
+   "Sodium": 1139.0,
+   "Protein": 14.21,
+   "Fiber": 0.0
+  }
+ },
+ "cucumber": {
+  "fdc_id": "169225",
+  "per100g": {
+   "Energy": 10.0,
+   "Fiber": 0.7,
+   "Sugar": 1.38,
+   "Carbohydrate": 2.16,
+   "Sodium": 2.0,
+   "Fat": 0.16,
+   "Protein": 0.59
+  }
+ },
+ "turkey": {
+  "fdc_id": "171505",
+  "per100g": {
+   "Fat": 7.66,
+   "Sodium": 58.0,
+   "Protein": 19.66,
+   "Energy": 148.0,
+   "Carbohydrate": 0.0,
+   "Fiber": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "caper": {
+  "fdc_id": "172238",
+  "per100g": {
+   "Sugar": 0.41,
+   "Fat": 0.86,
+   "Carbohydrate": 4.89,
+   "Protein": 2.36,
+   "Fiber": 3.2,
+   "Energy": 23.0,
+   "Sodium": 2348.0
+  }
+ },
+ "sausage": {
+  "fdc_id": "169781",
+  "per100g": {
+   "Fat": 22.13,
+   "Carbohydrate": 21.57,
+   "Energy": 324.0,
+   "Sugar": 3.1,
+   "Protein": 9.54,
+   "Fiber": 2.0,
+   "Sodium": 591.0
+  }
+ },
+ "pure vanilla extract": {
+  "fdc_id": "173471",
+  "per100g": {
+   "Fat": 0.06,
+   "Carbohydrate": 12.65,
+   "Energy": 288.0,
+   "Protein": 0.06,
+   "Fiber": 0.0,
+   "Sodium": 9.0,
+   "Sugar": 12.65
+  }
+ },
+ "cornmeal": {
+  "fdc_id": "167628",
+  "per100g": {
+   "Fat": 5.44,
+   "Carbohydrate": 76.93,
+   "Energy": 398.0,
+   "Sugar": 1.81,
+   "Protein": 10.4,
+   "Fiber": 8.7,
+   "Sodium": 7.0
+  }
+ },
+ "apple cider vinegar": {
+  "fdc_id": "173469",
+  "per100g": {
+   "Fiber": 0.0,
+   "Fat": 0.0,
+   "Protein": 0.0,
+   "Carbohydrate": 0.93,
+   "Energy": 21.0,
+   "Sugar": 0.4,
+   "Sodium": 5.0
+  }
+ },
+ "boneless skinless chicken breast": {
+  "fdc_id": "172962",
+  "per100g": {
+   "Protein": 16.8,
+   "Fiber": 0.0,
+   "Sodium": 1040.0,
+   "Fat": 0.39,
+   "Carbohydrate": 2.25,
+   "Energy": 80.0,
+   "Sugar": 0.2
+  }
+ },
+ "avocado": {
+  "fdc_id": "171707",
+  "per100g": {
+   "Sugar": 2.42,
+   "Fat": 10.06,
+   "Protein": 2.23,
+   "Fiber": 5.6,
+   "Sodium": 2.0,
+   "Carbohydrate": 7.82,
+   "Energy": 120.0
+  }
+ },
+ "dill weed": {
+  "fdc_id": "172233",
+  "per100g": {
+   "Fat": 1.12,
+   "Carbohydrate": 7.02,
+   "Energy": 43.0,
+   "Protein": 3.46,
+   "Sodium": 61.0,
+   "Fiber": 2.1
+  }
+ },
+ "peanut": {
+  "fdc_id": "174263",
+  "per100g": {
+   "Fat": 49.6,
+   "Carbohydrate": 15.83,
+   "Energy": 570.0,
+   "Protein": 26.15,
+   "Fiber": 9.5,
+   "Sodium": 22.0
+  }
+ },
+ "raspberry": {
+  "fdc_id": "167755",
+  "per100g": {
+   "Carbohydrate": 11.94,
+   "Energy": 52.0,
+   "Sodium": 1.0,
+   "Fat": 0.65,
+   "Sugar": 4.42,
+   "Fiber": 6.5,
+   "Protein": 1.2
+  }
+ },
+ "pork": {
+  "fdc_id": "169157",
+  "per100g": {
+   "Protein": 19.11,
+   "Fiber": 0.0,
+   "Sodium": 1050.0,
+   "Fat": 10.54,
+   "Carbohydrate": 0.0,
+   "Energy": 171.0,
+   "Sugar": 0.0
+  }
+ },
+ "spaghetti": {
+  "fdc_id": "168911",
+  "per100g": {
+   "Sugar": 2.72,
+   "Fiber": 10.6,
+   "Sodium": 36.0,
+   "Protein": 13.35,
+   "Fat": 1.57,
+   "Carbohydrate": 74.81,
+   "Energy": 372.0
+  }
+ },
+ "sweet potato": {
+  "fdc_id": "170032",
+  "per100g": {
+   "Fiber": 2.5,
+   "Protein": 2.57,
+   "Sodium": 10.0,
+   "Fat": 0.1,
+   "Carbohydrate": 12.44,
+   "Energy": 58.0
+  }
+ },
+ "peach": {
+  "fdc_id": "169928",
+  "per100g": {
+   "Carbohydrate": 9.54,
+   "Energy": 39.0,
+   "Sodium": 0.0,
+   "Fiber": 1.5,
+   "Protein": 0.91,
+   "Fat": 0.25,
+   "Sugar": 8.39
+  }
+ },
+ "medium tomato": {
+  "fdc_id": "170456",
+  "per100g": {
+   "Fiber": 1.1,
+   "Sugar": 4.0,
+   "Carbohydrate": 5.1,
+   "Energy": 23.0,
+   "Protein": 1.2,
+   "Sodium": 13.0,
+   "Fat": 0.2
+  }
+ },
+ "plain yogurt": {
+  "fdc_id": "171284",
+  "per100g": {
+   "Sugar": 4.66,
+   "Energy": 61.0,
+   "Protein": 3.47,
+   "Fiber": 0.0,
+   "Sodium": 46.0,
+   "Fat": 3.25,
+   "Carbohydrate": 4.66
+  }
+ },
+ "red wine": {
+  "fdc_id": "169071",
+  "per100g": {
+   "Carbohydrate": 1.17,
+   "Sugar": 1.15,
+   "Protein": 0.07,
+   "Fat": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 7.0,
+   "Energy": 49.0
+  }
+ },
+ "asparagus": {
+  "fdc_id": "168389",
+  "per100g": {
+   "Protein": 2.2,
+   "Sugar": 1.88,
+   "Sodium": 2.0,
+   "Carbohydrate": 3.88,
+   "Energy": 20.0,
+   "Fiber": 2.1,
+   "Fat": 0.12
+  }
+ },
+ "medium carrot": {
+  "fdc_id": "170393",
+  "per100g": {
+   "Sodium": 69.0,
+   "Protein": 0.93,
+   "Fat": 0.24,
+   "Sugar": 4.74,
+   "Carbohydrate": 9.58,
+   "Energy": 41.0,
+   "Fiber": 2.8
+  }
+ },
+ "jalapeno pepper": {
+  "fdc_id": "168576",
+  "per100g": {
+   "Fiber": 2.8,
+   "Sodium": 3.0,
+   "Protein": 0.91,
+   "Sugar": 4.12,
+   "Fat": 0.37,
+   "Carbohydrate": 6.5,
+   "Energy": 29.0
+  }
+ },
+ "vanilla ice cream": {
+  "fdc_id": "167575",
+  "per100g": {
+   "Fiber": 0.7,
+   "Carbohydrate": 23.6,
+   "Sugar": 21.22,
+   "Energy": 207.0,
+   "Fat": 11.0,
+   "Protein": 3.5,
+   "Sodium": 80.0
+  }
+ },
+ "cherry pie filling": {
+  "fdc_id": "168824",
+  "per100g": {
+   "Fat": 0.07,
+   "Carbohydrate": 28.0,
+   "Energy": 115.0,
+   "Sodium": 18.0,
+   "Protein": 0.37,
+   "Fiber": 0.6
+  }
+ },
+ "cauliflower": {
+  "fdc_id": "169986",
+  "per100g": {
+   "Carbohydrate": 4.97,
+   "Energy": 25.0,
+   "Protein": 1.92,
+   "Fiber": 2.0,
+   "Sugar": 1.91,
+   "Sodium": 30.0,
+   "Fat": 0.28
+  }
+ },
+ "orange": {
+  "fdc_id": "169918",
+  "per100g": {
+   "Sugar": 9.14,
+   "Protein": 0.7,
+   "Fiber": 2.4,
+   "Sodium": 0.0,
+   "Fat": 0.21,
+   "Carbohydrate": 11.54,
+   "Energy": 46.0
+  }
+ },
+ "applesauce": {
+  "fdc_id": "167773",
+  "per100g": {
+   "Fiber": 1.2,
+   "Fat": 0.18,
+   "Carbohydrate": 19.91,
+   "Energy": 76.0,
+   "Sodium": 28.0,
+   "Protein": 0.18
+  }
+ },
+ "yellow onion": {
+  "fdc_id": "170000",
+  "per100g": {
+   "Sugar": 4.24,
+   "Fat": 0.1,
+   "Carbohydrate": 9.34,
+   "Energy": 40.0,
+   "Protein": 1.1,
+   "Fiber": 1.7,
+   "Sodium": 4.0
+  }
+ },
+ "unsweetened cocoa powder": {
+  "fdc_id": "169593",
+  "per100g": {
+   "Sugar": 1.75,
+   "Carbohydrate": 57.9,
+   "Energy": 228.0,
+   "Fiber": 37.0,
+   "Sodium": 21.0,
+   "Protein": 19.6,
+   "Fat": 13.7
+  }
+ },
+ "whipped topping": {
+  "fdc_id": "167687",
+  "per100g": {
+   "Protein": 3.0,
+   "Fiber": 0.0,
+   "Sodium": 72.0,
+   "Sugar": 23.6,
+   "Fat": 13.1,
+   "Carbohydrate": 23.6,
+   "Energy": 224.0
+  }
+ },
+ "lemon peel": {
+  "fdc_id": "167749",
+  "per100g": {
+   "Sugar": 4.17,
+   "Energy": 47.0,
+   "Fiber": 10.6,
+   "Sodium": 6.0,
+   "Protein": 1.5,
+   "Fat": 0.3,
+   "Carbohydrate": 16.0
+  }
+ },
+ "tomato juice": {
+  "fdc_id": "170458",
+  "per100g": {
+   "Energy": 17.0,
+   "Protein": 0.85,
+   "Fat": 0.29,
+   "Carbohydrate": 3.53,
+   "Sugar": 2.58,
+   "Sodium": 253.0,
+   "Fiber": 0.4
+  }
+ },
+ "graham cracker": {
+  "fdc_id": "175083",
+  "per100g": {
+   "Fiber": 3.4,
+   "Sodium": 659.0,
+   "Protein": 6.99,
+   "Sugar": 23.0,
+   "Fat": 10.0,
+   "Carbohydrate": 76.2,
+   "Energy": 424.0
+  }
+ },
+ "large tomato": {
+  "fdc_id": "170456",
+  "per100g": {
+   "Fiber": 1.1,
+   "Sugar": 4.0,
+   "Carbohydrate": 5.1,
+   "Energy": 23.0,
+   "Protein": 1.2,
+   "Sodium": 13.0,
+   "Fat": 0.2
+  }
+ },
+ "barbecue sauce": {
+  "fdc_id": "174523",
+  "per100g": {
+   "Sugar": 33.24,
+   "Fat": 0.63,
+   "Carbohydrate": 40.77,
+   "Energy": 172.0,
+   "Fiber": 0.9,
+   "Sodium": 1027.0,
+   "Protein": 0.82
+  }
+ },
+ "coarse salt": {
+  "fdc_id": "173468",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sodium": 38758.0,
+   "Protein": 0.0,
+   "Fat": 0.0,
+   "Carbohydrate": 0.0,
+   "Energy": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "maraschino cherry": {
+  "fdc_id": "167766",
+  "per100g": {
+   "Fat": 0.21,
+   "Fiber": 3.2,
+   "Sodium": 4.0,
+   "Sugar": 38.77,
+   "Carbohydrate": 41.97,
+   "Energy": 165.0,
+   "Protein": 0.22
+  }
+ },
+ "cherry": {
+  "fdc_id": "171719",
+  "per100g": {
+   "Carbohydrate": 16.01,
+   "Energy": 63.0,
+   "Sugar": 12.82,
+   "Fat": 0.2,
+   "Protein": 1.06,
+   "Fiber": 2.1,
+   "Sodium": 0.0
+  }
+ },
+ "oat": {
+  "fdc_id": "169705",
+  "per100g": {
+   "Fiber": 10.6,
+   "Sodium": 2.0,
+   "Protein": 16.89,
+   "Fat": 6.9,
+   "Carbohydrate": 66.27,
+   "Energy": 389.0
+  }
+ },
+ "tuna": {
+  "fdc_id": "173706",
+  "per100g": {
+   "Sugar": 0.0,
+   "Fat": 4.9,
+   "Carbohydrate": 0.0,
+   "Energy": 144.0,
+   "Protein": 23.33,
+   "Fiber": 0.0,
+   "Sodium": 39.0
+  }
+ },
+ "blue cheese": {
+  "fdc_id": "172175",
+  "per100g": {
+   "Energy": 353.0,
+   "Sodium": 1146.0,
+   "Protein": 21.4,
+   "Fiber": 0.0,
+   "Fat": 28.74,
+   "Carbohydrate": 2.34,
+   "Sugar": 0.5
+  }
+ },
+ "large potato": {
+  "fdc_id": "170032",
+  "per100g": {
+   "Fiber": 2.5,
+   "Protein": 2.57,
+   "Sodium": 10.0,
+   "Fat": 0.1,
+   "Carbohydrate": 12.44,
+   "Energy": 58.0
+  }
+ },
+ "apple juice": {
+  "fdc_id": "167771",
+  "per100g": {
+   "Fiber": 0.2,
+   "Sodium": 4.0,
+   "Protein": 0.1,
+   "Sugar": 9.62,
+   "Fat": 0.13,
+   "Carbohydrate": 11.3,
+   "Energy": 46.0
+  }
+ },
+ "dry red wine": {
+  "fdc_id": "172240",
+  "per100g": {
+   "Fat": 0.0,
+   "Carbohydrate": 0.27,
+   "Energy": 19.0,
+   "Sugar": 0.0,
+   "Protein": 0.04,
+   "Fiber": 0.0,
+   "Sodium": 8.0
+  }
+ },
+ "macaroni": {
+  "fdc_id": "168903",
+  "per100g": {
+   "Fat": 1.04,
+   "Carbohydrate": 74.88,
+   "Energy": 367.0,
+   "Protein": 13.14,
+   "Sodium": 43.0,
+   "Fiber": 4.3
+  }
+ },
+ "salmon": {
+  "fdc_id": "169813",
+  "per100g": {
+   "Fiber": 0.0,
+   "Sugar": 0.0,
+   "Sodium": 51.0,
+   "Protein": 60.62,
+   "Fat": 11.43,
+   "Carbohydrate": 0.0,
+   "Energy": 345.0
+  }
+ },
+ "corn syrup": {
+  "fdc_id": "168836",
+  "per100g": {
+   "Protein": 0.0,
+   "Carbohydrate": 77.59,
+   "Energy": 286.0,
+   "Sugar": 77.59,
+   "Fat": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 155.0
+  }
+ },
+ "horseradish": {
+  "fdc_id": "173472",
+  "per100g": {
+   "Sugar": 7.99,
+   "Protein": 1.18,
+   "Fat": 0.69,
+   "Carbohydrate": 11.29,
+   "Energy": 48.0,
+   "Sodium": 420.0,
+   "Fiber": 3.3
+  }
+ },
+ "ripe olive": {
+  "fdc_id": "169094",
+  "per100g": {
+   "Sodium": 735.0,
+   "Sugar": 0.0,
+   "Protein": 0.84,
+   "Fiber": 1.6,
+   "Fat": 10.9,
+   "Carbohydrate": 6.04,
+   "Energy": 116.0
+  }
+ },
+ "large can pineapple": {
+  "fdc_id": "169124",
+  "per100g": {
+   "Protein": 0.54,
+   "Sodium": 1.0,
+   "Sugar": 9.85,
+   "Fat": 0.12,
+   "Fiber": 1.4,
+   "Carbohydrate": 13.12,
+   "Energy": 50.0
+  }
+ },
+ "pumpkin pie spice": {
+  "fdc_id": "171332",
+  "per100g": {
+   "Fat": 12.6,
+   "Carbohydrate": 69.28,
+   "Energy": 342.0,
+   "Fiber": 14.8,
+   "Sodium": 52.0,
+   "Protein": 5.76,
+   "Sugar": 7.76
+  }
+ },
+ "tortilla chip": {
+  "fdc_id": "173143",
+  "per100g": {
+   "Sugar": 1.21,
+   "Fiber": 4.7,
+   "Sodium": 310.0,
+   "Protein": 6.62,
+   "Fat": 22.33,
+   "Carbohydrate": 67.38,
+   "Energy": 497.0
+  }
+ },
+ "white bread": {
+  "fdc_id": "167532",
+  "per100g": {
+   "Fat": 2.15,
+   "Carbohydrate": 43.91,
+   "Energy": 238.0,
+   "Sugar": 5.0,
+   "Protein": 10.66,
+   "Fiber": 9.2,
+   "Sodium": 478.0
+  }
+ },
+ "large carrot": {
+  "fdc_id": "170393",
+  "per100g": {
+   "Sodium": 69.0,
+   "Protein": 0.93,
+   "Fat": 0.24,
+   "Sugar": 4.74,
+   "Carbohydrate": 9.58,
+   "Energy": 41.0,
+   "Fiber": 2.8
+  }
+ },
+ "pimento": {
+  "fdc_id": "168559",
+  "per100g": {
+   "Carbohydrate": 5.1,
+   "Energy": 23.0,
+   "Sugar": 2.71,
+   "Fat": 0.3,
+   "Sodium": 14.0,
+   "Protein": 1.1,
+   "Fiber": 1.9
+  }
+ },
+ "philadelphia cream cheese": {
+  "fdc_id": "173418",
+  "per100g": {
+   "Protein": 6.15,
+   "Fat": 34.44,
+   "Carbohydrate": 5.52,
+   "Energy": 350.0,
+   "Sugar": 3.76,
+   "Sodium": 314.0,
+   "Fiber": 0.0
+  }
+ },
+ "small can pineapple": {
+  "fdc_id": "169124",
+  "per100g": {
+   "Protein": 0.54,
+   "Sodium": 1.0,
+   "Sugar": 9.85,
+   "Fat": 0.12,
+   "Fiber": 1.4,
+   "Carbohydrate": 13.12,
+   "Energy": 50.0
+  }
+ },
+ "cumin seed": {
+  "fdc_id": "170923",
+  "per100g": {
+   "Protein": 17.81,
+   "Fiber": 10.5,
+   "Sodium": 168.0,
+   "Fat": 22.27,
+   "Carbohydrate": 44.24,
+   "Energy": 375.0,
+   "Sugar": 2.25
+  }
+ },
+ "apricot": {
+  "fdc_id": "171697",
+  "per100g": {
+   "Fiber": 2.0,
+   "Protein": 1.4,
+   "Sodium": 1.0,
+   "Fat": 0.39,
+   "Carbohydrate": 11.12,
+   "Energy": 48.0,
+   "Sugar": 9.24
+  }
+ },
+ "ritz cracker": {
+  "fdc_id": "173258",
+  "per100g": {
+   "Fat": 23.21,
+   "Carbohydrate": 63.51,
+   "Energy": 492.0,
+   "Sugar": 8.14,
+   "Protein": 7.23,
+   "Fiber": 2.3,
+   "Sodium": 882.0
+  }
+ },
+ "pasta": {
+  "fdc_id": "169738",
+  "per100g": {
+   "Protein": 13.87,
+   "Fiber": 9.2,
+   "Sodium": 6.0,
+   "Fat": 2.93,
+   "Carbohydrate": 73.37,
+   "Energy": 352.0,
+   "Sugar": 2.74
+  }
+ },
+ "poultry seasoning": {
+  "fdc_id": "171331",
+  "per100g": {
+   "Protein": 9.59,
+   "Fiber": 11.3,
+   "Sodium": 27.0,
+   "Fat": 7.53,
+   "Carbohydrate": 65.59,
+   "Energy": 307.0,
+   "Sugar": 1.8
+  }
+ },
+ "coconut oil": {
+  "fdc_id": "171412",
+  "per100g": {
+   "Protein": 0.0,
+   "Fat": 99.06,
+   "Energy": 892.0,
+   "Carbohydrate": 0.0,
+   "Fiber": 0.0,
+   "Sodium": 0.0,
+   "Sugar": 0.0
+  }
+ },
+ "rhubarb": {
+  "fdc_id": "167758",
+  "per100g": {
+   "Sugar": 1.1,
+   "Protein": 0.9,
+   "Fiber": 1.8,
+   "Sodium": 4.0,
+   "Fat": 0.2,
+   "Carbohydrate": 4.54,
+   "Energy": 21.0
+  }
+ },
+ "onion soup mix": {
+  "fdc_id": "171165",
+  "per100g": {
+   "Protein": 7.48,
+   "Fiber": 6.6,
+   "Sodium": 8031.0,
+   "Fat": 0.34,
+   "Carbohydrate": 65.07,
+   "Energy": 293.0,
+   "Sugar": 4.65
+  }
+ },
+ "orange peel": {
+  "fdc_id": "169103",
+  "per100g": {
+   "Fiber": 10.6,
+   "Energy": 97.0,
+   "Protein": 1.5,
+   "Sodium": 3.0,
+   "Fat": 0.2,
+   "Carbohydrate": 25.0
+  }
+ },
+ "ripe banana": {
+  "fdc_id": "173944",
+  "per100g": {
+   "Carbohydrate": 22.84,
+   "Energy": 89.0,
+   "Fiber": 2.6,
+   "Sodium": 1.0,
+   "Protein": 1.09,
+   "Sugar": 12.23,
+   "Fat": 0.33
+  }
+ },
+ "pepperoni": {
+  "fdc_id": "174575",
+  "per100g": {
+   "Sugar": 0.0,
+   "Protein": 19.25,
+   "Sodium": 1582.0,
+   "Fat": 46.28,
+   "Carbohydrate": 1.18,
+   "Energy": 504.0,
+   "Fiber": 0.0
+  }
+ },
+ "boneless chicken breast": {
+  "fdc_id": "172962",
+  "per100g": {
+   "Protein": 16.8,
+   "Fiber": 0.0,
+   "Sodium": 1040.0,
+   "Fat": 0.39,
+   "Carbohydrate": 2.25,
+   "Energy": 80.0,
+   "Sugar": 0.2
+  }
+ },
+ "brown rice": {
+  "fdc_id": "168898",
+  "per100g": {
+   "Sugar": 0.66,
+   "Fiber": 4.6,
+   "Sodium": 8.0,
+   "Protein": 7.23,
+   "Fat": 2.78,
+   "Carbohydrate": 76.48,
+   "Energy": 363.0
+  }
+ },
+ "yellow cornmeal": {
+  "fdc_id": "167628",
+  "per100g": {
+   "Fat": 5.44,
+   "Carbohydrate": 76.93,
+   "Energy": 398.0,
+   "Sugar": 1.81,
+   "Protein": 10.4,
+   "Fiber": 8.7,
+   "Sodium": 7.0
+  }
+ },
+ "refried bean": {
+  "fdc_id": "172465",
+  "per100g": {
+   "Fiber": 4.7,
+   "Protein": 5.34,
+   "Fat": 0.45,
+   "Sugar": 0.61,
+   "Carbohydrate": 13.5,
+   "Energy": 79.0,
+   "Sodium": 350.0
+  }
+ },
+ "light cream": {
+  "fdc_id": "171257",
+  "per100g": {
+   "Sodium": 31.0,
+   "Protein": 2.44,
+   "Sugar": 3.41,
+   "Fat": 19.35,
+   "Carbohydrate": 4.63,
+   "Energy": 198.0,
+   "Fiber": 0.0
+  }
+ },
+ "golden raisin": {
+  "fdc_id": "168164",
+  "per100g": {
+   "Fat": 0.2,
+   "Carbohydrate": 80.02,
+   "Energy": 301.0,
+   "Sugar": 65.7,
+   "Protein": 3.28,
+   "Fiber": 3.3,
+   "Sodium": 24.0
+  }
+ },
+ "leek": {
+  "fdc_id": "169246",
+  "per100g": {
+   "Energy": 61.0,
+   "Fat": 0.3,
+   "Fiber": 1.8,
+   "Sodium": 20.0,
+   "Protein": 1.5,
+   "Carbohydrate": 14.15,
+   "Sugar": 3.9
+  }
+ },
+ "sauerkraut": {
+  "fdc_id": "169279",
+  "per100g": {
+   "Sugar": 1.78,
+   "Fiber": 2.9,
+   "Carbohydrate": 4.28,
+   "Energy": 19.0,
+   "Fat": 0.14,
+   "Protein": 0.91,
+   "Sodium": 661.0
+  }
+ },
+ "prepared horseradish": {
+  "fdc_id": "173472",
+  "per100g": {
+   "Sugar": 7.99,
+   "Protein": 1.18,
+   "Fat": 0.69,
+   "Carbohydrate": 11.29,
+   "Energy": 48.0,
+   "Sodium": 420.0,
+   "Fiber": 3.3
+  }
+ },
+ "hazelnut": {
+  "fdc_id": "169827",
+  "per100g": {
+   "Fat": 52.99,
+   "Carbohydrate": 22.98,
+   "Energy": 628.0,
+   "Protein": 14.89,
+   "Fiber": 9.8,
+   "Sodium": 2.0
+  }
+ },
+ "semisweet chocolate chip": {
+  "fdc_id": "170272",
+  "per100g": {
+   "Fat": 38.31,
+   "Carbohydrate": 52.42,
+   "Energy": 579.0,
+   "Protein": 6.12,
+   "Fiber": 8.0,
+   "Sodium": 10.0,
+   "Sugar": 36.71
+  }
+ },
+ "squeezed lemon juice": {
+  "fdc_id": "167747",
+  "per100g": {
+   "Protein": 0.35,
+   "Fiber": 0.3,
+   "Sodium": 1.0,
+   "Sugar": 2.52,
+   "Fat": 0.24,
+   "Carbohydrate": 6.9,
+   "Energy": 22.0
+  }
+ },
+ "poppy seed": {
+  "fdc_id": "171330",
+  "per100g": {
+   "Fat": 41.56,
+   "Sugar": 2.99,
+   "Protein": 17.99,
+   "Fiber": 19.5,
+   "Sodium": 26.0,
+   "Carbohydrate": 28.13,
+   "Energy": 525.0
+  }
+ },
+ "butternut squash": {
+  "fdc_id": "169295",
+  "per100g": {
+   "Fiber": 2.0,
+   "Carbohydrate": 11.69,
+   "Energy": 45.0,
+   "Fat": 0.1,
+   "Protein": 1.0,
+   "Sodium": 4.0,
+   "Sugar": 2.2
+  }
+ },
+ "sweet onion": {
+  "fdc_id": "170000",
+  "per100g": {
+   "Sugar": 4.24,
+   "Fat": 0.1,
+   "Carbohydrate": 9.34,
+   "Energy": 40.0,
+   "Protein": 1.1,
+   "Fiber": 1.7,
+   "Sodium": 4.0
+  }
+ },
+ "noodle": {
+  "fdc_id": "168905",
+  "per100g": {
+   "Protein": 10.88,
+   "Fiber": 6.7,
+   "Sodium": 866.0,
+   "Sugar": 0.0,
+   "Fat": 21.24,
+   "Carbohydrate": 63.64,
+   "Energy": 471.0
+  }
+ },
+ "green pea": {
+  "fdc_id": "170419",
+  "per100g": {
+   "Carbohydrate": 14.45,
+   "Energy": 81.0,
+   "Sugar": 5.67,
+   "Protein": 5.42,
+   "Sodium": 5.0,
+   "Fat": 0.4,
+   "Fiber": 5.7
+  }
+ },
+ "wheat germ": {
+  "fdc_id": "168892",
+  "per100g": {
+   "Protein": 23.15,
+   "Fiber": 13.2,
+   "Sodium": 12.0,
+   "Fat": 9.72,
+   "Carbohydrate": 51.8,
+   "Energy": 360.0
+  }
+ },
+ "radish": {
+  "fdc_id": "169276",
+  "per100g": {
+   "Carbohydrate": 3.4,
+   "Energy": 16.0,
+   "Sugar": 1.86,
+   "Protein": 0.68,
+   "Fiber": 1.6,
+   "Sodium": 39.0,
+   "Fat": 0.1
+  }
+ },
+ "quinoa": {
+  "fdc_id": "168917",
+  "per100g": {
+   "Protein": 4.4,
+   "Fiber": 2.8,
+   "Sodium": 7.0,
+   "Fat": 1.92,
+   "Carbohydrate": 21.3,
+   "Energy": 120.0,
+   "Sugar": 0.87
+  }
+ },
+ "topping": {
+  "fdc_id": "168758",
+  "per100g": {
+   "Fiber": 0.7,
+   "Protein": 0.2,
+   "Sodium": 21.0,
+   "Fat": 0.1,
+   "Carbohydrate": 66.3,
+   "Energy": 254.0,
+   "Sugar": 27.38
+  }
+ },
+ "arugula": {
+  "fdc_id": "169387",
+  "per100g": {
+   "Sugar": 2.05,
+   "Carbohydrate": 3.65,
+   "Fiber": 1.6,
+   "Protein": 2.58,
+   "Sodium": 27.0,
+   "Fat": 0.66,
+   "Energy": 25.0
+  }
+ },
+ "sunflower seed": {
+  "fdc_id": "170155",
+  "per100g": {
+   "Protein": 17.28,
+   "Fiber": 5.7,
+   "Sodium": 3.0,
+   "Fat": 55.2,
+   "Carbohydrate": 23.32,
+   "Energy": 617.0,
+   "Sugar": 10.54
+  }
+ },
+ "baby carrot": {
+  "fdc_id": "168568",
+  "per100g": {
+   "Sugar": 4.76,
+   "Carbohydrate": 8.24,
+   "Energy": 35.0,
+   "Fiber": 2.9,
+   "Sodium": 78.0,
+   "Protein": 0.64,
+   "Fat": 0.13
+  }
+ },
+ "mango": {
+  "fdc_id": "169910",
+  "per100g": {
+   "Fat": 0.38,
+   "Protein": 0.82,
+   "Fiber": 1.6,
+   "Sodium": 1.0,
+   "Carbohydrate": 14.98,
+   "Energy": 60.0,
+   "Sugar": 13.66
+  }
+ },
+ "semisweet chocolate": {
+  "fdc_id": "167976",
+  "per100g": {
+   "Sugar": 54.5,
+   "Carbohydrate": 63.9,
+   "Energy": 480.0,
+   "Fiber": 5.9,
+   "Sodium": 11.0,
+   "Protein": 4.2,
+   "Fat": 30.0
+  }
+ },
+ "crescent roll": {
+  "fdc_id": "172795",
+  "per100g": {
+   "Fiber": 3.2,
+   "Sugar": 0.31,
+   "Fat": 4.3,
+   "Carbohydrate": 50.2,
+   "Energy": 277.0,
+   "Protein": 8.6,
+   "Sodium": 574.0
+  }
+ },
+ "yellow squash": {
+  "fdc_id": "168040",
+  "per100g": {
+   "Protein": 0.52,
+   "Sodium": 20.0,
+   "Fat": 0.2,
+   "Carbohydrate": 5.64,
+   "Energy": 26.0,
+   "Sugar": 3.54
+  }
+ },
+ "yogurt": {
+  "fdc_id": "171284",
+  "per100g": {
+   "Sugar": 4.66,
+   "Energy": 61.0,
+   "Protein": 3.47,
+   "Fiber": 0.0,
+   "Sodium": 46.0,
+   "Fat": 3.25,
+   "Carbohydrate": 4.66
+  }
+ },
+ "olive": {
+  "fdc_id": "169094",
+  "per100g": {
+   "Sodium": 735.0,
+   "Sugar": 0.0,
+   "Protein": 0.84,
+   "Fiber": 1.6,
+   "Fat": 10.9,
+   "Carbohydrate": 6.04,
+   "Energy": 116.0
+  }
+ },
+ "fennel seed": {
+  "fdc_id": "171323",
+  "per100g": {
+   "Sodium": 88.0,
+   "Protein": 15.8,
+   "Fat": 14.87,
+   "Carbohydrate": 52.29,
+   "Energy": 345.0,
+   "Fiber": 39.8
+  }
+ }
+}

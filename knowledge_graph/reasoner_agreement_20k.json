@@ -1,0 +1,31 @@
+{
+ "recipes": 100,
+ "ingredients": 466,
+ "per_class": {
+  "VeganRecipe": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 8,
+   "tn": 81
+  },
+  "VegetarianRecipe": {
+   "tp": 38,
+   "fp": 0,
+   "fn": 33,
+   "tn": 29
+  },
+  "GlutenFreeRecipe": {
+   "tp": 46,
+   "fp": 0,
+   "fn": 0,
+   "tn": 54
+  }
+ },
+ "rule_yes_reasoner_no_due_to_OtherFood": 41,
+ "VeganRecipe_agreement": 0.92,
+ "VeganRecipe_reasoner_false_positive": 0,
+ "VegetarianRecipe_agreement": 0.67,
+ "VegetarianRecipe_reasoner_false_positive": 0,
+ "GlutenFreeRecipe_agreement": 1.0,
+ "GlutenFreeRecipe_reasoner_false_positive": 0
+}

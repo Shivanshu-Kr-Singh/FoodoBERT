@@ -1,0 +1,4 @@
+PREFIX fo: <http://foodobert.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?l2 (COUNT(*) AS ?c) WHERE { ?s1 fo:usesProcess ?p1 ; fo:nextStep ?s2 . ?s2 fo:usesProcess ?p2 . ?p1 rdfs:label "mix" . ?p2 rdfs:label ?l2 } GROUP BY ?l2 ORDER BY DESC(?c) LIMIT 5

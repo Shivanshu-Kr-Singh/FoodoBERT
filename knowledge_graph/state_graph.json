@@ -1,0 +1,14025 @@
+{
+ "n_nodes": 76,
+ "n_edges": 1747,
+ "is_dag": true,
+ "dropped_backward_transitions": 6101,
+ "dropped_cycle_support": 3857,
+ "edges": [
+  {
+   "from": "raw",
+   "to": "mixed",
+   "support": 11300,
+   "via": {
+    "mix": 11300
+   }
+  },
+  {
+   "from": "raw",
+   "to": "combined",
+   "support": 11280,
+   "via": {
+    "combine": 11280
+   }
+  },
+  {
+   "from": "raw",
+   "to": "beaten",
+   "support": 4372,
+   "via": {
+    "beat": 4372
+   }
+  },
+  {
+   "from": "raw",
+   "to": "boiled",
+   "support": 3274,
+   "via": {
+    "boil": 3274
+   }
+  },
+  {
+   "from": "raw",
+   "to": "whisked",
+   "support": 3202,
+   "via": {
+    "whisk": 3202
+   }
+  },
+  {
+   "from": "raw",
+   "to": "baked",
+   "support": 2792,
+   "via": {
+    "bake": 2792
+   }
+  },
+  {
+   "from": "raw",
+   "to": "seasoned",
+   "support": 2266,
+   "via": {
+    "season": 2266
+   }
+  },
+  {
+   "from": "raw",
+   "to": "browned",
+   "support": 2132,
+   "via": {
+    "brown": 2132
+   }
+  },
+  {
+   "from": "raw",
+   "to": "blended",
+   "support": 1693,
+   "via": {
+    "blend": 1693
+   }
+  },
+  {
+   "from": "raw",
+   "to": "sifted",
+   "support": 1487,
+   "via": {
+    "sift": 1487
+   }
+  },
+  {
+   "from": "raw",
+   "to": "sliced",
+   "support": 1138,
+   "via": {
+    "slice": 1138
+   }
+  },
+  {
+   "from": "raw",
+   "to": "saut\u00e9ed",
+   "support": 1131,
+   "via": {
+    "saut\u00e9": 1131
+   }
+  },
+  {
+   "from": "raw",
+   "to": "chopped",
+   "support": 1042,
+   "via": {
+    "chop": 1042
+   }
+  },
+  {
+   "from": "raw",
+   "to": "simmered",
+   "support": 1017,
+   "via": {
+    "simmer": 1017
+   }
+  },
+  {
+   "from": "raw",
+   "to": "coated",
+   "support": 920,
+   "via": {
+    "coat": 920
+   }
+  },
+  {
+   "from": "raw",
+   "to": "cooled",
+   "support": 780,
+   "via": {
+    "cool": 780
+   }
+  },
+  {
+   "from": "raw",
+   "to": "fried",
+   "support": 746,
+   "via": {
+    "fry": 746
+   }
+  },
+  {
+   "from": "raw",
+   "to": "drained",
+   "support": 733,
+   "via": {
+    "drain": 733
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "saut\u00e9ed",
+   "support": 635,
+   "via": {
+    "saut\u00e9": 635
+   }
+  },
+  {
+   "from": "raw",
+   "to": "peeled",
+   "support": 628,
+   "via": {
+    "peel": 628
+   }
+  },
+  {
+   "from": "ground",
+   "to": "combined",
+   "support": 624,
+   "via": {
+    "combine": 624
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "combined",
+   "support": 616,
+   "via": {
+    "combine": 616
+   }
+  },
+  {
+   "from": "raw",
+   "to": "whipped",
+   "support": 611,
+   "via": {
+    "whip": 611
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "mixed",
+   "support": 515,
+   "via": {
+    "mix": 515
+   }
+  },
+  {
+   "from": "ground",
+   "to": "seasoned",
+   "support": 494,
+   "via": {
+    "season": 494
+   }
+  },
+  {
+   "from": "raw",
+   "to": "roasted",
+   "support": 483,
+   "via": {
+    "roast": 483
+   }
+  },
+  {
+   "from": "raw",
+   "to": "pureed",
+   "support": 409,
+   "via": {
+    "pur\u00e9e": 409
+   }
+  },
+  {
+   "from": "raw",
+   "to": "ground",
+   "support": 388,
+   "via": {
+    "grind": 388
+   }
+  },
+  {
+   "from": "raw",
+   "to": "reduced",
+   "support": 384,
+   "via": {
+    "reduce": 384
+   }
+  },
+  {
+   "from": "ground",
+   "to": "mixed",
+   "support": 365,
+   "via": {
+    "mix": 365
+   }
+  },
+  {
+   "from": "raw",
+   "to": "mashed",
+   "support": 357,
+   "via": {
+    "mash": 357
+   }
+  },
+  {
+   "from": "ground",
+   "to": "browned",
+   "support": 338,
+   "via": {
+    "brown": 338
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "combined",
+   "support": 322,
+   "via": {
+    "combine": 322
+   }
+  },
+  {
+   "from": "raw",
+   "to": "crushed",
+   "support": 321,
+   "via": {
+    "crush": 321
+   }
+  },
+  {
+   "from": "raw",
+   "to": "soaked",
+   "support": 317,
+   "via": {
+    "soak": 317
+   }
+  },
+  {
+   "from": "raw",
+   "to": "diced",
+   "support": 316,
+   "via": {
+    "dice": 316
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "browned",
+   "support": 312,
+   "via": {
+    "brown": 312
+   }
+  },
+  {
+   "from": "combined",
+   "to": "mixed",
+   "support": 302,
+   "via": {
+    "mix": 302
+   }
+  },
+  {
+   "from": "raw",
+   "to": "toasted",
+   "support": 292,
+   "via": {
+    "toast": 292
+   }
+  },
+  {
+   "from": "softened",
+   "to": "beaten",
+   "support": 284,
+   "via": {
+    "beat": 284
+   }
+  },
+  {
+   "from": "grated",
+   "to": "combined",
+   "support": 281,
+   "via": {
+    "combine": 281
+   }
+  },
+  {
+   "from": "finely",
+   "to": "combined",
+   "support": 263,
+   "via": {
+    "combine": 263
+   }
+  },
+  {
+   "from": "raw",
+   "to": "chilled",
+   "support": 257,
+   "via": {
+    "chill": 166,
+    "refrigerate": 91
+   }
+  },
+  {
+   "from": "raw",
+   "to": "grated",
+   "support": 251,
+   "via": {
+    "grate": 251
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "baked",
+   "support": 247,
+   "via": {
+    "bake": 247
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "saut\u00e9ed",
+   "support": 235,
+   "via": {
+    "saut\u00e9": 235
+   }
+  },
+  {
+   "from": "raw",
+   "to": "rinsed",
+   "support": 220,
+   "via": {
+    "rinse": 220
+   }
+  },
+  {
+   "from": "melted",
+   "to": "combined",
+   "support": 220,
+   "via": {
+    "combine": 220
+   }
+  },
+  {
+   "from": "combined",
+   "to": "baked",
+   "support": 218,
+   "via": {
+    "bake": 218
+   }
+  },
+  {
+   "from": "minced",
+   "to": "combined",
+   "support": 216,
+   "via": {
+    "combine": 216
+   }
+  },
+  {
+   "from": "melted",
+   "to": "mixed",
+   "support": 214,
+   "via": {
+    "mix": 214
+   }
+  },
+  {
+   "from": "raw",
+   "to": "shredded",
+   "support": 211,
+   "via": {
+    "shred": 211
+   }
+  },
+  {
+   "from": "raw",
+   "to": "grilled",
+   "support": 211,
+   "via": {
+    "grill": 211
+   }
+  },
+  {
+   "from": "minced",
+   "to": "saut\u00e9ed",
+   "support": 211,
+   "via": {
+    "saut\u00e9": 211
+   }
+  },
+  {
+   "from": "combined",
+   "to": "beaten",
+   "support": 209,
+   "via": {
+    "beat": 209
+   }
+  },
+  {
+   "from": "grated",
+   "to": "mixed",
+   "support": 208,
+   "via": {
+    "mix": 208
+   }
+  },
+  {
+   "from": "raw",
+   "to": "cubed",
+   "support": 205,
+   "via": {
+    "cube": 205
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "mixed",
+   "support": 204,
+   "via": {
+    "mix": 204
+   }
+  },
+  {
+   "from": "whole",
+   "to": "combined",
+   "support": 194,
+   "via": {
+    "combine": 194
+   }
+  },
+  {
+   "from": "raw",
+   "to": "minced",
+   "support": 193,
+   "via": {
+    "mince": 193
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "beaten",
+   "support": 193,
+   "via": {
+    "beat": 193
+   }
+  },
+  {
+   "from": "whole",
+   "to": "mixed",
+   "support": 193,
+   "via": {
+    "mix": 193
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "combined",
+   "support": 192,
+   "via": {
+    "combine": 192
+   }
+  },
+  {
+   "from": "combined",
+   "to": "boiled",
+   "support": 186,
+   "via": {
+    "boil": 186
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "mixed",
+   "support": 186,
+   "via": {
+    "mix": 186
+   }
+  },
+  {
+   "from": "raw",
+   "to": "marinated",
+   "support": 181,
+   "via": {
+    "marinate": 181
+   }
+  },
+  {
+   "from": "combined",
+   "to": "seasoned",
+   "support": 175,
+   "via": {
+    "season": 175
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "baked",
+   "support": 174,
+   "via": {
+    "bake": 174
+   }
+  },
+  {
+   "from": "finely",
+   "to": "saut\u00e9ed",
+   "support": 170,
+   "via": {
+    "saut\u00e9": 170
+   }
+  },
+  {
+   "from": "diced",
+   "to": "saut\u00e9ed",
+   "support": 169,
+   "via": {
+    "saut\u00e9": 169
+   }
+  },
+  {
+   "from": "raw",
+   "to": "thickened",
+   "support": 168,
+   "via": {
+    "thicken": 168
+   }
+  },
+  {
+   "from": "ground",
+   "to": "whisked",
+   "support": 168,
+   "via": {
+    "whisk": 168
+   }
+  },
+  {
+   "from": "softened",
+   "to": "mixed",
+   "support": 166,
+   "via": {
+    "mix": 166
+   }
+  },
+  {
+   "from": "combined",
+   "to": "whisked",
+   "support": 161,
+   "via": {
+    "whisk": 161
+   }
+  },
+  {
+   "from": "finely",
+   "to": "mixed",
+   "support": 161,
+   "via": {
+    "mix": 161
+   }
+  },
+  {
+   "from": "combined",
+   "to": "coated",
+   "support": 160,
+   "via": {
+    "coat": 160
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "mixed",
+   "support": 160,
+   "via": {
+    "mix": 160
+   }
+  },
+  {
+   "from": "minced",
+   "to": "mixed",
+   "support": 154,
+   "via": {
+    "mix": 154
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "baked",
+   "support": 153,
+   "via": {
+    "bake": 153
+   }
+  },
+  {
+   "from": "packed",
+   "to": "browned",
+   "support": 152,
+   "via": {
+    "brown": 152
+   }
+  },
+  {
+   "from": "raw",
+   "to": "crumbled",
+   "support": 151,
+   "via": {
+    "crumble": 151
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "combined",
+   "support": 150,
+   "via": {
+    "combine": 150
+   }
+  },
+  {
+   "from": "packed",
+   "to": "combined",
+   "support": 144,
+   "via": {
+    "combine": 144
+   }
+  },
+  {
+   "from": "raw",
+   "to": "trimmed",
+   "support": 141,
+   "via": {
+    "trim": 141
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "combined",
+   "support": 137,
+   "via": {
+    "combine": 137
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "seasoned",
+   "support": 135,
+   "via": {
+    "season": 135
+   }
+  },
+  {
+   "from": "raw",
+   "to": "kneaded",
+   "support": 133,
+   "via": {
+    "knead": 133
+   }
+  },
+  {
+   "from": "dried",
+   "to": "combined",
+   "support": 132,
+   "via": {
+    "combine": 132
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "boiled",
+   "support": 131,
+   "via": {
+    "boil": 131
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "mixed",
+   "support": 128,
+   "via": {
+    "mix": 128
+   }
+  },
+  {
+   "from": "diced",
+   "to": "mixed",
+   "support": 126,
+   "via": {
+    "mix": 126
+   }
+  },
+  {
+   "from": "softened",
+   "to": "combined",
+   "support": 126,
+   "via": {
+    "combine": 126
+   }
+  },
+  {
+   "from": "raw",
+   "to": "frozen",
+   "support": 125,
+   "via": {
+    "freeze": 125
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "fried",
+   "support": 123,
+   "via": {
+    "fry": 123
+   }
+  },
+  {
+   "from": "diced",
+   "to": "combined",
+   "support": 123,
+   "via": {
+    "combine": 123
+   }
+  },
+  {
+   "from": "whole",
+   "to": "whisked",
+   "support": 122,
+   "via": {
+    "whisk": 122
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "seasoned",
+   "support": 121,
+   "via": {
+    "season": 121
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "baked",
+   "support": 120,
+   "via": {
+    "bake": 120
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "mixed",
+   "support": 119,
+   "via": {
+    "mix": 119
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "combined",
+   "support": 118,
+   "via": {
+    "combine": 118
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "coated",
+   "support": 116,
+   "via": {
+    "coat": 116
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "combined",
+   "support": 116,
+   "via": {
+    "combine": 116
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "whisked",
+   "support": 115,
+   "via": {
+    "whisk": 115
+   }
+  },
+  {
+   "from": "baked",
+   "to": "cooled",
+   "support": 114,
+   "via": {
+    "cool": 114
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "simmered",
+   "support": 112,
+   "via": {
+    "simmer": 112
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "beaten",
+   "support": 110,
+   "via": {
+    "beat": 110
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "whisked",
+   "support": 108,
+   "via": {
+    "whisk": 108
+   }
+  },
+  {
+   "from": "raw",
+   "to": "strained",
+   "support": 105,
+   "via": {
+    "strain": 105
+   }
+  },
+  {
+   "from": "combined",
+   "to": "browned",
+   "support": 105,
+   "via": {
+    "brown": 105
+   }
+  },
+  {
+   "from": "raw",
+   "to": "steamed",
+   "support": 103,
+   "via": {
+    "steam": 103
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "cooled",
+   "support": 103,
+   "via": {
+    "cool": 103
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "drained",
+   "support": 103,
+   "via": {
+    "drain": 103
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "combined",
+   "support": 103,
+   "via": {
+    "combine": 103
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "chopped",
+   "support": 100,
+   "via": {
+    "chop": 100
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "boiled",
+   "support": 99,
+   "via": {
+    "boil": 99
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "browned",
+   "support": 98,
+   "via": {
+    "brown": 98
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "baked",
+   "support": 98,
+   "via": {
+    "bake": 98
+   }
+  },
+  {
+   "from": "finely",
+   "to": "chopped",
+   "support": 97,
+   "via": {
+    "chop": 97
+   }
+  },
+  {
+   "from": "diced",
+   "to": "browned",
+   "support": 94,
+   "via": {
+    "brown": 94
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "mixed",
+   "support": 93,
+   "via": {
+    "mix": 93
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "browned",
+   "support": 92,
+   "via": {
+    "brown": 92
+   }
+  },
+  {
+   "from": "raw",
+   "to": "stir-fried",
+   "support": 90,
+   "via": {
+    "stir-fry": 90
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "boiled",
+   "support": 86,
+   "via": {
+    "boil": 86
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "mixed",
+   "support": 86,
+   "via": {
+    "mix": 86
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "boiled",
+   "support": 86,
+   "via": {
+    "boil": 86
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "seasoned",
+   "support": 85,
+   "via": {
+    "season": 85
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "cooled",
+   "support": 84,
+   "via": {
+    "cool": 84
+   }
+  },
+  {
+   "from": "grated",
+   "to": "baked",
+   "support": 84,
+   "via": {
+    "bake": 84
+   }
+  },
+  {
+   "from": "dried",
+   "to": "mixed",
+   "support": 83,
+   "via": {
+    "mix": 83
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "combined",
+   "support": 80,
+   "via": {
+    "combine": 80
+   }
+  },
+  {
+   "from": "whole",
+   "to": "sliced",
+   "support": 80,
+   "via": {
+    "slice": 80
+   }
+  },
+  {
+   "from": "whole",
+   "to": "beaten",
+   "support": 80,
+   "via": {
+    "beat": 80
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "baked",
+   "support": 79,
+   "via": {
+    "bake": 79
+   }
+  },
+  {
+   "from": "raw",
+   "to": "stuffed",
+   "support": 78,
+   "via": {
+    "stuff": 78
+   }
+  },
+  {
+   "from": "whole",
+   "to": "baked",
+   "support": 78,
+   "via": {
+    "bake": 78
+   }
+  },
+  {
+   "from": "raw",
+   "to": "halved",
+   "support": 77,
+   "via": {
+    "halve": 77
+   }
+  },
+  {
+   "from": "raw",
+   "to": "quartered",
+   "support": 76,
+   "via": {
+    "quarter": 76
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "reduced",
+   "support": 76,
+   "via": {
+    "reduce": 76
+   }
+  },
+  {
+   "from": "combined",
+   "to": "blended",
+   "support": 73,
+   "via": {
+    "blend": 73
+   }
+  },
+  {
+   "from": "coated",
+   "to": "baked",
+   "support": 72,
+   "via": {
+    "bake": 72
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "whipped",
+   "support": 71,
+   "via": {
+    "whip": 71
+   }
+  },
+  {
+   "from": "browned",
+   "to": "baked",
+   "support": 71,
+   "via": {
+    "bake": 71
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "whisked",
+   "support": 71,
+   "via": {
+    "whisk": 71
+   }
+  },
+  {
+   "from": "minced",
+   "to": "browned",
+   "support": 70,
+   "via": {
+    "brown": 70
+   }
+  },
+  {
+   "from": "grated",
+   "to": "beaten",
+   "support": 69,
+   "via": {
+    "beat": 69
+   }
+  },
+  {
+   "from": "packed",
+   "to": "mixed",
+   "support": 68,
+   "via": {
+    "mix": 68
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "saut\u00e9ed",
+   "support": 68,
+   "via": {
+    "saut\u00e9": 68
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "kneaded",
+   "support": 67,
+   "via": {
+    "knead": 67
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "sliced",
+   "support": 67,
+   "via": {
+    "slice": 67
+   }
+  },
+  {
+   "from": "raw",
+   "to": "cored",
+   "support": 66,
+   "via": {
+    "core": 66
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "beaten",
+   "support": 66,
+   "via": {
+    "beat": 66
+   }
+  },
+  {
+   "from": "whole",
+   "to": "boiled",
+   "support": 66,
+   "via": {
+    "boil": 66
+   }
+  },
+  {
+   "from": "packed",
+   "to": "beaten",
+   "support": 66,
+   "via": {
+    "beat": 66
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "fried",
+   "support": 65,
+   "via": {
+    "fry": 65
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "seasoned",
+   "support": 65,
+   "via": {
+    "season": 65
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "ground",
+   "support": 65,
+   "via": {
+    "grind": 65
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "saut\u00e9ed",
+   "support": 64,
+   "via": {
+    "saut\u00e9": 64
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "simmered",
+   "support": 64,
+   "via": {
+    "simmer": 64
+   }
+  },
+  {
+   "from": "ground",
+   "to": "baked",
+   "support": 64,
+   "via": {
+    "bake": 64
+   }
+  },
+  {
+   "from": "browned",
+   "to": "boiled",
+   "support": 63,
+   "via": {
+    "boil": 63
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "baked",
+   "support": 63,
+   "via": {
+    "bake": 63
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "combined",
+   "support": 63,
+   "via": {
+    "combine": 63
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "simmered",
+   "support": 62,
+   "via": {
+    "simmer": 62
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "sliced",
+   "support": 62,
+   "via": {
+    "slice": 62
+   }
+  },
+  {
+   "from": "ground",
+   "to": "boiled",
+   "support": 62,
+   "via": {
+    "boil": 62
+   }
+  },
+  {
+   "from": "ground",
+   "to": "sifted",
+   "support": 62,
+   "via": {
+    "sift": 62
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "drained",
+   "support": 61,
+   "via": {
+    "drain": 61
+   }
+  },
+  {
+   "from": "raw",
+   "to": "caramelized",
+   "support": 60,
+   "via": {
+    "caramelize": 54,
+    "caramelise": 6
+   }
+  },
+  {
+   "from": "drained",
+   "to": "mixed",
+   "support": 60,
+   "via": {
+    "mix": 60
+   }
+  },
+  {
+   "from": "combined",
+   "to": "whipped",
+   "support": 59,
+   "via": {
+    "whip": 59
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "beaten",
+   "support": 59,
+   "via": {
+    "beat": 59
+   }
+  },
+  {
+   "from": "diced",
+   "to": "boiled",
+   "support": 59,
+   "via": {
+    "boil": 59
+   }
+  },
+  {
+   "from": "combined",
+   "to": "cooled",
+   "support": 58,
+   "via": {
+    "cool": 58
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "boiled",
+   "support": 58,
+   "via": {
+    "boil": 58
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "blended",
+   "support": 57,
+   "via": {
+    "blend": 57
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "whipped",
+   "support": 56,
+   "via": {
+    "whip": 56
+   }
+  },
+  {
+   "from": "combined",
+   "to": "simmered",
+   "support": 56,
+   "via": {
+    "simmer": 56
+   }
+  },
+  {
+   "from": "baked",
+   "to": "roasted",
+   "support": 56,
+   "via": {
+    "roast": 56
+   }
+  },
+  {
+   "from": "diced",
+   "to": "seasoned",
+   "support": 56,
+   "via": {
+    "season": 56
+   }
+  },
+  {
+   "from": "finely",
+   "to": "browned",
+   "support": 56,
+   "via": {
+    "brown": 56
+   }
+  },
+  {
+   "from": "dried",
+   "to": "boiled",
+   "support": 56,
+   "via": {
+    "boil": 56
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "seasoned",
+   "support": 55,
+   "via": {
+    "season": 55
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "drained",
+   "support": 55,
+   "via": {
+    "drain": 55
+   }
+  },
+  {
+   "from": "minced",
+   "to": "whisked",
+   "support": 55,
+   "via": {
+    "whisk": 55
+   }
+  },
+  {
+   "from": "combined",
+   "to": "drained",
+   "support": 54,
+   "via": {
+    "drain": 54
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "cooled",
+   "support": 54,
+   "via": {
+    "cool": 54
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "chopped",
+   "support": 54,
+   "via": {
+    "chop": 54
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "browned",
+   "support": 54,
+   "via": {
+    "brown": 54
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "saut\u00e9ed",
+   "support": 54,
+   "via": {
+    "saut\u00e9": 54
+   }
+  },
+  {
+   "from": "raw",
+   "to": "broiled",
+   "support": 52,
+   "via": {
+    "broil": 52
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "cooled",
+   "support": 52,
+   "via": {
+    "cool": 52
+   }
+  },
+  {
+   "from": "ground",
+   "to": "beaten",
+   "support": 52,
+   "via": {
+    "beat": 52
+   }
+  },
+  {
+   "from": "melted",
+   "to": "whisked",
+   "support": 52,
+   "via": {
+    "whisk": 52
+   }
+  },
+  {
+   "from": "melted",
+   "to": "baked",
+   "support": 52,
+   "via": {
+    "bake": 52
+   }
+  },
+  {
+   "from": "browned",
+   "to": "simmered",
+   "support": 51,
+   "via": {
+    "simmer": 51
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "sliced",
+   "support": 51,
+   "via": {
+    "slice": 51
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "blended",
+   "support": 50,
+   "via": {
+    "blend": 50
+   }
+  },
+  {
+   "from": "diced",
+   "to": "simmered",
+   "support": 50,
+   "via": {
+    "simmer": 50
+   }
+  },
+  {
+   "from": "finely",
+   "to": "whisked",
+   "support": 50,
+   "via": {
+    "whisk": 50
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "baked",
+   "support": 49,
+   "via": {
+    "bake": 49
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "chopped",
+   "support": 49,
+   "via": {
+    "chop": 49
+   }
+  },
+  {
+   "from": "ground",
+   "to": "saut\u00e9ed",
+   "support": 49,
+   "via": {
+    "saut\u00e9": 49
+   }
+  },
+  {
+   "from": "melted",
+   "to": "beaten",
+   "support": 49,
+   "via": {
+    "beat": 49
+   }
+  },
+  {
+   "from": "combined",
+   "to": "kneaded",
+   "support": 48,
+   "via": {
+    "knead": 48
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "baked",
+   "support": 48,
+   "via": {
+    "bake": 48
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "simmered",
+   "support": 48,
+   "via": {
+    "simmer": 48
+   }
+  },
+  {
+   "from": "finely",
+   "to": "seasoned",
+   "support": 48,
+   "via": {
+    "season": 48
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "whipped",
+   "support": 46,
+   "via": {
+    "whip": 46
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "browned",
+   "support": 46,
+   "via": {
+    "brown": 46
+   }
+  },
+  {
+   "from": "grated",
+   "to": "whisked",
+   "support": 46,
+   "via": {
+    "whisk": 46
+   }
+  },
+  {
+   "from": "combined",
+   "to": "saut\u00e9ed",
+   "support": 45,
+   "via": {
+    "saut\u00e9": 45
+   }
+  },
+  {
+   "from": "ground",
+   "to": "drained",
+   "support": 45,
+   "via": {
+    "drain": 45
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "mixed",
+   "support": 45,
+   "via": {
+    "mix": 45
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "coated",
+   "support": 44,
+   "via": {
+    "coat": 44
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "roasted",
+   "support": 43,
+   "via": {
+    "roast": 43
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "drained",
+   "support": 43,
+   "via": {
+    "drain": 43
+   }
+  },
+  {
+   "from": "halved",
+   "to": "combined",
+   "support": 43,
+   "via": {
+    "combine": 43
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "coated",
+   "support": 42,
+   "via": {
+    "coat": 42
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "coated",
+   "support": 42,
+   "via": {
+    "coat": 42
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "mixed",
+   "support": 42,
+   "via": {
+    "mix": 42
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "browned",
+   "support": 42,
+   "via": {
+    "brown": 42
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "combined",
+   "support": 42,
+   "via": {
+    "combine": 42
+   }
+  },
+  {
+   "from": "raw",
+   "to": "seared",
+   "support": 41,
+   "via": {
+    "sear": 41
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "fried",
+   "support": 41,
+   "via": {
+    "fry": 41
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "coated",
+   "support": 41,
+   "via": {
+    "coat": 41
+   }
+  },
+  {
+   "from": "ground",
+   "to": "blended",
+   "support": 41,
+   "via": {
+    "blend": 41
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "mixed",
+   "support": 41,
+   "via": {
+    "mix": 41
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "chopped",
+   "support": 41,
+   "via": {
+    "chop": 41
+   }
+  },
+  {
+   "from": "raw",
+   "to": "blanched",
+   "support": 40,
+   "via": {
+    "blanch": 40
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "boiled",
+   "support": 40,
+   "via": {
+    "boil": 40
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "coated",
+   "support": 40,
+   "via": {
+    "coat": 40
+   }
+  },
+  {
+   "from": "softened",
+   "to": "blended",
+   "support": 40,
+   "via": {
+    "blend": 40
+   }
+  },
+  {
+   "from": "whole",
+   "to": "chopped",
+   "support": 40,
+   "via": {
+    "chop": 40
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "grilled",
+   "support": 39,
+   "via": {
+    "grill": 39
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "pureed",
+   "support": 39,
+   "via": {
+    "pur\u00e9e": 39
+   }
+  },
+  {
+   "from": "coated",
+   "to": "browned",
+   "support": 39,
+   "via": {
+    "brown": 39
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "drained",
+   "support": 39,
+   "via": {
+    "drain": 39
+   }
+  },
+  {
+   "from": "grated",
+   "to": "seasoned",
+   "support": 39,
+   "via": {
+    "season": 39
+   }
+  },
+  {
+   "from": "grated",
+   "to": "peeled",
+   "support": 39,
+   "via": {
+    "peel": 39
+   }
+  },
+  {
+   "from": "finely",
+   "to": "fried",
+   "support": 39,
+   "via": {
+    "fry": 39
+   }
+  },
+  {
+   "from": "dried",
+   "to": "seasoned",
+   "support": 39,
+   "via": {
+    "season": 39
+   }
+  },
+  {
+   "from": "combined",
+   "to": "chilled",
+   "support": 38,
+   "via": {
+    "refrigerate": 18,
+    "chill": 20
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "grilled",
+   "support": 38,
+   "via": {
+    "grill": 38
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "simmered",
+   "support": 37,
+   "via": {
+    "simmer": 37
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "browned",
+   "support": 36,
+   "via": {
+    "brown": 36
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "boiled",
+   "support": 36,
+   "via": {
+    "boil": 36
+   }
+  },
+  {
+   "from": "whole",
+   "to": "browned",
+   "support": 36,
+   "via": {
+    "brown": 36
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "blended",
+   "support": 35,
+   "via": {
+    "blend": 35
+   }
+  },
+  {
+   "from": "grated",
+   "to": "blended",
+   "support": 35,
+   "via": {
+    "blend": 35
+   }
+  },
+  {
+   "from": "dried",
+   "to": "soaked",
+   "support": 35,
+   "via": {
+    "soak": 35
+   }
+  },
+  {
+   "from": "halved",
+   "to": "baked",
+   "support": 35,
+   "via": {
+    "bake": 35
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "blended",
+   "support": 34,
+   "via": {
+    "blend": 34
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "baked",
+   "support": 34,
+   "via": {
+    "bake": 34
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "browned",
+   "support": 34,
+   "via": {
+    "brown": 34
+   }
+  },
+  {
+   "from": "minced",
+   "to": "seasoned",
+   "support": 34,
+   "via": {
+    "season": 34
+   }
+  },
+  {
+   "from": "whole",
+   "to": "diced",
+   "support": 34,
+   "via": {
+    "dice": 34
+   }
+  },
+  {
+   "from": "browned",
+   "to": "cooled",
+   "support": 33,
+   "via": {
+    "cool": 33
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "reduced",
+   "support": 33,
+   "via": {
+    "reduce": 33
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "seasoned",
+   "support": 33,
+   "via": {
+    "season": 33
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "boiled",
+   "support": 33,
+   "via": {
+    "boil": 33
+   }
+  },
+  {
+   "from": "combined",
+   "to": "reduced",
+   "support": 32,
+   "via": {
+    "reduce": 32
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "chilled",
+   "support": 32,
+   "via": {
+    "chill": 27,
+    "refrigerate": 5
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "boiled",
+   "support": 32,
+   "via": {
+    "boil": 32
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "coated",
+   "support": 32,
+   "via": {
+    "coat": 32
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "drained",
+   "support": 32,
+   "via": {
+    "drain": 32
+   }
+  },
+  {
+   "from": "canned",
+   "to": "mixed",
+   "support": 32,
+   "via": {
+    "mix": 32
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "simmered",
+   "support": 31,
+   "via": {
+    "simmer": 31
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "boiled",
+   "support": 31,
+   "via": {
+    "boil": 31
+   }
+  },
+  {
+   "from": "diced",
+   "to": "chopped",
+   "support": 31,
+   "via": {
+    "chop": 31
+   }
+  },
+  {
+   "from": "diced",
+   "to": "fried",
+   "support": 31,
+   "via": {
+    "fry": 31
+   }
+  },
+  {
+   "from": "minced",
+   "to": "boiled",
+   "support": 31,
+   "via": {
+    "boil": 31
+   }
+  },
+  {
+   "from": "blended",
+   "to": "baked",
+   "support": 30,
+   "via": {
+    "bake": 30
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "baked",
+   "support": 30,
+   "via": {
+    "bake": 30
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "simmered",
+   "support": 30,
+   "via": {
+    "simmer": 30
+   }
+  },
+  {
+   "from": "drained",
+   "to": "baked",
+   "support": 30,
+   "via": {
+    "bake": 30
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "diced",
+   "support": 30,
+   "via": {
+    "dice": 30
+   }
+  },
+  {
+   "from": "finely",
+   "to": "beaten",
+   "support": 30,
+   "via": {
+    "beat": 30
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "whipped",
+   "support": 30,
+   "via": {
+    "whip": 30
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "simmered",
+   "support": 29,
+   "via": {
+    "simmer": 29
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "toasted",
+   "support": 29,
+   "via": {
+    "toast": 29
+   }
+  },
+  {
+   "from": "ground",
+   "to": "pureed",
+   "support": 29,
+   "via": {
+    "pur\u00e9e": 29
+   }
+  },
+  {
+   "from": "ground",
+   "to": "fried",
+   "support": 29,
+   "via": {
+    "fry": 29
+   }
+  },
+  {
+   "from": "whole",
+   "to": "peeled",
+   "support": 29,
+   "via": {
+    "peel": 29
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "boiled",
+   "support": 29,
+   "via": {
+    "boil": 29
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "fried",
+   "support": 28,
+   "via": {
+    "fry": 28
+   }
+  },
+  {
+   "from": "combined",
+   "to": "grilled",
+   "support": 28,
+   "via": {
+    "grill": 28
+   }
+  },
+  {
+   "from": "combined",
+   "to": "roasted",
+   "support": 28,
+   "via": {
+    "roast": 28
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "cooled",
+   "support": 28,
+   "via": {
+    "cool": 28
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "drained",
+   "support": 28,
+   "via": {
+    "drain": 28
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "coated",
+   "support": 28,
+   "via": {
+    "coat": 28
+   }
+  },
+  {
+   "from": "minced",
+   "to": "chopped",
+   "support": 28,
+   "via": {
+    "chop": 28
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "blended",
+   "support": 28,
+   "via": {
+    "blend": 28
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "beaten",
+   "support": 28,
+   "via": {
+    "beat": 28
+   }
+  },
+  {
+   "from": "raw",
+   "to": "poached",
+   "support": 27,
+   "via": {
+    "poach": 27
+   }
+  },
+  {
+   "from": "combined",
+   "to": "strained",
+   "support": 27,
+   "via": {
+    "strain": 27
+   }
+  },
+  {
+   "from": "combined",
+   "to": "fried",
+   "support": 27,
+   "via": {
+    "fry": 27
+   }
+  },
+  {
+   "from": "baked",
+   "to": "broiled",
+   "support": 27,
+   "via": {
+    "broil": 27
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "saut\u00e9ed",
+   "support": 27,
+   "via": {
+    "saut\u00e9": 27
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "browned",
+   "support": 27,
+   "via": {
+    "brown": 27
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "reduced",
+   "support": 27,
+   "via": {
+    "reduce": 27
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "roasted",
+   "support": 27,
+   "via": {
+    "roast": 27
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "seasoned",
+   "support": 27,
+   "via": {
+    "season": 27
+   }
+  },
+  {
+   "from": "whole",
+   "to": "saut\u00e9ed",
+   "support": 27,
+   "via": {
+    "saut\u00e9": 27
+   }
+  },
+  {
+   "from": "whole",
+   "to": "seasoned",
+   "support": 27,
+   "via": {
+    "season": 27
+   }
+  },
+  {
+   "from": "canned",
+   "to": "combined",
+   "support": 27,
+   "via": {
+    "combine": 27
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "stir-fried",
+   "support": 26,
+   "via": {
+    "stir-fry": 26
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "roasted",
+   "support": 26,
+   "via": {
+    "roast": 26
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "fried",
+   "support": 26,
+   "via": {
+    "fry": 26
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "roasted",
+   "support": 26,
+   "via": {
+    "roast": 26
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "pureed",
+   "support": 26,
+   "via": {
+    "pur\u00e9e": 26
+   }
+  },
+  {
+   "from": "softened",
+   "to": "baked",
+   "support": 26,
+   "via": {
+    "bake": 26
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "boiled",
+   "support": 26,
+   "via": {
+    "boil": 26
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "combined",
+   "support": 26,
+   "via": {
+    "combine": 26
+   }
+  },
+  {
+   "from": "dried",
+   "to": "saut\u00e9ed",
+   "support": 26,
+   "via": {
+    "saut\u00e9": 26
+   }
+  },
+  {
+   "from": "stuffed",
+   "to": "baked",
+   "support": 26,
+   "via": {
+    "bake": 26
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "mixed",
+   "support": 26,
+   "via": {
+    "mix": 26
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "combined",
+   "support": 26,
+   "via": {
+    "combine": 26
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "roasted",
+   "support": 25,
+   "via": {
+    "roast": 25
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "chilled",
+   "support": 25,
+   "via": {
+    "chill": 18,
+    "refrigerate": 7
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "simmered",
+   "support": 25,
+   "via": {
+    "simmer": 25
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "toasted",
+   "support": 25,
+   "via": {
+    "toast": 25
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "whisked",
+   "support": 25,
+   "via": {
+    "whisk": 25
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "beaten",
+   "support": 25,
+   "via": {
+    "beat": 25
+   }
+  },
+  {
+   "from": "whole",
+   "to": "simmered",
+   "support": 25,
+   "via": {
+    "simmer": 25
+   }
+  },
+  {
+   "from": "whole",
+   "to": "blended",
+   "support": 25,
+   "via": {
+    "blend": 25
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "mixed",
+   "support": 25,
+   "via": {
+    "mix": 25
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "grilled",
+   "support": 24,
+   "via": {
+    "grill": 24
+   }
+  },
+  {
+   "from": "combined",
+   "to": "stir-fried",
+   "support": 24,
+   "via": {
+    "stir-fry": 24
+   }
+  },
+  {
+   "from": "cooled",
+   "to": "chilled",
+   "support": 24,
+   "via": {
+    "refrigerate": 16,
+    "chill": 8
+   }
+  },
+  {
+   "from": "drained",
+   "to": "boiled",
+   "support": 24,
+   "via": {
+    "boil": 24
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "cooled",
+   "support": 24,
+   "via": {
+    "cool": 24
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "combined",
+   "support": 24,
+   "via": {
+    "combine": 24
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "ground",
+   "support": 24,
+   "via": {
+    "grind": 24
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "beaten",
+   "support": 24,
+   "via": {
+    "beat": 24
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "stuffed",
+   "support": 23,
+   "via": {
+    "stuff": 23
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "browned",
+   "support": 23,
+   "via": {
+    "brown": 23
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "peeled",
+   "support": 23,
+   "via": {
+    "peel": 23
+   }
+  },
+  {
+   "from": "diced",
+   "to": "drained",
+   "support": 23,
+   "via": {
+    "drain": 23
+   }
+  },
+  {
+   "from": "packed",
+   "to": "whisked",
+   "support": 23,
+   "via": {
+    "whisk": 23
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "baked",
+   "support": 23,
+   "via": {
+    "bake": 23
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "seasoned",
+   "support": 23,
+   "via": {
+    "season": 23
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "reduced",
+   "support": 22,
+   "via": {
+    "reduce": 22
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "cooled",
+   "support": 22,
+   "via": {
+    "cool": 22
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "beaten",
+   "support": 22,
+   "via": {
+    "beat": 22
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "boiled",
+   "support": 22,
+   "via": {
+    "boil": 22
+   }
+  },
+  {
+   "from": "grated",
+   "to": "chopped",
+   "support": 22,
+   "via": {
+    "chop": 22
+   }
+  },
+  {
+   "from": "melted",
+   "to": "browned",
+   "support": 22,
+   "via": {
+    "brown": 22
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "chopped",
+   "support": 22,
+   "via": {
+    "chop": 22
+   }
+  },
+  {
+   "from": "dried",
+   "to": "drained",
+   "support": 22,
+   "via": {
+    "drain": 22
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "baked",
+   "support": 22,
+   "via": {
+    "bake": 22
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "baked",
+   "support": 22,
+   "via": {
+    "bake": 22
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "saut\u00e9ed",
+   "support": 21,
+   "via": {
+    "saut\u00e9": 21
+   }
+  },
+  {
+   "from": "combined",
+   "to": "toasted",
+   "support": 21,
+   "via": {
+    "toast": 21
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "steamed",
+   "support": 21,
+   "via": {
+    "steam": 21
+   }
+  },
+  {
+   "from": "baked",
+   "to": "toasted",
+   "support": 21,
+   "via": {
+    "toast": 21
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "ground",
+   "support": 21,
+   "via": {
+    "grind": 21
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "mashed",
+   "support": 21,
+   "via": {
+    "mash": 21
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "cooled",
+   "support": 21,
+   "via": {
+    "cool": 21
+   }
+  },
+  {
+   "from": "coated",
+   "to": "fried",
+   "support": 21,
+   "via": {
+    "fry": 21
+   }
+  },
+  {
+   "from": "fried",
+   "to": "simmered",
+   "support": 21,
+   "via": {
+    "simmer": 21
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "mashed",
+   "support": 21,
+   "via": {
+    "mash": 21
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "baked",
+   "support": 21,
+   "via": {
+    "bake": 21
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "saut\u00e9ed",
+   "support": 21,
+   "via": {
+    "saut\u00e9": 21
+   }
+  },
+  {
+   "from": "finely",
+   "to": "peeled",
+   "support": 21,
+   "via": {
+    "peel": 21
+   }
+  },
+  {
+   "from": "finely",
+   "to": "boiled",
+   "support": 21,
+   "via": {
+    "boil": 21
+   }
+  },
+  {
+   "from": "finely",
+   "to": "diced",
+   "support": 21,
+   "via": {
+    "dice": 21
+   }
+  },
+  {
+   "from": "melted",
+   "to": "blended",
+   "support": 21,
+   "via": {
+    "blend": 21
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "coated",
+   "support": 21,
+   "via": {
+    "coat": 21
+   }
+  },
+  {
+   "from": "whole",
+   "to": "drained",
+   "support": 21,
+   "via": {
+    "drain": 21
+   }
+  },
+  {
+   "from": "dried",
+   "to": "whisked",
+   "support": 21,
+   "via": {
+    "whisk": 21
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "baked",
+   "support": 21,
+   "via": {
+    "bake": 21
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "chilled",
+   "support": 20,
+   "via": {
+    "chill": 14,
+    "refrigerate": 6
+   }
+  },
+  {
+   "from": "browned",
+   "to": "reduced",
+   "support": 20,
+   "via": {
+    "reduce": 20
+   }
+  },
+  {
+   "from": "coated",
+   "to": "grilled",
+   "support": 20,
+   "via": {
+    "grill": 20
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "blended",
+   "support": 20,
+   "via": {
+    "blend": 20
+   }
+  },
+  {
+   "from": "ground",
+   "to": "coated",
+   "support": 20,
+   "via": {
+    "coat": 20
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "rinsed",
+   "support": 20,
+   "via": {
+    "rinse": 20
+   }
+  },
+  {
+   "from": "grated",
+   "to": "drained",
+   "support": 20,
+   "via": {
+    "drain": 20
+   }
+  },
+  {
+   "from": "finely",
+   "to": "simmered",
+   "support": 20,
+   "via": {
+    "simmer": 20
+   }
+  },
+  {
+   "from": "finely",
+   "to": "ground",
+   "support": 20,
+   "via": {
+    "grind": 20
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "sliced",
+   "support": 20,
+   "via": {
+    "slice": 20
+   }
+  },
+  {
+   "from": "whole",
+   "to": "toasted",
+   "support": 20,
+   "via": {
+    "toast": 20
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "combined",
+   "support": 20,
+   "via": {
+    "combine": 20
+   }
+  },
+  {
+   "from": "combined",
+   "to": "frozen",
+   "support": 19,
+   "via": {
+    "freeze": 19
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "thickened",
+   "support": 19,
+   "via": {
+    "thicken": 19
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "roasted",
+   "support": 19,
+   "via": {
+    "roast": 19
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "crushed",
+   "support": 19,
+   "via": {
+    "crush": 19
+   }
+  },
+  {
+   "from": "ground",
+   "to": "simmered",
+   "support": 19,
+   "via": {
+    "simmer": 19
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "crushed",
+   "support": 19,
+   "via": {
+    "crush": 19
+   }
+  },
+  {
+   "from": "softened",
+   "to": "browned",
+   "support": 19,
+   "via": {
+    "brown": 19
+   }
+  },
+  {
+   "from": "dried",
+   "to": "simmered",
+   "support": 19,
+   "via": {
+    "simmer": 19
+   }
+  },
+  {
+   "from": "cored",
+   "to": "combined",
+   "support": 19,
+   "via": {
+    "combine": 19
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "combined",
+   "support": 19,
+   "via": {
+    "combine": 19
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "fried",
+   "support": 18,
+   "via": {
+    "fry": 18
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "blended",
+   "support": 18,
+   "via": {
+    "blend": 18
+   }
+  },
+  {
+   "from": "drained",
+   "to": "seasoned",
+   "support": 18,
+   "via": {
+    "season": 18
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "reduced",
+   "support": 18,
+   "via": {
+    "reduce": 18
+   }
+  },
+  {
+   "from": "ground",
+   "to": "mashed",
+   "support": 18,
+   "via": {
+    "mash": 18
+   }
+  },
+  {
+   "from": "ground",
+   "to": "crumbled",
+   "support": 18,
+   "via": {
+    "crumble": 18
+   }
+  },
+  {
+   "from": "grated",
+   "to": "ground",
+   "support": 18,
+   "via": {
+    "grind": 18
+   }
+  },
+  {
+   "from": "finely",
+   "to": "coated",
+   "support": 18,
+   "via": {
+    "coat": 18
+   }
+  },
+  {
+   "from": "minced",
+   "to": "stir-fried",
+   "support": 18,
+   "via": {
+    "stir-fry": 18
+   }
+  },
+  {
+   "from": "minced",
+   "to": "fried",
+   "support": 18,
+   "via": {
+    "fry": 18
+   }
+  },
+  {
+   "from": "raw",
+   "to": "julienned",
+   "support": 17,
+   "via": {
+    "julienne": 17
+   }
+  },
+  {
+   "from": "combined",
+   "to": "pureed",
+   "support": 17,
+   "via": {
+    "pur\u00e9e": 17
+   }
+  },
+  {
+   "from": "combined",
+   "to": "thickened",
+   "support": 17,
+   "via": {
+    "thicken": 17
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "kneaded",
+   "support": 17,
+   "via": {
+    "knead": 17
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "diced",
+   "support": 17,
+   "via": {
+    "dice": 17
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "broiled",
+   "support": 17,
+   "via": {
+    "broil": 17
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "blended",
+   "support": 17,
+   "via": {
+    "blend": 17
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "fried",
+   "support": 17,
+   "via": {
+    "fry": 17
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "cooled",
+   "support": 17,
+   "via": {
+    "cool": 17
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "mixed",
+   "support": 17,
+   "via": {
+    "mix": 17
+   }
+  },
+  {
+   "from": "grated",
+   "to": "browned",
+   "support": 17,
+   "via": {
+    "brown": 17
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "combined",
+   "support": 17,
+   "via": {
+    "combine": 17
+   }
+  },
+  {
+   "from": "melted",
+   "to": "coated",
+   "support": 17,
+   "via": {
+    "coat": 17
+   }
+  },
+  {
+   "from": "minced",
+   "to": "blended",
+   "support": 17,
+   "via": {
+    "blend": 17
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "boiled",
+   "support": 17,
+   "via": {
+    "boil": 17
+   }
+  },
+  {
+   "from": "whole",
+   "to": "rinsed",
+   "support": 17,
+   "via": {
+    "rinse": 17
+   }
+  },
+  {
+   "from": "dried",
+   "to": "baked",
+   "support": 17,
+   "via": {
+    "bake": 17
+   }
+  },
+  {
+   "from": "halved",
+   "to": "sliced",
+   "support": 17,
+   "via": {
+    "slice": 17
+   }
+  },
+  {
+   "from": "cored",
+   "to": "mixed",
+   "support": 17,
+   "via": {
+    "mix": 17
+   }
+  },
+  {
+   "from": "canned",
+   "to": "boiled",
+   "support": 17,
+   "via": {
+    "boil": 17
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "caramelized",
+   "support": 16,
+   "via": {
+    "caramelize": 14,
+    "caramelise": 2
+   }
+  },
+  {
+   "from": "combined",
+   "to": "stuffed",
+   "support": 16,
+   "via": {
+    "stuff": 16
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "boiled",
+   "support": 16,
+   "via": {
+    "boil": 16
+   }
+  },
+  {
+   "from": "browned",
+   "to": "fried",
+   "support": 16,
+   "via": {
+    "fry": 16
+   }
+  },
+  {
+   "from": "blended",
+   "to": "chilled",
+   "support": 16,
+   "via": {
+    "chill": 9,
+    "refrigerate": 7
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "chilled",
+   "support": 16,
+   "via": {
+    "refrigerate": 7,
+    "chill": 9
+   }
+  },
+  {
+   "from": "coated",
+   "to": "roasted",
+   "support": 16,
+   "via": {
+    "roast": 16
+   }
+  },
+  {
+   "from": "drained",
+   "to": "simmered",
+   "support": 16,
+   "via": {
+    "simmer": 16
+   }
+  },
+  {
+   "from": "drained",
+   "to": "coated",
+   "support": 16,
+   "via": {
+    "coat": 16
+   }
+  },
+  {
+   "from": "ground",
+   "to": "crushed",
+   "support": 16,
+   "via": {
+    "crush": 16
+   }
+  },
+  {
+   "from": "ground",
+   "to": "reduced",
+   "support": 16,
+   "via": {
+    "reduce": 16
+   }
+  },
+  {
+   "from": "ground",
+   "to": "roasted",
+   "support": 16,
+   "via": {
+    "roast": 16
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "simmered",
+   "support": 16,
+   "via": {
+    "simmer": 16
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "diced",
+   "support": 16,
+   "via": {
+    "dice": 16
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "grated",
+   "support": 16,
+   "via": {
+    "grate": 16
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "browned",
+   "support": 16,
+   "via": {
+    "brown": 16
+   }
+  },
+  {
+   "from": "grated",
+   "to": "boiled",
+   "support": 16,
+   "via": {
+    "boil": 16
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "seasoned",
+   "support": 16,
+   "via": {
+    "season": 16
+   }
+  },
+  {
+   "from": "whole",
+   "to": "coated",
+   "support": 16,
+   "via": {
+    "coat": 16
+   }
+  },
+  {
+   "from": "packed",
+   "to": "blended",
+   "support": 16,
+   "via": {
+    "blend": 16
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "seasoned",
+   "support": 16,
+   "via": {
+    "season": 16
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "coated",
+   "support": 16,
+   "via": {
+    "coat": 16
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "whisked",
+   "support": 16,
+   "via": {
+    "whisk": 16
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "kneaded",
+   "support": 15,
+   "via": {
+    "knead": 15
+   }
+  },
+  {
+   "from": "baked",
+   "to": "grilled",
+   "support": 15,
+   "via": {
+    "grill": 15
+   }
+  },
+  {
+   "from": "blended",
+   "to": "cooled",
+   "support": 15,
+   "via": {
+    "cool": 15
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "whisked",
+   "support": 15,
+   "via": {
+    "whisk": 15
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "beaten",
+   "support": 15,
+   "via": {
+    "beat": 15
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "fried",
+   "support": 15,
+   "via": {
+    "fry": 15
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "pureed",
+   "support": 15,
+   "via": {
+    "pur\u00e9e": 15
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "cooled",
+   "support": 15,
+   "via": {
+    "cool": 15
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "seasoned",
+   "support": 15,
+   "via": {
+    "season": 15
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "minced",
+   "support": 15,
+   "via": {
+    "mince": 15
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "stir-fried",
+   "support": 15,
+   "via": {
+    "stir-fry": 15
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "mashed",
+   "support": 15,
+   "via": {
+    "mash": 15
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "coated",
+   "support": 15,
+   "via": {
+    "coat": 15
+   }
+  },
+  {
+   "from": "diced",
+   "to": "coated",
+   "support": 15,
+   "via": {
+    "coat": 15
+   }
+  },
+  {
+   "from": "diced",
+   "to": "ground",
+   "support": 15,
+   "via": {
+    "grind": 15
+   }
+  },
+  {
+   "from": "grated",
+   "to": "sliced",
+   "support": 15,
+   "via": {
+    "slice": 15
+   }
+  },
+  {
+   "from": "finely",
+   "to": "baked",
+   "support": 15,
+   "via": {
+    "bake": 15
+   }
+  },
+  {
+   "from": "finely",
+   "to": "reduced",
+   "support": 15,
+   "via": {
+    "reduce": 15
+   }
+  },
+  {
+   "from": "whole",
+   "to": "roasted",
+   "support": 15,
+   "via": {
+    "roast": 15
+   }
+  },
+  {
+   "from": "whole",
+   "to": "cooled",
+   "support": 15,
+   "via": {
+    "cool": 15
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "saut\u00e9ed",
+   "support": 15,
+   "via": {
+    "saut\u00e9": 15
+   }
+  },
+  {
+   "from": "dried",
+   "to": "ground",
+   "support": 15,
+   "via": {
+    "grind": 15
+   }
+  },
+  {
+   "from": "dried",
+   "to": "chopped",
+   "support": 15,
+   "via": {
+    "chop": 15
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "chopped",
+   "support": 15,
+   "via": {
+    "chop": 15
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "fried",
+   "support": 15,
+   "via": {
+    "fry": 15
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "drained",
+   "support": 15,
+   "via": {
+    "drain": 15
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "chilled",
+   "support": 14,
+   "via": {
+    "chill": 10,
+    "refrigerate": 4
+   }
+  },
+  {
+   "from": "baked",
+   "to": "chilled",
+   "support": 14,
+   "via": {
+    "chill": 4,
+    "refrigerate": 10
+   }
+  },
+  {
+   "from": "browned",
+   "to": "roasted",
+   "support": 14,
+   "via": {
+    "roast": 14
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "reduced",
+   "support": 14,
+   "via": {
+    "reduce": 14
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "baked",
+   "support": 14,
+   "via": {
+    "bake": 14
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "caramelized",
+   "support": 14,
+   "via": {
+    "caramelize": 14
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "grilled",
+   "support": 14,
+   "via": {
+    "grill": 14
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "baked",
+   "support": 14,
+   "via": {
+    "bake": 14
+   }
+  },
+  {
+   "from": "drained",
+   "to": "saut\u00e9ed",
+   "support": 14,
+   "via": {
+    "saut\u00e9": 14
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "grilled",
+   "support": 14,
+   "via": {
+    "grill": 14
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "chilled",
+   "support": 14,
+   "via": {
+    "refrigerate": 6,
+    "chill": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "reduced",
+   "support": 14,
+   "via": {
+    "reduce": 14
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "cooled",
+   "support": 14,
+   "via": {
+    "cool": 14
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "beaten",
+   "support": 14,
+   "via": {
+    "beat": 14
+   }
+  },
+  {
+   "from": "diced",
+   "to": "baked",
+   "support": 14,
+   "via": {
+    "bake": 14
+   }
+  },
+  {
+   "from": "toasted",
+   "to": "cooled",
+   "support": 14,
+   "via": {
+    "cool": 14
+   }
+  },
+  {
+   "from": "grated",
+   "to": "simmered",
+   "support": 14,
+   "via": {
+    "simmer": 14
+   }
+  },
+  {
+   "from": "grated",
+   "to": "shredded",
+   "support": 14,
+   "via": {
+    "shred": 14
+   }
+  },
+  {
+   "from": "grated",
+   "to": "mashed",
+   "support": 14,
+   "via": {
+    "mash": 14
+   }
+  },
+  {
+   "from": "finely",
+   "to": "blended",
+   "support": 14,
+   "via": {
+    "blend": 14
+   }
+  },
+  {
+   "from": "finely",
+   "to": "minced",
+   "support": 14,
+   "via": {
+    "mince": 14
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "roasted",
+   "support": 14,
+   "via": {
+    "roast": 14
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "mixed",
+   "support": 14,
+   "via": {
+    "mix": 14
+   }
+  },
+  {
+   "from": "minced",
+   "to": "ground",
+   "support": 14,
+   "via": {
+    "grind": 14
+   }
+  },
+  {
+   "from": "minced",
+   "to": "simmered",
+   "support": 14,
+   "via": {
+    "simmer": 14
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "whisked",
+   "support": 14,
+   "via": {
+    "whisk": 14
+   }
+  },
+  {
+   "from": "whole",
+   "to": "mashed",
+   "support": 14,
+   "via": {
+    "mash": 14
+   }
+  },
+  {
+   "from": "whole",
+   "to": "sifted",
+   "support": 14,
+   "via": {
+    "sift": 14
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "coated",
+   "support": 14,
+   "via": {
+    "coat": 14
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "sliced",
+   "support": 14,
+   "via": {
+    "slice": 14
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "simmered",
+   "support": 14,
+   "via": {
+    "simmer": 14
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "browned",
+   "support": 14,
+   "via": {
+    "brown": 14
+   }
+  },
+  {
+   "from": "halved",
+   "to": "seasoned",
+   "support": 14,
+   "via": {
+    "season": 14
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "seasoned",
+   "support": 14,
+   "via": {
+    "season": 14
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "browned",
+   "support": 14,
+   "via": {
+    "brown": 14
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "mixed",
+   "support": 14,
+   "via": {
+    "mix": 14
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "chopped",
+   "support": 14,
+   "via": {
+    "chop": 14
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "marinated",
+   "support": 13,
+   "via": {
+    "marinate": 13
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "simmered",
+   "support": 13,
+   "via": {
+    "simmer": 13
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "reduced",
+   "support": 13,
+   "via": {
+    "reduce": 13
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "blended",
+   "support": 13,
+   "via": {
+    "blend": 13
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "sifted",
+   "support": 13,
+   "via": {
+    "sift": 13
+   }
+  },
+  {
+   "from": "coated",
+   "to": "cooled",
+   "support": 13,
+   "via": {
+    "cool": 13
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "ground",
+   "support": 13,
+   "via": {
+    "grind": 13
+   }
+  },
+  {
+   "from": "finely",
+   "to": "sliced",
+   "support": 13,
+   "via": {
+    "slice": 13
+   }
+  },
+  {
+   "from": "finely",
+   "to": "crushed",
+   "support": 13,
+   "via": {
+    "crush": 13
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "simmered",
+   "support": 13,
+   "via": {
+    "simmer": 13
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "drained",
+   "support": 13,
+   "via": {
+    "drain": 13
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "sliced",
+   "support": 13,
+   "via": {
+    "slice": 13
+   }
+  },
+  {
+   "from": "kneaded",
+   "to": "baked",
+   "support": 13,
+   "via": {
+    "bake": 13
+   }
+  },
+  {
+   "from": "halved",
+   "to": "browned",
+   "support": 13,
+   "via": {
+    "brown": 13
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "browned",
+   "support": 13,
+   "via": {
+    "brown": 13
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "crumbled",
+   "support": 12,
+   "via": {
+    "crumble": 12
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "strained",
+   "support": 12,
+   "via": {
+    "strain": 12
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "thickened",
+   "support": 12,
+   "via": {
+    "thicken": 12
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "fried",
+   "support": 12,
+   "via": {
+    "fry": 12
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "roasted",
+   "support": 12,
+   "via": {
+    "roast": 12
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "reduced",
+   "support": 12,
+   "via": {
+    "reduce": 12
+   }
+  },
+  {
+   "from": "blended",
+   "to": "boiled",
+   "support": 12,
+   "via": {
+    "boil": 12
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "caramelized",
+   "support": 12,
+   "via": {
+    "caramelize": 12
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "cooled",
+   "support": 12,
+   "via": {
+    "cool": 12
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "crumbled",
+   "support": 12,
+   "via": {
+    "crumble": 12
+   }
+  },
+  {
+   "from": "coated",
+   "to": "reduced",
+   "support": 12,
+   "via": {
+    "reduce": 12
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "shredded",
+   "support": 12,
+   "via": {
+    "shred": 12
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "halved",
+   "support": 12,
+   "via": {
+    "halve": 12
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "mixed",
+   "support": 12,
+   "via": {
+    "mix": 12
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "baked",
+   "support": 12,
+   "via": {
+    "bake": 12
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "fried",
+   "support": 12,
+   "via": {
+    "fry": 12
+   }
+  },
+  {
+   "from": "diced",
+   "to": "whisked",
+   "support": 12,
+   "via": {
+    "whisk": 12
+   }
+  },
+  {
+   "from": "minced",
+   "to": "drained",
+   "support": 12,
+   "via": {
+    "drain": 12
+   }
+  },
+  {
+   "from": "minced",
+   "to": "baked",
+   "support": 12,
+   "via": {
+    "bake": 12
+   }
+  },
+  {
+   "from": "whole",
+   "to": "crushed",
+   "support": 12,
+   "via": {
+    "crush": 12
+   }
+  },
+  {
+   "from": "dried",
+   "to": "crushed",
+   "support": 12,
+   "via": {
+    "crush": 12
+   }
+  },
+  {
+   "from": "frozen",
+   "to": "cooled",
+   "support": 12,
+   "via": {
+    "cool": 12
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "roasted",
+   "support": 12,
+   "via": {
+    "roast": 12
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "reduced",
+   "support": 12,
+   "via": {
+    "reduce": 12
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "cooled",
+   "support": 12,
+   "via": {
+    "cool": 12
+   }
+  },
+  {
+   "from": "halved",
+   "to": "mixed",
+   "support": 12,
+   "via": {
+    "mix": 12
+   }
+  },
+  {
+   "from": "halved",
+   "to": "chopped",
+   "support": 12,
+   "via": {
+    "chop": 12
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "saut\u00e9ed",
+   "support": 12,
+   "via": {
+    "saut\u00e9": 12
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "baked",
+   "support": 12,
+   "via": {
+    "bake": 12
+   }
+  },
+  {
+   "from": "canned",
+   "to": "drained",
+   "support": 12,
+   "via": {
+    "drain": 12
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "saut\u00e9ed",
+   "support": 12,
+   "via": {
+    "saut\u00e9": 12
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "combined",
+   "support": 12,
+   "via": {
+    "combine": 12
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "browned",
+   "support": 12,
+   "via": {
+    "brown": 12
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "soaked",
+   "support": 11,
+   "via": {
+    "soak": 11
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "whipped",
+   "support": 11,
+   "via": {
+    "whip": 11
+   }
+  },
+  {
+   "from": "fried",
+   "to": "cooled",
+   "support": 11,
+   "via": {
+    "cool": 11
+   }
+  },
+  {
+   "from": "fried",
+   "to": "baked",
+   "support": 11,
+   "via": {
+    "bake": 11
+   }
+  },
+  {
+   "from": "drained",
+   "to": "cooled",
+   "support": 11,
+   "via": {
+    "cool": 11
+   }
+  },
+  {
+   "from": "drained",
+   "to": "browned",
+   "support": 11,
+   "via": {
+    "brown": 11
+   }
+  },
+  {
+   "from": "drained",
+   "to": "whisked",
+   "support": 11,
+   "via": {
+    "whisk": 11
+   }
+  },
+  {
+   "from": "ground",
+   "to": "toasted",
+   "support": 11,
+   "via": {
+    "toast": 11
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "whisked",
+   "support": 11,
+   "via": {
+    "whisk": 11
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "cooled",
+   "support": 11,
+   "via": {
+    "cool": 11
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "grilled",
+   "support": 11,
+   "via": {
+    "grill": 11
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "whipped",
+   "support": 11,
+   "via": {
+    "whip": 11
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "combined",
+   "support": 11,
+   "via": {
+    "combine": 11
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "simmered",
+   "support": 11,
+   "via": {
+    "simmer": 11
+   }
+  },
+  {
+   "from": "diced",
+   "to": "minced",
+   "support": 11,
+   "via": {
+    "mince": 11
+   }
+  },
+  {
+   "from": "diced",
+   "to": "roasted",
+   "support": 11,
+   "via": {
+    "roast": 11
+   }
+  },
+  {
+   "from": "softened",
+   "to": "whisked",
+   "support": 11,
+   "via": {
+    "whisk": 11
+   }
+  },
+  {
+   "from": "grated",
+   "to": "fried",
+   "support": 11,
+   "via": {
+    "fry": 11
+   }
+  },
+  {
+   "from": "minced",
+   "to": "coated",
+   "support": 11,
+   "via": {
+    "coat": 11
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "simmered",
+   "support": 11,
+   "via": {
+    "simmer": 11
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "broiled",
+   "support": 11,
+   "via": {
+    "broil": 11
+   }
+  },
+  {
+   "from": "whole",
+   "to": "ground",
+   "support": 11,
+   "via": {
+    "grind": 11
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "roasted",
+   "support": 11,
+   "via": {
+    "roast": 11
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "browned",
+   "support": 11,
+   "via": {
+    "brown": 11
+   }
+  },
+  {
+   "from": "dried",
+   "to": "rinsed",
+   "support": 11,
+   "via": {
+    "rinse": 11
+   }
+  },
+  {
+   "from": "dried",
+   "to": "blended",
+   "support": 11,
+   "via": {
+    "blend": 11
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "crumbled",
+   "support": 11,
+   "via": {
+    "crumble": 11
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "chopped",
+   "support": 11,
+   "via": {
+    "chop": 11
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "coated",
+   "support": 11,
+   "via": {
+    "coat": 11
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "boiled",
+   "support": 11,
+   "via": {
+    "boil": 11
+   }
+  },
+  {
+   "from": "halved",
+   "to": "roasted",
+   "support": 11,
+   "via": {
+    "roast": 11
+   }
+  },
+  {
+   "from": "halved",
+   "to": "boiled",
+   "support": 11,
+   "via": {
+    "boil": 11
+   }
+  },
+  {
+   "from": "halved",
+   "to": "saut\u00e9ed",
+   "support": 11,
+   "via": {
+    "saut\u00e9": 11
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "chopped",
+   "support": 11,
+   "via": {
+    "chop": 11
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "reduced",
+   "support": 11,
+   "via": {
+    "reduce": 11
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "boiled",
+   "support": 11,
+   "via": {
+    "boil": 11
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "combined",
+   "support": 11,
+   "via": {
+    "combine": 11
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "combined",
+   "support": 11,
+   "via": {
+    "combine": 11
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "mixed",
+   "support": 11,
+   "via": {
+    "mix": 11
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "frozen",
+   "support": 10,
+   "via": {
+    "freeze": 10
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "stir-fried",
+   "support": 10,
+   "via": {
+    "stir-fry": 10
+   }
+  },
+  {
+   "from": "combined",
+   "to": "broiled",
+   "support": 10,
+   "via": {
+    "broil": 10
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "thickened",
+   "support": 10,
+   "via": {
+    "thicken": 10
+   }
+  },
+  {
+   "from": "baked",
+   "to": "frozen",
+   "support": 10,
+   "via": {
+    "freeze": 10
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "crushed",
+   "support": 10,
+   "via": {
+    "crush": 10
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "stir-fried",
+   "support": 10,
+   "via": {
+    "stir-fry": 10
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "cubed",
+   "support": 10,
+   "via": {
+    "cube": 10
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "chilled",
+   "support": 10,
+   "via": {
+    "chill": 6,
+    "refrigerate": 4
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "roasted",
+   "support": 10,
+   "via": {
+    "roast": 10
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "simmered",
+   "support": 10,
+   "via": {
+    "simmer": 10
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "browned",
+   "support": 10,
+   "via": {
+    "brown": 10
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "whipped",
+   "support": 10,
+   "via": {
+    "whip": 10
+   }
+  },
+  {
+   "from": "diced",
+   "to": "stir-fried",
+   "support": 10,
+   "via": {
+    "stir-fry": 10
+   }
+  },
+  {
+   "from": "grated",
+   "to": "saut\u00e9ed",
+   "support": 10,
+   "via": {
+    "saut\u00e9": 10
+   }
+  },
+  {
+   "from": "finely",
+   "to": "drained",
+   "support": 10,
+   "via": {
+    "drain": 10
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "ground",
+   "support": 10,
+   "via": {
+    "grind": 10
+   }
+  },
+  {
+   "from": "whole",
+   "to": "grilled",
+   "support": 10,
+   "via": {
+    "grill": 10
+   }
+  },
+  {
+   "from": "whole",
+   "to": "pureed",
+   "support": 10,
+   "via": {
+    "pur\u00e9e": 10
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "fried",
+   "support": 10,
+   "via": {
+    "fry": 10
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "grilled",
+   "support": 10,
+   "via": {
+    "grill": 10
+   }
+  },
+  {
+   "from": "dried",
+   "to": "toasted",
+   "support": 10,
+   "via": {
+    "toast": 10
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "simmered",
+   "support": 10,
+   "via": {
+    "simmer": 10
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "stir-fried",
+   "support": 10,
+   "via": {
+    "stir-fry": 10
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "saut\u00e9ed",
+   "support": 10,
+   "via": {
+    "saut\u00e9": 10
+   }
+  },
+  {
+   "from": "halved",
+   "to": "simmered",
+   "support": 10,
+   "via": {
+    "simmer": 10
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "boiled",
+   "support": 10,
+   "via": {
+    "boil": 10
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "coated",
+   "support": 10,
+   "via": {
+    "coat": 10
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "seasoned",
+   "support": 9,
+   "via": {
+    "season": 9
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "stir-fried",
+   "support": 9,
+   "via": {
+    "stir-fry": 9
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "blended",
+   "support": 9,
+   "via": {
+    "blend": 9
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "fried",
+   "support": 9,
+   "via": {
+    "fry": 9
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "seared",
+   "support": 9,
+   "via": {
+    "sear": 9
+   }
+  },
+  {
+   "from": "browned",
+   "to": "thickened",
+   "support": 9,
+   "via": {
+    "thicken": 9
+   }
+  },
+  {
+   "from": "browned",
+   "to": "caramelized",
+   "support": 9,
+   "via": {
+    "caramelize": 9
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "boiled",
+   "support": 9,
+   "via": {
+    "boil": 9
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "marinated",
+   "support": 9,
+   "via": {
+    "marinate": 9
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "stuffed",
+   "support": 9,
+   "via": {
+    "stuff": 9
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "thickened",
+   "support": 9,
+   "via": {
+    "thicken": 9
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "cubed",
+   "support": 9,
+   "via": {
+    "cube": 9
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "steamed",
+   "support": 9,
+   "via": {
+    "steam": 9
+   }
+  },
+  {
+   "from": "ground",
+   "to": "cooled",
+   "support": 9,
+   "via": {
+    "cool": 9
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "chilled",
+   "support": 9,
+   "via": {
+    "chill": 4,
+    "refrigerate": 5
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "whisked",
+   "support": 9,
+   "via": {
+    "whisk": 9
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "toasted",
+   "support": 9,
+   "via": {
+    "toast": 9
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "simmered",
+   "support": 9,
+   "via": {
+    "simmer": 9
+   }
+  },
+  {
+   "from": "diced",
+   "to": "reduced",
+   "support": 9,
+   "via": {
+    "reduce": 9
+   }
+  },
+  {
+   "from": "grated",
+   "to": "broiled",
+   "support": 9,
+   "via": {
+    "broil": 9
+   }
+  },
+  {
+   "from": "finely",
+   "to": "sifted",
+   "support": 9,
+   "via": {
+    "sift": 9
+   }
+  },
+  {
+   "from": "finely",
+   "to": "chilled",
+   "support": 9,
+   "via": {
+    "refrigerate": 4,
+    "chill": 5
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "coated",
+   "support": 9,
+   "via": {
+    "coat": 9
+   }
+  },
+  {
+   "from": "melted",
+   "to": "cooled",
+   "support": 9,
+   "via": {
+    "cool": 9
+   }
+  },
+  {
+   "from": "melted",
+   "to": "saut\u00e9ed",
+   "support": 9,
+   "via": {
+    "saut\u00e9": 9
+   }
+  },
+  {
+   "from": "minced",
+   "to": "roasted",
+   "support": 9,
+   "via": {
+    "roast": 9
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "browned",
+   "support": 9,
+   "via": {
+    "brown": 9
+   }
+  },
+  {
+   "from": "whole",
+   "to": "kneaded",
+   "support": 9,
+   "via": {
+    "knead": 9
+   }
+  },
+  {
+   "from": "whole",
+   "to": "fried",
+   "support": 9,
+   "via": {
+    "fry": 9
+   }
+  },
+  {
+   "from": "dried",
+   "to": "pureed",
+   "support": 9,
+   "via": {
+    "pur\u00e9e": 9
+   }
+  },
+  {
+   "from": "dried",
+   "to": "roasted",
+   "support": 9,
+   "via": {
+    "roast": 9
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "seasoned",
+   "support": 9,
+   "via": {
+    "season": 9
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "fried",
+   "support": 9,
+   "via": {
+    "fry": 9
+   }
+  },
+  {
+   "from": "halved",
+   "to": "coated",
+   "support": 9,
+   "via": {
+    "coat": 9
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "boiled",
+   "support": 9,
+   "via": {
+    "boil": 9
+   }
+  },
+  {
+   "from": "cored",
+   "to": "coated",
+   "support": 9,
+   "via": {
+    "coat": 9
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "drained",
+   "support": 9,
+   "via": {
+    "drain": 9
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "combined",
+   "support": 9,
+   "via": {
+    "combine": 9
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "chopped",
+   "support": 9,
+   "via": {
+    "chop": 9
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "saut\u00e9ed",
+   "support": 9,
+   "via": {
+    "saut\u00e9": 9
+   }
+  },
+  {
+   "from": "combined",
+   "to": "caramelized",
+   "support": 8,
+   "via": {
+    "caramelize": 4,
+    "caramelise": 4
+   }
+  },
+  {
+   "from": "combined",
+   "to": "crumbled",
+   "support": 8,
+   "via": {
+    "crumble": 8
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "kneaded",
+   "support": 8,
+   "via": {
+    "knead": 8
+   }
+  },
+  {
+   "from": "browned",
+   "to": "toasted",
+   "support": 8,
+   "via": {
+    "toast": 8
+   }
+  },
+  {
+   "from": "blended",
+   "to": "coated",
+   "support": 8,
+   "via": {
+    "coat": 8
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "whipped",
+   "support": 8,
+   "via": {
+    "whip": 8
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "browned",
+   "support": 8,
+   "via": {
+    "brown": 8
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "marinated",
+   "support": 8,
+   "via": {
+    "marinate": 8
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "rinsed",
+   "support": 8,
+   "via": {
+    "rinse": 8
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "whisked",
+   "support": 8,
+   "via": {
+    "whisk": 8
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "roasted",
+   "support": 8,
+   "via": {
+    "roast": 8
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "roasted",
+   "support": 8,
+   "via": {
+    "roast": 8
+   }
+  },
+  {
+   "from": "coated",
+   "to": "saut\u00e9ed",
+   "support": 8,
+   "via": {
+    "saut\u00e9": 8
+   }
+  },
+  {
+   "from": "drained",
+   "to": "reduced",
+   "support": 8,
+   "via": {
+    "reduce": 8
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "minced",
+   "support": 8,
+   "via": {
+    "mince": 8
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "stir-fried",
+   "support": 8,
+   "via": {
+    "stir-fry": 8
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "stuffed",
+   "support": 8,
+   "via": {
+    "stuff": 8
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "cooled",
+   "support": 8,
+   "via": {
+    "cool": 8
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "baked",
+   "support": 8,
+   "via": {
+    "bake": 8
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "boiled",
+   "support": 8,
+   "via": {
+    "boil": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "trimmed",
+   "support": 8,
+   "via": {
+    "trim": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "frozen",
+   "support": 8,
+   "via": {
+    "freeze": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "shredded",
+   "support": 8,
+   "via": {
+    "shred": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "marinated",
+   "support": 8,
+   "via": {
+    "marinate": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "steamed",
+   "support": 8,
+   "via": {
+    "steam": 8
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "strained",
+   "support": 8,
+   "via": {
+    "strain": 8
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "blended",
+   "support": 8,
+   "via": {
+    "blend": 8
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "baked",
+   "support": 8,
+   "via": {
+    "bake": 8
+   }
+  },
+  {
+   "from": "diced",
+   "to": "toasted",
+   "support": 8,
+   "via": {
+    "toast": 8
+   }
+  },
+  {
+   "from": "diced",
+   "to": "chilled",
+   "support": 8,
+   "via": {
+    "chill": 6,
+    "refrigerate": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "sliced",
+   "support": 8,
+   "via": {
+    "slice": 8
+   }
+  },
+  {
+   "from": "grated",
+   "to": "cooled",
+   "support": 8,
+   "via": {
+    "cool": 8
+   }
+  },
+  {
+   "from": "grated",
+   "to": "roasted",
+   "support": 8,
+   "via": {
+    "roast": 8
+   }
+  },
+  {
+   "from": "grated",
+   "to": "reduced",
+   "support": 8,
+   "via": {
+    "reduce": 8
+   }
+  },
+  {
+   "from": "grated",
+   "to": "sifted",
+   "support": 8,
+   "via": {
+    "sift": 8
+   }
+  },
+  {
+   "from": "finely",
+   "to": "caramelized",
+   "support": 8,
+   "via": {
+    "caramelize": 8
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "baked",
+   "support": 8,
+   "via": {
+    "bake": 8
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "seasoned",
+   "support": 8,
+   "via": {
+    "season": 8
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "saut\u00e9ed",
+   "support": 8,
+   "via": {
+    "saut\u00e9": 8
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "cubed",
+   "support": 8,
+   "via": {
+    "cube": 8
+   }
+  },
+  {
+   "from": "grilled",
+   "to": "cooled",
+   "support": 8,
+   "via": {
+    "cool": 8
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "combined",
+   "support": 8,
+   "via": {
+    "combine": 8
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "stir-fried",
+   "support": 8,
+   "via": {
+    "stir-fry": 8
+   }
+  },
+  {
+   "from": "packed",
+   "to": "baked",
+   "support": 8,
+   "via": {
+    "bake": 8
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "cooled",
+   "support": 8,
+   "via": {
+    "cool": 8
+   }
+  },
+  {
+   "from": "dried",
+   "to": "browned",
+   "support": 8,
+   "via": {
+    "brown": 8
+   }
+  },
+  {
+   "from": "dried",
+   "to": "fried",
+   "support": 8,
+   "via": {
+    "fry": 8
+   }
+  },
+  {
+   "from": "dried",
+   "to": "diced",
+   "support": 8,
+   "via": {
+    "dice": 8
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "whisked",
+   "support": 8,
+   "via": {
+    "whisk": 8
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "peeled",
+   "support": 8,
+   "via": {
+    "peel": 8
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "boiled",
+   "support": 8,
+   "via": {
+    "boil": 8
+   }
+  },
+  {
+   "from": "strained",
+   "to": "cooled",
+   "support": 8,
+   "via": {
+    "cool": 8
+   }
+  },
+  {
+   "from": "stuffed",
+   "to": "seasoned",
+   "support": 8,
+   "via": {
+    "season": 8
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "baked",
+   "support": 8,
+   "via": {
+    "bake": 8
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "seasoned",
+   "support": 8,
+   "via": {
+    "season": 8
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "whisked",
+   "support": 8,
+   "via": {
+    "whisk": 8
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "simmered",
+   "support": 8,
+   "via": {
+    "simmer": 8
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "saut\u00e9ed",
+   "support": 8,
+   "via": {
+    "saut\u00e9": 8
+   }
+  },
+  {
+   "from": "canned",
+   "to": "pureed",
+   "support": 8,
+   "via": {
+    "pur\u00e9e": 8
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "mixed",
+   "support": 8,
+   "via": {
+    "mix": 8
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "mixed",
+   "support": 8,
+   "via": {
+    "mix": 8
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "sliced",
+   "support": 8,
+   "via": {
+    "slice": 8
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "saut\u00e9ed",
+   "support": 8,
+   "via": {
+    "saut\u00e9": 8
+   }
+  },
+  {
+   "from": "raw",
+   "to": "braised",
+   "support": 7,
+   "via": {
+    "braise": 7
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "toasted",
+   "support": 7,
+   "via": {
+    "toast": 7
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "thickened",
+   "support": 7,
+   "via": {
+    "thicken": 7
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "blanched",
+   "support": 7,
+   "via": {
+    "blanch": 7
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "saut\u00e9ed",
+   "support": 7,
+   "via": {
+    "saut\u00e9": 7
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "grilled",
+   "support": 7,
+   "via": {
+    "grill": 7
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "cooled",
+   "support": 7,
+   "via": {
+    "cool": 7
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "reduced",
+   "support": 7,
+   "via": {
+    "reduce": 7
+   }
+  },
+  {
+   "from": "blended",
+   "to": "kneaded",
+   "support": 7,
+   "via": {
+    "knead": 7
+   }
+  },
+  {
+   "from": "blended",
+   "to": "saut\u00e9ed",
+   "support": 7,
+   "via": {
+    "saut\u00e9": 7
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "cooled",
+   "support": 7,
+   "via": {
+    "cool": 7
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "pureed",
+   "support": 7,
+   "via": {
+    "pur\u00e9e": 7
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "stuffed",
+   "support": 7,
+   "via": {
+    "stuff": 7
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "cubed",
+   "support": 7,
+   "via": {
+    "cube": 7
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "whipped",
+   "support": 7,
+   "via": {
+    "whip": 7
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "toasted",
+   "support": 7,
+   "via": {
+    "toast": 7
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "poached",
+   "support": 7,
+   "via": {
+    "poach": 7
+   }
+  },
+  {
+   "from": "coated",
+   "to": "simmered",
+   "support": 7,
+   "via": {
+    "simmer": 7
+   }
+  },
+  {
+   "from": "drained",
+   "to": "crumbled",
+   "support": 7,
+   "via": {
+    "crumble": 7
+   }
+  },
+  {
+   "from": "drained",
+   "to": "beaten",
+   "support": 7,
+   "via": {
+    "beat": 7
+   }
+  },
+  {
+   "from": "drained",
+   "to": "blended",
+   "support": 7,
+   "via": {
+    "blend": 7
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "marinated",
+   "support": 7,
+   "via": {
+    "marinate": 7
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "crushed",
+   "support": 7,
+   "via": {
+    "crush": 7
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "beaten",
+   "support": 7,
+   "via": {
+    "beat": 7
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "browned",
+   "support": 7,
+   "via": {
+    "brown": 7
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "blended",
+   "support": 7,
+   "via": {
+    "blend": 7
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "stuffed",
+   "support": 7,
+   "via": {
+    "stuff": 7
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "toasted",
+   "support": 7,
+   "via": {
+    "toast": 7
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "roasted",
+   "support": 7,
+   "via": {
+    "roast": 7
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "blended",
+   "support": 7,
+   "via": {
+    "blend": 7
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "browned",
+   "support": 7,
+   "via": {
+    "brown": 7
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "cooled",
+   "support": 7,
+   "via": {
+    "cool": 7
+   }
+  },
+  {
+   "from": "diced",
+   "to": "blended",
+   "support": 7,
+   "via": {
+    "blend": 7
+   }
+  },
+  {
+   "from": "diced",
+   "to": "beaten",
+   "support": 7,
+   "via": {
+    "beat": 7
+   }
+  },
+  {
+   "from": "grated",
+   "to": "toasted",
+   "support": 7,
+   "via": {
+    "toast": 7
+   }
+  },
+  {
+   "from": "grated",
+   "to": "coated",
+   "support": 7,
+   "via": {
+    "coat": 7
+   }
+  },
+  {
+   "from": "finely",
+   "to": "cooled",
+   "support": 7,
+   "via": {
+    "cool": 7
+   }
+  },
+  {
+   "from": "finely",
+   "to": "roasted",
+   "support": 7,
+   "via": {
+    "roast": 7
+   }
+  },
+  {
+   "from": "minced",
+   "to": "reduced",
+   "support": 7,
+   "via": {
+    "reduce": 7
+   }
+  },
+  {
+   "from": "minced",
+   "to": "beaten",
+   "support": 7,
+   "via": {
+    "beat": 7
+   }
+  },
+  {
+   "from": "minced",
+   "to": "grilled",
+   "support": 7,
+   "via": {
+    "grill": 7
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "toasted",
+   "support": 7,
+   "via": {
+    "toast": 7
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "fried",
+   "support": 7,
+   "via": {
+    "fry": 7
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "baked",
+   "support": 7,
+   "via": {
+    "bake": 7
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "mixed",
+   "support": 7,
+   "via": {
+    "mix": 7
+   }
+  },
+  {
+   "from": "whole",
+   "to": "minced",
+   "support": 7,
+   "via": {
+    "mince": 7
+   }
+  },
+  {
+   "from": "packed",
+   "to": "boiled",
+   "support": 7,
+   "via": {
+    "boil": 7
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "simmered",
+   "support": 7,
+   "via": {
+    "simmer": 7
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "chopped",
+   "support": 7,
+   "via": {
+    "chop": 7
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "mixed",
+   "support": 7,
+   "via": {
+    "mix": 7
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "grilled",
+   "support": 7,
+   "via": {
+    "grill": 7
+   }
+  },
+  {
+   "from": "dried",
+   "to": "reduced",
+   "support": 7,
+   "via": {
+    "reduce": 7
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "drained",
+   "support": 7,
+   "via": {
+    "drain": 7
+   }
+  },
+  {
+   "from": "strained",
+   "to": "boiled",
+   "support": 7,
+   "via": {
+    "boil": 7
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "baked",
+   "support": 7,
+   "via": {
+    "bake": 7
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "mashed",
+   "support": 7,
+   "via": {
+    "mash": 7
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "shredded",
+   "support": 7,
+   "via": {
+    "shred": 7
+   }
+  },
+  {
+   "from": "halved",
+   "to": "strained",
+   "support": 7,
+   "via": {
+    "strain": 7
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "mixed",
+   "support": 7,
+   "via": {
+    "mix": 7
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "coated",
+   "support": 7,
+   "via": {
+    "coat": 7
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "browned",
+   "support": 7,
+   "via": {
+    "brown": 7
+   }
+  },
+  {
+   "from": "cored",
+   "to": "boiled",
+   "support": 7,
+   "via": {
+    "boil": 7
+   }
+  },
+  {
+   "from": "canned",
+   "to": "whisked",
+   "support": 7,
+   "via": {
+    "whisk": 7
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "cooled",
+   "support": 7,
+   "via": {
+    "cool": 7
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "frozen",
+   "support": 6,
+   "via": {
+    "freeze": 6
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "toasted",
+   "support": 6,
+   "via": {
+    "toast": 6
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "roasted",
+   "support": 6,
+   "via": {
+    "roast": 6
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "toasted",
+   "support": 6,
+   "via": {
+    "toast": 6
+   }
+  },
+  {
+   "from": "blended",
+   "to": "browned",
+   "support": 6,
+   "via": {
+    "brown": 6
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "reduced",
+   "support": 6,
+   "via": {
+    "reduce": 6
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "frozen",
+   "support": 6,
+   "via": {
+    "freeze": 6
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "quartered",
+   "support": 6,
+   "via": {
+    "quarter": 6
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "steamed",
+   "support": 6,
+   "via": {
+    "steam": 6
+   }
+  },
+  {
+   "from": "coated",
+   "to": "crumbled",
+   "support": 6,
+   "via": {
+    "crumble": 6
+   }
+  },
+  {
+   "from": "drained",
+   "to": "chilled",
+   "support": 6,
+   "via": {
+    "chill": 5,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "cored",
+   "support": 6,
+   "via": {
+    "core": 6
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "strained",
+   "support": 6,
+   "via": {
+    "strain": 6
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "frozen",
+   "support": 6,
+   "via": {
+    "freeze": 6
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "rinsed",
+   "support": 6,
+   "via": {
+    "rinse": 6
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "chilled",
+   "support": 6,
+   "via": {
+    "chill": 5,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "browned",
+   "support": 6,
+   "via": {
+    "brown": 6
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "chilled",
+   "support": 6,
+   "via": {
+    "chill": 3,
+    "refrigerate": 3
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "grilled",
+   "support": 6,
+   "via": {
+    "grill": 6
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "baked",
+   "support": 6,
+   "via": {
+    "bake": 6
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "coated",
+   "support": 6,
+   "via": {
+    "coat": 6
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "blended",
+   "support": 6,
+   "via": {
+    "blend": 6
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "seasoned",
+   "support": 6,
+   "via": {
+    "season": 6
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "chilled",
+   "support": 6,
+   "via": {
+    "chill": 6
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "grilled",
+   "support": 6,
+   "via": {
+    "grill": 6
+   }
+  },
+  {
+   "from": "diced",
+   "to": "marinated",
+   "support": 6,
+   "via": {
+    "marinate": 6
+   }
+  },
+  {
+   "from": "softened",
+   "to": "mashed",
+   "support": 6,
+   "via": {
+    "mash": 6
+   }
+  },
+  {
+   "from": "finely",
+   "to": "grated",
+   "support": 6,
+   "via": {
+    "grate": 6
+   }
+  },
+  {
+   "from": "finely",
+   "to": "stir-fried",
+   "support": 6,
+   "via": {
+    "stir-fry": 6
+   }
+  },
+  {
+   "from": "finely",
+   "to": "shredded",
+   "support": 6,
+   "via": {
+    "shred": 6
+   }
+  },
+  {
+   "from": "melted",
+   "to": "boiled",
+   "support": 6,
+   "via": {
+    "boil": 6
+   }
+  },
+  {
+   "from": "minced",
+   "to": "pureed",
+   "support": 6,
+   "via": {
+    "pur\u00e9e": 6
+   }
+  },
+  {
+   "from": "minced",
+   "to": "mashed",
+   "support": 6,
+   "via": {
+    "mash": 6
+   }
+  },
+  {
+   "from": "grilled",
+   "to": "toasted",
+   "support": 6,
+   "via": {
+    "toast": 6
+   }
+  },
+  {
+   "from": "whole",
+   "to": "shredded",
+   "support": 6,
+   "via": {
+    "shred": 6
+   }
+  },
+  {
+   "from": "whole",
+   "to": "chilled",
+   "support": 6,
+   "via": {
+    "refrigerate": 5,
+    "chill": 1
+   }
+  },
+  {
+   "from": "whole",
+   "to": "reduced",
+   "support": 6,
+   "via": {
+    "reduce": 6
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "coated",
+   "support": 6,
+   "via": {
+    "coat": 6
+   }
+  },
+  {
+   "from": "crumbled",
+   "to": "browned",
+   "support": 6,
+   "via": {
+    "brown": 6
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "peeled",
+   "support": 6,
+   "via": {
+    "peel": 6
+   }
+  },
+  {
+   "from": "dried",
+   "to": "minced",
+   "support": 6,
+   "via": {
+    "mince": 6
+   }
+  },
+  {
+   "from": "dried",
+   "to": "coated",
+   "support": 6,
+   "via": {
+    "coat": 6
+   }
+  },
+  {
+   "from": "dried",
+   "to": "beaten",
+   "support": 6,
+   "via": {
+    "beat": 6
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "shredded",
+   "support": 6,
+   "via": {
+    "shred": 6
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "cooled",
+   "support": 6,
+   "via": {
+    "cool": 6
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "cubed",
+   "support": 6,
+   "via": {
+    "cube": 6
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "diced",
+   "support": 6,
+   "via": {
+    "dice": 6
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "saut\u00e9ed",
+   "support": 6,
+   "via": {
+    "saut\u00e9": 6
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "roasted",
+   "support": 6,
+   "via": {
+    "roast": 6
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "drained",
+   "support": 6,
+   "via": {
+    "drain": 6
+   }
+  },
+  {
+   "from": "cored",
+   "to": "chopped",
+   "support": 6,
+   "via": {
+    "chop": 6
+   }
+  },
+  {
+   "from": "cored",
+   "to": "baked",
+   "support": 6,
+   "via": {
+    "bake": 6
+   }
+  },
+  {
+   "from": "cored",
+   "to": "sliced",
+   "support": 6,
+   "via": {
+    "slice": 6
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "blended",
+   "support": 6,
+   "via": {
+    "blend": 6
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "simmered",
+   "support": 6,
+   "via": {
+    "simmer": 6
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "roasted",
+   "support": 6,
+   "via": {
+    "roast": 6
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "toasted",
+   "support": 6,
+   "via": {
+    "toast": 6
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "coated",
+   "support": 6,
+   "via": {
+    "coat": 6
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "toasted",
+   "support": 6,
+   "via": {
+    "toast": 6
+   }
+  },
+  {
+   "from": "canned",
+   "to": "beaten",
+   "support": 6,
+   "via": {
+    "beat": 6
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "stir-fried",
+   "support": 6,
+   "via": {
+    "stir-fry": 6
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "mixed",
+   "support": 6,
+   "via": {
+    "mix": 6
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "seasoned",
+   "support": 6,
+   "via": {
+    "season": 6
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "chopped",
+   "support": 6,
+   "via": {
+    "chop": 6
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "baked",
+   "support": 6,
+   "via": {
+    "bake": 6
+   }
+  },
+  {
+   "from": "combined",
+   "to": "marinated",
+   "support": 5,
+   "via": {
+    "marinate": 5
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "broiled",
+   "support": 5,
+   "via": {
+    "broil": 5
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "strained",
+   "support": 5,
+   "via": {
+    "strain": 5
+   }
+  },
+  {
+   "from": "browned",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "browned",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "browned",
+   "to": "broiled",
+   "support": 5,
+   "via": {
+    "broil": 5
+   }
+  },
+  {
+   "from": "blended",
+   "to": "broiled",
+   "support": 5,
+   "via": {
+    "broil": 5
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "minced",
+   "support": 5,
+   "via": {
+    "mince": 5
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "chilled",
+   "support": 5,
+   "via": {
+    "chill": 4,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "strained",
+   "support": 5,
+   "via": {
+    "strain": 5
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "thickened",
+   "support": 5,
+   "via": {
+    "thicken": 5
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "kneaded",
+   "support": 5,
+   "via": {
+    "knead": 5
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "blanched",
+   "support": 5,
+   "via": {
+    "blanch": 5
+   }
+  },
+  {
+   "from": "coated",
+   "to": "boiled",
+   "support": 5,
+   "via": {
+    "boil": 5
+   }
+  },
+  {
+   "from": "fried",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "fried",
+   "to": "reduced",
+   "support": 5,
+   "via": {
+    "reduce": 5
+   }
+  },
+  {
+   "from": "drained",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "drained",
+   "to": "whipped",
+   "support": 5,
+   "via": {
+    "whip": 5
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "whisked",
+   "support": 5,
+   "via": {
+    "whisk": 5
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "beaten",
+   "support": 5,
+   "via": {
+    "beat": 5
+   }
+  },
+  {
+   "from": "ground",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "cubed",
+   "support": 5,
+   "via": {
+    "cube": 5
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "crumbled",
+   "support": 5,
+   "via": {
+    "crumble": 5
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "halved",
+   "support": 5,
+   "via": {
+    "halve": 5
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "chopped",
+   "support": 5,
+   "via": {
+    "chop": 5
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "whipped",
+   "support": 5,
+   "via": {
+    "whip": 5
+   }
+  },
+  {
+   "from": "diced",
+   "to": "crushed",
+   "support": 5,
+   "via": {
+    "crush": 5
+   }
+  },
+  {
+   "from": "softened",
+   "to": "chilled",
+   "support": 5,
+   "via": {
+    "chill": 4,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "whipped",
+   "support": 5,
+   "via": {
+    "whip": 5
+   }
+  },
+  {
+   "from": "softened",
+   "to": "pureed",
+   "support": 5,
+   "via": {
+    "pur\u00e9e": 5
+   }
+  },
+  {
+   "from": "softened",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "grated",
+   "to": "crushed",
+   "support": 5,
+   "via": {
+    "crush": 5
+   }
+  },
+  {
+   "from": "grated",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "grated",
+   "to": "stir-fried",
+   "support": 5,
+   "via": {
+    "stir-fry": 5
+   }
+  },
+  {
+   "from": "grated",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "grated",
+   "to": "thickened",
+   "support": 5,
+   "via": {
+    "thicken": 5
+   }
+  },
+  {
+   "from": "finely",
+   "to": "pureed",
+   "support": 5,
+   "via": {
+    "pur\u00e9e": 5
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "cooled",
+   "support": 5,
+   "via": {
+    "cool": 5
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "chopped",
+   "support": 5,
+   "via": {
+    "chop": 5
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "chilled",
+   "support": 5,
+   "via": {
+    "refrigerate": 5
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "soaked",
+   "support": 5,
+   "via": {
+    "soak": 5
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "stuffed",
+   "support": 5,
+   "via": {
+    "stuff": 5
+   }
+  },
+  {
+   "from": "melted",
+   "to": "crushed",
+   "support": 5,
+   "via": {
+    "crush": 5
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "cooled",
+   "support": 5,
+   "via": {
+    "cool": 5
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "stir-fried",
+   "support": 5,
+   "via": {
+    "stir-fry": 5
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "frozen",
+   "support": 5,
+   "via": {
+    "freeze": 5
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "crumbled",
+   "support": 5,
+   "via": {
+    "crumble": 5
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "boiled",
+   "support": 5,
+   "via": {
+    "boil": 5
+   }
+  },
+  {
+   "from": "whole",
+   "to": "soaked",
+   "support": 5,
+   "via": {
+    "soak": 5
+   }
+  },
+  {
+   "from": "whole",
+   "to": "halved",
+   "support": 5,
+   "via": {
+    "halve": 5
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "boiled",
+   "support": 5,
+   "via": {
+    "boil": 5
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "saut\u00e9ed",
+   "support": 5,
+   "via": {
+    "saut\u00e9": 5
+   }
+  },
+  {
+   "from": "packed",
+   "to": "sliced",
+   "support": 5,
+   "via": {
+    "slice": 5
+   }
+  },
+  {
+   "from": "crumbled",
+   "to": "boiled",
+   "support": 5,
+   "via": {
+    "boil": 5
+   }
+  },
+  {
+   "from": "crumbled",
+   "to": "baked",
+   "support": 5,
+   "via": {
+    "bake": 5
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "whisked",
+   "support": 5,
+   "via": {
+    "whisk": 5
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "steamed",
+   "support": 5,
+   "via": {
+    "steam": 5
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "stir-fried",
+   "support": 5,
+   "via": {
+    "stir-fry": 5
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "blanched",
+   "support": 5,
+   "via": {
+    "blanch": 5
+   }
+  },
+  {
+   "from": "dried",
+   "to": "cooled",
+   "support": 5,
+   "via": {
+    "cool": 5
+   }
+  },
+  {
+   "from": "dried",
+   "to": "sliced",
+   "support": 5,
+   "via": {
+    "slice": 5
+   }
+  },
+  {
+   "from": "frozen",
+   "to": "chilled",
+   "support": 5,
+   "via": {
+    "chill": 3,
+    "refrigerate": 2
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "toasted",
+   "support": 5,
+   "via": {
+    "toast": 5
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "beaten",
+   "support": 5,
+   "via": {
+    "beat": 5
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "stir-fried",
+   "support": 5,
+   "via": {
+    "stir-fry": 5
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "blended",
+   "support": 5,
+   "via": {
+    "blend": 5
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "reduced",
+   "support": 5,
+   "via": {
+    "reduce": 5
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "grilled",
+   "support": 5,
+   "via": {
+    "grill": 5
+   }
+  },
+  {
+   "from": "halved",
+   "to": "stuffed",
+   "support": 5,
+   "via": {
+    "stuff": 5
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "simmered",
+   "support": 5,
+   "via": {
+    "simmer": 5
+   }
+  },
+  {
+   "from": "cored",
+   "to": "browned",
+   "support": 5,
+   "via": {
+    "brown": 5
+   }
+  },
+  {
+   "from": "cored",
+   "to": "caramelized",
+   "support": 5,
+   "via": {
+    "caramelize": 5
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "pureed",
+   "support": 5,
+   "via": {
+    "pur\u00e9e": 5
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "chopped",
+   "support": 5,
+   "via": {
+    "chop": 5
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "cooled",
+   "support": 5,
+   "via": {
+    "cool": 5
+   }
+  },
+  {
+   "from": "canned",
+   "to": "seasoned",
+   "support": 5,
+   "via": {
+    "season": 5
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "baked",
+   "support": 5,
+   "via": {
+    "bake": 5
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "baked",
+   "support": 5,
+   "via": {
+    "bake": 5
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "seasoned",
+   "support": 5,
+   "via": {
+    "season": 5
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "pureed",
+   "support": 5,
+   "via": {
+    "pur\u00e9e": 5
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "steamed",
+   "support": 4,
+   "via": {
+    "steam": 4
+   }
+  },
+  {
+   "from": "combined",
+   "to": "seared",
+   "support": 4,
+   "via": {
+    "sear": 4
+   }
+  },
+  {
+   "from": "combined",
+   "to": "steamed",
+   "support": 4,
+   "via": {
+    "steam": 4
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "strained",
+   "support": 4,
+   "via": {
+    "strain": 4
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "grilled",
+   "support": 4,
+   "via": {
+    "grill": 4
+   }
+  },
+  {
+   "from": "browned",
+   "to": "chilled",
+   "support": 4,
+   "via": {
+    "refrigerate": 4
+   }
+  },
+  {
+   "from": "blended",
+   "to": "whipped",
+   "support": 4,
+   "via": {
+    "whip": 4
+   }
+  },
+  {
+   "from": "blended",
+   "to": "simmered",
+   "support": 4,
+   "via": {
+    "simmer": 4
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "chilled",
+   "support": 4,
+   "via": {
+    "chill": 4
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "coated",
+   "support": 4,
+   "via": {
+    "coat": 4
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "crumbled",
+   "support": 4,
+   "via": {
+    "crumble": 4
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "seared",
+   "support": 4,
+   "via": {
+    "sear": 4
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "sifted",
+   "support": 4,
+   "via": {
+    "sift": 4
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "caramelized",
+   "support": 4,
+   "via": {
+    "caramelize": 4
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "braised",
+   "support": 4,
+   "via": {
+    "braise": 4
+   }
+  },
+  {
+   "from": "coated",
+   "to": "stir-fried",
+   "support": 4,
+   "via": {
+    "stir-fry": 4
+   }
+  },
+  {
+   "from": "coated",
+   "to": "whipped",
+   "support": 4,
+   "via": {
+    "whip": 4
+   }
+  },
+  {
+   "from": "fried",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "drained",
+   "to": "pureed",
+   "support": 4,
+   "via": {
+    "pur\u00e9e": 4
+   }
+  },
+  {
+   "from": "drained",
+   "to": "fried",
+   "support": 4,
+   "via": {
+    "fry": 4
+   }
+  },
+  {
+   "from": "drained",
+   "to": "frozen",
+   "support": 4,
+   "via": {
+    "freeze": 4
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "quartered",
+   "support": 4,
+   "via": {
+    "quarter": 4
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "soaked",
+   "support": 4,
+   "via": {
+    "soak": 4
+   }
+  },
+  {
+   "from": "ground",
+   "to": "marinated",
+   "support": 4,
+   "via": {
+    "marinate": 4
+   }
+  },
+  {
+   "from": "ground",
+   "to": "strained",
+   "support": 4,
+   "via": {
+    "strain": 4
+   }
+  },
+  {
+   "from": "ground",
+   "to": "stir-fried",
+   "support": 4,
+   "via": {
+    "stir-fry": 4
+   }
+  },
+  {
+   "from": "ground",
+   "to": "kneaded",
+   "support": 4,
+   "via": {
+    "knead": 4
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "baked",
+   "support": 4,
+   "via": {
+    "bake": 4
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "saut\u00e9ed",
+   "support": 4,
+   "via": {
+    "saut\u00e9": 4
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "boiled",
+   "support": 4,
+   "via": {
+    "boil": 4
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "crumbled",
+   "support": 4,
+   "via": {
+    "crumble": 4
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "soaked",
+   "support": 4,
+   "via": {
+    "soak": 4
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "blanched",
+   "support": 4,
+   "via": {
+    "blanch": 4
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "ground",
+   "support": 4,
+   "via": {
+    "grind": 4
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "fried",
+   "support": 4,
+   "via": {
+    "fry": 4
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "beaten",
+   "support": 4,
+   "via": {
+    "beat": 4
+   }
+  },
+  {
+   "from": "diced",
+   "to": "mashed",
+   "support": 4,
+   "via": {
+    "mash": 4
+   }
+  },
+  {
+   "from": "diced",
+   "to": "soaked",
+   "support": 4,
+   "via": {
+    "soak": 4
+   }
+  },
+  {
+   "from": "diced",
+   "to": "cooled",
+   "support": 4,
+   "via": {
+    "cool": 4
+   }
+  },
+  {
+   "from": "diced",
+   "to": "pureed",
+   "support": 4,
+   "via": {
+    "pur\u00e9e": 4
+   }
+  },
+  {
+   "from": "diced",
+   "to": "caramelized",
+   "support": 4,
+   "via": {
+    "caramelize": 3,
+    "caramelise": 1
+   }
+  },
+  {
+   "from": "diced",
+   "to": "julienned",
+   "support": 4,
+   "via": {
+    "julienne": 4
+   }
+  },
+  {
+   "from": "softened",
+   "to": "simmered",
+   "support": 4,
+   "via": {
+    "simmer": 4
+   }
+  },
+  {
+   "from": "softened",
+   "to": "sifted",
+   "support": 4,
+   "via": {
+    "sift": 4
+   }
+  },
+  {
+   "from": "softened",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "softened",
+   "to": "cooled",
+   "support": 4,
+   "via": {
+    "cool": 4
+   }
+  },
+  {
+   "from": "grated",
+   "to": "chilled",
+   "support": 4,
+   "via": {
+    "chill": 1,
+    "refrigerate": 3
+   }
+  },
+  {
+   "from": "grated",
+   "to": "stuffed",
+   "support": 4,
+   "via": {
+    "stuff": 4
+   }
+  },
+  {
+   "from": "grated",
+   "to": "whipped",
+   "support": 4,
+   "via": {
+    "whip": 4
+   }
+  },
+  {
+   "from": "grated",
+   "to": "strained",
+   "support": 4,
+   "via": {
+    "strain": 4
+   }
+  },
+  {
+   "from": "finely",
+   "to": "mashed",
+   "support": 4,
+   "via": {
+    "mash": 4
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "saut\u00e9ed",
+   "support": 4,
+   "via": {
+    "saut\u00e9": 4
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "browned",
+   "support": 4,
+   "via": {
+    "brown": 4
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "beaten",
+   "support": 4,
+   "via": {
+    "beat": 4
+   }
+  },
+  {
+   "from": "melted",
+   "to": "chopped",
+   "support": 4,
+   "via": {
+    "chop": 4
+   }
+  },
+  {
+   "from": "melted",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "melted",
+   "to": "pureed",
+   "support": 4,
+   "via": {
+    "pur\u00e9e": 4
+   }
+  },
+  {
+   "from": "minced",
+   "to": "soaked",
+   "support": 4,
+   "via": {
+    "soak": 4
+   }
+  },
+  {
+   "from": "minced",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "minced",
+   "to": "crushed",
+   "support": 4,
+   "via": {
+    "crush": 4
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "reduced",
+   "support": 4,
+   "via": {
+    "reduce": 4
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "mashed",
+   "support": 4,
+   "via": {
+    "mash": 4
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "drained",
+   "support": 4,
+   "via": {
+    "drain": 4
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "seasoned",
+   "support": 4,
+   "via": {
+    "season": 4
+   }
+  },
+  {
+   "from": "whole",
+   "to": "grated",
+   "support": 4,
+   "via": {
+    "grate": 4
+   }
+  },
+  {
+   "from": "whole",
+   "to": "marinated",
+   "support": 4,
+   "via": {
+    "marinate": 4
+   }
+  },
+  {
+   "from": "whole",
+   "to": "steamed",
+   "support": 4,
+   "via": {
+    "steam": 4
+   }
+  },
+  {
+   "from": "whole",
+   "to": "trimmed",
+   "support": 4,
+   "via": {
+    "trim": 4
+   }
+  },
+  {
+   "from": "whole",
+   "to": "stuffed",
+   "support": 4,
+   "via": {
+    "stuff": 4
+   }
+  },
+  {
+   "from": "whole",
+   "to": "whipped",
+   "support": 4,
+   "via": {
+    "whip": 4
+   }
+  },
+  {
+   "from": "kneaded",
+   "to": "chilled",
+   "support": 4,
+   "via": {
+    "refrigerate": 2,
+    "chill": 2
+   }
+  },
+  {
+   "from": "kneaded",
+   "to": "browned",
+   "support": 4,
+   "via": {
+    "brown": 4
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "trimmed",
+   "support": 4,
+   "via": {
+    "trim": 4
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "pureed",
+   "support": 4,
+   "via": {
+    "pur\u00e9e": 4
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "roasted",
+   "support": 4,
+   "via": {
+    "roast": 4
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "soaked",
+   "support": 4,
+   "via": {
+    "soak": 4
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "chilled",
+   "support": 4,
+   "via": {
+    "refrigerate": 2,
+    "chill": 2
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "pureed",
+   "support": 4,
+   "via": {
+    "pur\u00e9e": 4
+   }
+  },
+  {
+   "from": "stuffed",
+   "to": "simmered",
+   "support": 4,
+   "via": {
+    "simmer": 4
+   }
+  },
+  {
+   "from": "halved",
+   "to": "grilled",
+   "support": 4,
+   "via": {
+    "grill": 4
+   }
+  },
+  {
+   "from": "halved",
+   "to": "mashed",
+   "support": 4,
+   "via": {
+    "mash": 4
+   }
+  },
+  {
+   "from": "halved",
+   "to": "toasted",
+   "support": 4,
+   "via": {
+    "toast": 4
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "pureed",
+   "support": 4,
+   "via": {
+    "pur\u00e9e": 4
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "grilled",
+   "support": 4,
+   "via": {
+    "grill": 4
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "fried",
+   "support": 4,
+   "via": {
+    "fry": 4
+   }
+  },
+  {
+   "from": "cored",
+   "to": "simmered",
+   "support": 4,
+   "via": {
+    "simmer": 4
+   }
+  },
+  {
+   "from": "cored",
+   "to": "seasoned",
+   "support": 4,
+   "via": {
+    "season": 4
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "crushed",
+   "support": 4,
+   "via": {
+    "crush": 4
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "ground",
+   "support": 4,
+   "via": {
+    "grind": 4
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "baked",
+   "support": 4,
+   "via": {
+    "bake": 4
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "cooled",
+   "support": 4,
+   "via": {
+    "cool": 4
+   }
+  },
+  {
+   "from": "canned",
+   "to": "chopped",
+   "support": 4,
+   "via": {
+    "chop": 4
+   }
+  },
+  {
+   "from": "canned",
+   "to": "diced",
+   "support": 4,
+   "via": {
+    "dice": 4
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "simmered",
+   "support": 4,
+   "via": {
+    "simmer": 4
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "seasoned",
+   "support": 4,
+   "via": {
+    "season": 4
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "drained",
+   "support": 4,
+   "via": {
+    "drain": 4
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "whisked",
+   "support": 4,
+   "via": {
+    "whisk": 4
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "boiled",
+   "support": 4,
+   "via": {
+    "boil": 4
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "coated",
+   "support": 4,
+   "via": {
+    "coat": 4
+   }
+  },
+  {
+   "from": "raw",
+   "to": "deboned",
+   "support": 3,
+   "via": {
+    "debone": 3
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "roasted",
+   "support": 3,
+   "via": {
+    "roast": 3
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "crumbled",
+   "support": 3,
+   "via": {
+    "crumble": 3
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "poached",
+   "support": 3,
+   "via": {
+    "poach": 3
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "blanched",
+   "support": 3,
+   "via": {
+    "blanch": 3
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "caramelized",
+   "support": 3,
+   "via": {
+    "caramelise": 3
+   }
+  },
+  {
+   "from": "baked",
+   "to": "thickened",
+   "support": 3,
+   "via": {
+    "thicken": 3
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "broiled",
+   "support": 3,
+   "via": {
+    "broil": 3
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "chilled",
+   "support": 3,
+   "via": {
+    "chill": 3
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "strained",
+   "support": 3,
+   "via": {
+    "strain": 3
+   }
+  },
+  {
+   "from": "browned",
+   "to": "steamed",
+   "support": 3,
+   "via": {
+    "steam": 3
+   }
+  },
+  {
+   "from": "blended",
+   "to": "grilled",
+   "support": 3,
+   "via": {
+    "grill": 3
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "mashed",
+   "support": 3,
+   "via": {
+    "mash": 3
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "blanched",
+   "support": 3,
+   "via": {
+    "blanch": 3
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "frozen",
+   "support": 3,
+   "via": {
+    "freeze": 3
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "strained",
+   "support": 3,
+   "via": {
+    "strain": 3
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "blanched",
+   "support": 3,
+   "via": {
+    "blanch": 3
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "thickened",
+   "support": 3,
+   "via": {
+    "thicken": 3
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "frozen",
+   "support": 3,
+   "via": {
+    "freeze": 3
+   }
+  },
+  {
+   "from": "fried",
+   "to": "roasted",
+   "support": 3,
+   "via": {
+    "roast": 3
+   }
+  },
+  {
+   "from": "fried",
+   "to": "grilled",
+   "support": 3,
+   "via": {
+    "grill": 3
+   }
+  },
+  {
+   "from": "drained",
+   "to": "thickened",
+   "support": 3,
+   "via": {
+    "thicken": 3
+   }
+  },
+  {
+   "from": "drained",
+   "to": "stuffed",
+   "support": 3,
+   "via": {
+    "stuff": 3
+   }
+  },
+  {
+   "from": "drained",
+   "to": "stir-fried",
+   "support": 3,
+   "via": {
+    "stir-fry": 3
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "whipped",
+   "support": 3,
+   "via": {
+    "whip": 3
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "thickened",
+   "support": 3,
+   "via": {
+    "thicken": 3
+   }
+  },
+  {
+   "from": "ground",
+   "to": "chilled",
+   "support": 3,
+   "via": {
+    "chill": 2,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "ground",
+   "to": "cubed",
+   "support": 3,
+   "via": {
+    "cube": 3
+   }
+  },
+  {
+   "from": "ground",
+   "to": "broiled",
+   "support": 3,
+   "via": {
+    "broil": 3
+   }
+  },
+  {
+   "from": "ground",
+   "to": "stuffed",
+   "support": 3,
+   "via": {
+    "stuff": 3
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "simmered",
+   "support": 3,
+   "via": {
+    "simmer": 3
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "stir-fried",
+   "support": 3,
+   "via": {
+    "stir-fry": 3
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "roasted",
+   "support": 3,
+   "via": {
+    "roast": 3
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "whipped",
+   "support": 3,
+   "via": {
+    "whip": 3
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "cored",
+   "support": 3,
+   "via": {
+    "core": 3
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "broiled",
+   "support": 3,
+   "via": {
+    "broil": 3
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "stir-fried",
+   "support": 3,
+   "via": {
+    "stir-fry": 3
+   }
+  },
+  {
+   "from": "diced",
+   "to": "kneaded",
+   "support": 3,
+   "via": {
+    "knead": 3
+   }
+  },
+  {
+   "from": "diced",
+   "to": "steamed",
+   "support": 3,
+   "via": {
+    "steam": 3
+   }
+  },
+  {
+   "from": "toasted",
+   "to": "broiled",
+   "support": 3,
+   "via": {
+    "broil": 3
+   }
+  },
+  {
+   "from": "grated",
+   "to": "crumbled",
+   "support": 3,
+   "via": {
+    "crumble": 3
+   }
+  },
+  {
+   "from": "grated",
+   "to": "pureed",
+   "support": 3,
+   "via": {
+    "pur\u00e9e": 3
+   }
+  },
+  {
+   "from": "grated",
+   "to": "minced",
+   "support": 3,
+   "via": {
+    "mince": 3
+   }
+  },
+  {
+   "from": "finely",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "finely",
+   "to": "steamed",
+   "support": 3,
+   "via": {
+    "steam": 3
+   }
+  },
+  {
+   "from": "finely",
+   "to": "julienned",
+   "support": 3,
+   "via": {
+    "julienne": 3
+   }
+  },
+  {
+   "from": "finely",
+   "to": "blanched",
+   "support": 3,
+   "via": {
+    "blanch": 3
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "fried",
+   "support": 3,
+   "via": {
+    "fry": 3
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "reduced",
+   "support": 3,
+   "via": {
+    "reduce": 3
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "marinated",
+   "support": 3,
+   "via": {
+    "marinate": 3
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "pureed",
+   "support": 3,
+   "via": {
+    "pur\u00e9e": 3
+   }
+  },
+  {
+   "from": "melted",
+   "to": "ground",
+   "support": 3,
+   "via": {
+    "grind": 3
+   }
+  },
+  {
+   "from": "melted",
+   "to": "sliced",
+   "support": 3,
+   "via": {
+    "slice": 3
+   }
+  },
+  {
+   "from": "melted",
+   "to": "seasoned",
+   "support": 3,
+   "via": {
+    "season": 3
+   }
+  },
+  {
+   "from": "melted",
+   "to": "fried",
+   "support": 3,
+   "via": {
+    "fry": 3
+   }
+  },
+  {
+   "from": "melted",
+   "to": "crumbled",
+   "support": 3,
+   "via": {
+    "crumble": 3
+   }
+  },
+  {
+   "from": "minced",
+   "to": "cubed",
+   "support": 3,
+   "via": {
+    "cube": 3
+   }
+  },
+  {
+   "from": "minced",
+   "to": "crumbled",
+   "support": 3,
+   "via": {
+    "crumble": 3
+   }
+  },
+  {
+   "from": "minced",
+   "to": "marinated",
+   "support": 3,
+   "via": {
+    "marinate": 3
+   }
+  },
+  {
+   "from": "minced",
+   "to": "steamed",
+   "support": 3,
+   "via": {
+    "steam": 3
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "chilled",
+   "support": 3,
+   "via": {
+    "chill": 2,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "thickened",
+   "support": 3,
+   "via": {
+    "thicken": 3
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "blended",
+   "support": 3,
+   "via": {
+    "blend": 3
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "seasoned",
+   "support": 3,
+   "via": {
+    "season": 3
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "reduced",
+   "support": 3,
+   "via": {
+    "reduce": 3
+   }
+  },
+  {
+   "from": "packed",
+   "to": "rinsed",
+   "support": 3,
+   "via": {
+    "rinse": 3
+   }
+  },
+  {
+   "from": "packed",
+   "to": "sifted",
+   "support": 3,
+   "via": {
+    "sift": 3
+   }
+  },
+  {
+   "from": "packed",
+   "to": "drained",
+   "support": 3,
+   "via": {
+    "drain": 3
+   }
+  },
+  {
+   "from": "packed",
+   "to": "chopped",
+   "support": 3,
+   "via": {
+    "chop": 3
+   }
+  },
+  {
+   "from": "packed",
+   "to": "simmered",
+   "support": 3,
+   "via": {
+    "simmer": 3
+   }
+  },
+  {
+   "from": "packed",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "drained",
+   "support": 3,
+   "via": {
+    "drain": 3
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "quartered",
+   "support": 3,
+   "via": {
+    "quarter": 3
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "reduced",
+   "support": 3,
+   "via": {
+    "reduce": 3
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "marinated",
+   "support": 3,
+   "via": {
+    "marinate": 3
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "fried",
+   "support": 3,
+   "via": {
+    "fry": 3
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "mashed",
+   "support": 3,
+   "via": {
+    "mash": 3
+   }
+  },
+  {
+   "from": "kneaded",
+   "to": "cooled",
+   "support": 3,
+   "via": {
+    "cool": 3
+   }
+  },
+  {
+   "from": "dried",
+   "to": "peeled",
+   "support": 3,
+   "via": {
+    "peel": 3
+   }
+  },
+  {
+   "from": "dried",
+   "to": "thickened",
+   "support": 3,
+   "via": {
+    "thicken": 3
+   }
+  },
+  {
+   "from": "dried",
+   "to": "marinated",
+   "support": 3,
+   "via": {
+    "marinate": 3
+   }
+  },
+  {
+   "from": "dried",
+   "to": "chilled",
+   "support": 3,
+   "via": {
+    "chill": 3
+   }
+  },
+  {
+   "from": "dried",
+   "to": "grilled",
+   "support": 3,
+   "via": {
+    "grill": 3
+   }
+  },
+  {
+   "from": "dried",
+   "to": "caramelized",
+   "support": 3,
+   "via": {
+    "caramelize": 2,
+    "caramelise": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "marinated",
+   "support": 3,
+   "via": {
+    "marinate": 3
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "caramelized",
+   "support": 3,
+   "via": {
+    "caramelize": 3
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "cooled",
+   "support": 3,
+   "via": {
+    "cool": 3
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "reduced",
+   "support": 3,
+   "via": {
+    "reduce": 3
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "steamed",
+   "support": 3,
+   "via": {
+    "steam": 3
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "frozen",
+   "support": 3,
+   "via": {
+    "freeze": 3
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "crushed",
+   "support": 3,
+   "via": {
+    "crush": 3
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "whisked",
+   "support": 3,
+   "via": {
+    "whisk": 3
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "rinsed",
+   "support": 3,
+   "via": {
+    "rinse": 3
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "peeled",
+   "support": 3,
+   "via": {
+    "peel": 3
+   }
+  },
+  {
+   "from": "stuffed",
+   "to": "roasted",
+   "support": 3,
+   "via": {
+    "roast": 3
+   }
+  },
+  {
+   "from": "halved",
+   "to": "shredded",
+   "support": 3,
+   "via": {
+    "shred": 3
+   }
+  },
+  {
+   "from": "halved",
+   "to": "whisked",
+   "support": 3,
+   "via": {
+    "whisk": 3
+   }
+  },
+  {
+   "from": "halved",
+   "to": "steamed",
+   "support": 3,
+   "via": {
+    "steam": 3
+   }
+  },
+  {
+   "from": "halved",
+   "to": "ground",
+   "support": 3,
+   "via": {
+    "grind": 3
+   }
+  },
+  {
+   "from": "cored",
+   "to": "saut\u00e9ed",
+   "support": 3,
+   "via": {
+    "saut\u00e9": 3
+   }
+  },
+  {
+   "from": "cored",
+   "to": "diced",
+   "support": 3,
+   "via": {
+    "dice": 3
+   }
+  },
+  {
+   "from": "cored",
+   "to": "stuffed",
+   "support": 3,
+   "via": {
+    "stuff": 3
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "stir-fried",
+   "support": 3,
+   "via": {
+    "stir-fry": 3
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "sliced",
+   "support": 3,
+   "via": {
+    "slice": 3
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "peeled",
+   "support": 3,
+   "via": {
+    "peel": 3
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "baked",
+   "support": 3,
+   "via": {
+    "bake": 3
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "simmered",
+   "support": 3,
+   "via": {
+    "simmer": 3
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "whipped",
+   "support": 3,
+   "via": {
+    "whip": 3
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "sifted",
+   "support": 3,
+   "via": {
+    "sift": 3
+   }
+  },
+  {
+   "from": "seared",
+   "to": "simmered",
+   "support": 3,
+   "via": {
+    "simmer": 3
+   }
+  },
+  {
+   "from": "blanched",
+   "to": "baked",
+   "support": 3,
+   "via": {
+    "bake": 3
+   }
+  },
+  {
+   "from": "canned",
+   "to": "browned",
+   "support": 3,
+   "via": {
+    "brown": 3
+   }
+  },
+  {
+   "from": "canned",
+   "to": "mashed",
+   "support": 3,
+   "via": {
+    "mash": 3
+   }
+  },
+  {
+   "from": "canned",
+   "to": "simmered",
+   "support": 3,
+   "via": {
+    "simmer": 3
+   }
+  },
+  {
+   "from": "canned",
+   "to": "blended",
+   "support": 3,
+   "via": {
+    "blend": 3
+   }
+  },
+  {
+   "from": "poached",
+   "to": "chilled",
+   "support": 3,
+   "via": {
+    "chill": 2,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "sliced",
+   "support": 3,
+   "via": {
+    "slice": 3
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "boiled",
+   "support": 3,
+   "via": {
+    "boil": 3
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "baked",
+   "support": 3,
+   "via": {
+    "bake": 3
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "mashed",
+   "support": 3,
+   "via": {
+    "mash": 3
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "soaked",
+   "support": 3,
+   "via": {
+    "soak": 3
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "fried",
+   "support": 3,
+   "via": {
+    "fry": 3
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "reduced",
+   "support": 3,
+   "via": {
+    "reduce": 3
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "grilled",
+   "support": 3,
+   "via": {
+    "grill": 3
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "shredded",
+   "support": 3,
+   "via": {
+    "shred": 3
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "reduced",
+   "support": 3,
+   "via": {
+    "reduce": 3
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "toasted",
+   "support": 3,
+   "via": {
+    "toast": 3
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "boiled",
+   "support": 3,
+   "via": {
+    "boil": 3
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "blanched",
+   "support": 2,
+   "via": {
+    "blanch": 2
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "saut\u00e9ed",
+   "support": 2,
+   "via": {
+    "saut\u00e9": 2
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "stir-fried",
+   "support": 2,
+   "via": {
+    "stir-fry": 2
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "steamed",
+   "support": 2,
+   "via": {
+    "steam": 2
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "poached",
+   "support": 2,
+   "via": {
+    "poach": 2
+   }
+  },
+  {
+   "from": "baked",
+   "to": "stir-fried",
+   "support": 2,
+   "via": {
+    "stir-fry": 2
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "browned",
+   "to": "poached",
+   "support": 2,
+   "via": {
+    "poach": 2
+   }
+  },
+  {
+   "from": "blended",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "blended",
+   "to": "toasted",
+   "support": 2,
+   "via": {
+    "toast": 2
+   }
+  },
+  {
+   "from": "blended",
+   "to": "fried",
+   "support": 2,
+   "via": {
+    "fry": 2
+   }
+  },
+  {
+   "from": "blended",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "saut\u00e9ed",
+   "support": 2,
+   "via": {
+    "saut\u00e9": 2
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "steamed",
+   "support": 2,
+   "via": {
+    "steam": 2
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "seared",
+   "support": 2,
+   "via": {
+    "sear": 2
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "braised",
+   "support": 2,
+   "via": {
+    "braise": 2
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "coated",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "coated",
+   "to": "seared",
+   "support": 2,
+   "via": {
+    "sear": 2
+   }
+  },
+  {
+   "from": "coated",
+   "to": "toasted",
+   "support": 2,
+   "via": {
+    "toast": 2
+   }
+  },
+  {
+   "from": "coated",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "blanched",
+   "support": 2,
+   "via": {
+    "blanch": 2
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "ground",
+   "to": "whipped",
+   "support": 2,
+   "via": {
+    "whip": 2
+   }
+  },
+  {
+   "from": "ground",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "ground",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "refrigerate": 1,
+    "chill": 1
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "chill": 2
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "saut\u00e9ed",
+   "support": 2,
+   "via": {
+    "saut\u00e9": 2
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "sifted",
+   "support": 2,
+   "via": {
+    "sift": 2
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "coated",
+   "support": 2,
+   "via": {
+    "coat": 2
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "drained",
+   "support": 2,
+   "via": {
+    "drain": 2
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "poached",
+   "support": 2,
+   "via": {
+    "poach": 2
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "quartered",
+   "support": 2,
+   "via": {
+    "quarter": 2
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "crumbled",
+   "support": 2,
+   "via": {
+    "crumble": 2
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "reduced",
+   "support": 2,
+   "via": {
+    "reduce": 2
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "mashed",
+   "support": 2,
+   "via": {
+    "mash": 2
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "refrigerate": 1,
+    "chill": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "seasoned",
+   "support": 2,
+   "via": {
+    "season": 2
+   }
+  },
+  {
+   "from": "diced",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "diced",
+   "to": "stuffed",
+   "support": 2,
+   "via": {
+    "stuff": 2
+   }
+  },
+  {
+   "from": "diced",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "diced",
+   "to": "whipped",
+   "support": 2,
+   "via": {
+    "whip": 2
+   }
+  },
+  {
+   "from": "toasted",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "boiled",
+   "support": 2,
+   "via": {
+    "boil": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "crumbled",
+   "support": 2,
+   "via": {
+    "crumble": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "seasoned",
+   "support": 2,
+   "via": {
+    "season": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "chopped",
+   "support": 2,
+   "via": {
+    "chop": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "softened",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "grated",
+   "to": "cubed",
+   "support": 2,
+   "via": {
+    "cube": 2
+   }
+  },
+  {
+   "from": "grated",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "grated",
+   "to": "quartered",
+   "support": 2,
+   "via": {
+    "quarter": 2
+   }
+  },
+  {
+   "from": "finely",
+   "to": "kneaded",
+   "support": 2,
+   "via": {
+    "knead": 2
+   }
+  },
+  {
+   "from": "finely",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "finely",
+   "to": "marinated",
+   "support": 2,
+   "via": {
+    "marinate": 2
+   }
+  },
+  {
+   "from": "finely",
+   "to": "cubed",
+   "support": 2,
+   "via": {
+    "cube": 2
+   }
+  },
+  {
+   "from": "finely",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "finely",
+   "to": "cored",
+   "support": 2,
+   "via": {
+    "core": 2
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "steamed",
+   "support": 2,
+   "via": {
+    "steam": 2
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "blanched",
+   "support": 2,
+   "via": {
+    "blanch": 2
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "toasted",
+   "support": 2,
+   "via": {
+    "toast": 2
+   }
+  },
+  {
+   "from": "melted",
+   "to": "roasted",
+   "support": 2,
+   "via": {
+    "roast": 2
+   }
+  },
+  {
+   "from": "melted",
+   "to": "reduced",
+   "support": 2,
+   "via": {
+    "reduce": 2
+   }
+  },
+  {
+   "from": "melted",
+   "to": "whipped",
+   "support": 2,
+   "via": {
+    "whip": 2
+   }
+  },
+  {
+   "from": "minced",
+   "to": "stuffed",
+   "support": 2,
+   "via": {
+    "stuff": 2
+   }
+  },
+  {
+   "from": "minced",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "minced",
+   "to": "whipped",
+   "support": 2,
+   "via": {
+    "whip": 2
+   }
+  },
+  {
+   "from": "minced",
+   "to": "rinsed",
+   "support": 2,
+   "via": {
+    "rinse": 2
+   }
+  },
+  {
+   "from": "minced",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "roasted",
+   "support": 2,
+   "via": {
+    "roast": 2
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "kneaded",
+   "support": 2,
+   "via": {
+    "knead": 2
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "saut\u00e9ed",
+   "support": 2,
+   "via": {
+    "saut\u00e9": 2
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "simmered",
+   "support": 2,
+   "via": {
+    "simmer": 2
+   }
+  },
+  {
+   "from": "whole",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "whole",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "whole",
+   "to": "cored",
+   "support": 2,
+   "via": {
+    "core": 2
+   }
+  },
+  {
+   "from": "whole",
+   "to": "thickened",
+   "support": 2,
+   "via": {
+    "thicken": 2
+   }
+  },
+  {
+   "from": "whole",
+   "to": "crumbled",
+   "support": 2,
+   "via": {
+    "crumble": 2
+   }
+  },
+  {
+   "from": "whole",
+   "to": "quartered",
+   "support": 2,
+   "via": {
+    "quarter": 2
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "baked",
+   "support": 2,
+   "via": {
+    "bake": 2
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "roasted",
+   "support": 2,
+   "via": {
+    "roast": 2
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "simmered",
+   "support": 2,
+   "via": {
+    "simmer": 2
+   }
+  },
+  {
+   "from": "thickened",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "chill": 2
+   }
+  },
+  {
+   "from": "thickened",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "packed",
+   "to": "coated",
+   "support": 2,
+   "via": {
+    "coat": 2
+   }
+  },
+  {
+   "from": "packed",
+   "to": "mashed",
+   "support": 2,
+   "via": {
+    "mash": 2
+   }
+  },
+  {
+   "from": "packed",
+   "to": "minced",
+   "support": 2,
+   "via": {
+    "mince": 2
+   }
+  },
+  {
+   "from": "crumbled",
+   "to": "whipped",
+   "support": 2,
+   "via": {
+    "whip": 2
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "refrigerate": 1,
+    "chill": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "pureed",
+   "support": 2,
+   "via": {
+    "pur\u00e9e": 2
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "minced",
+   "support": 2,
+   "via": {
+    "mince": 2
+   }
+  },
+  {
+   "from": "dried",
+   "to": "stir-fried",
+   "support": 2,
+   "via": {
+    "stir-fry": 2
+   }
+  },
+  {
+   "from": "dried",
+   "to": "sifted",
+   "support": 2,
+   "via": {
+    "sift": 2
+   }
+  },
+  {
+   "from": "dried",
+   "to": "mashed",
+   "support": 2,
+   "via": {
+    "mash": 2
+   }
+  },
+  {
+   "from": "dried",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "dried",
+   "to": "stuffed",
+   "support": 2,
+   "via": {
+    "stuff": 2
+   }
+  },
+  {
+   "from": "dried",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "ground",
+   "support": 2,
+   "via": {
+    "grind": 2
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "halved",
+   "support": 2,
+   "via": {
+    "halve": 2
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "grated",
+   "support": 2,
+   "via": {
+    "grate": 2
+   }
+  },
+  {
+   "from": "strained",
+   "to": "simmered",
+   "support": 2,
+   "via": {
+    "simmer": 2
+   }
+  },
+  {
+   "from": "strained",
+   "to": "frozen",
+   "support": 2,
+   "via": {
+    "freeze": 2
+   }
+  },
+  {
+   "from": "strained",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "chill": 1,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "chill": 1,
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "quartered",
+   "support": 2,
+   "via": {
+    "quarter": 2
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "toasted",
+   "support": 2,
+   "via": {
+    "toast": 2
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "grated",
+   "support": 2,
+   "via": {
+    "grate": 2
+   }
+  },
+  {
+   "from": "halved",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "halved",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelise": 1,
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "drained",
+   "support": 2,
+   "via": {
+    "drain": 2
+   }
+  },
+  {
+   "from": "halved",
+   "to": "cored",
+   "support": 2,
+   "via": {
+    "core": 2
+   }
+  },
+  {
+   "from": "halved",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "chill": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "seared",
+   "support": 2,
+   "via": {
+    "sear": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "stuffed",
+   "support": 2,
+   "via": {
+    "stuff": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "stir-fried",
+   "support": 2,
+   "via": {
+    "stir-fry": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "chill": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "broiled",
+   "support": 2,
+   "via": {
+    "broil": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "ground",
+   "support": 2,
+   "via": {
+    "grind": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "beaten",
+   "support": 2,
+   "via": {
+    "beat": 2
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "strained",
+   "support": 2,
+   "via": {
+    "strain": 2
+   }
+  },
+  {
+   "from": "cored",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "cored",
+   "to": "toasted",
+   "support": 2,
+   "via": {
+    "toast": 2
+   }
+  },
+  {
+   "from": "cored",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "cored",
+   "to": "marinated",
+   "support": 2,
+   "via": {
+    "marinate": 2
+   }
+  },
+  {
+   "from": "cored",
+   "to": "whisked",
+   "support": 2,
+   "via": {
+    "whisk": 2
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "shredded",
+   "support": 2,
+   "via": {
+    "shred": 2
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "reduced",
+   "support": 2,
+   "via": {
+    "reduce": 2
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "whipped",
+   "support": 2,
+   "via": {
+    "whip": 2
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "grated",
+   "support": 2,
+   "via": {
+    "grate": 2
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "beaten",
+   "support": 2,
+   "via": {
+    "beat": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "cubed",
+   "support": 2,
+   "via": {
+    "cube": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "chilled",
+   "support": 2,
+   "via": {
+    "refrigerate": 1,
+    "chill": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "rinsed",
+   "support": 2,
+   "via": {
+    "rinse": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "stuffed",
+   "support": 2,
+   "via": {
+    "stuff": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "fried",
+   "support": 2,
+   "via": {
+    "fry": 2
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "roasted",
+   "support": 2,
+   "via": {
+    "roast": 2
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "reduced",
+   "support": 2,
+   "via": {
+    "reduce": 2
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "minced",
+   "support": 2,
+   "via": {
+    "mince": 2
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "steamed",
+   "support": 2,
+   "via": {
+    "steam": 2
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "boiled",
+   "support": 2,
+   "via": {
+    "boil": 2
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "blended",
+   "support": 2,
+   "via": {
+    "blend": 2
+   }
+  },
+  {
+   "from": "seared",
+   "to": "baked",
+   "support": 2,
+   "via": {
+    "bake": 2
+   }
+  },
+  {
+   "from": "seared",
+   "to": "roasted",
+   "support": 2,
+   "via": {
+    "roast": 2
+   }
+  },
+  {
+   "from": "blanched",
+   "to": "cooled",
+   "support": 2,
+   "via": {
+    "cool": 2
+   }
+  },
+  {
+   "from": "canned",
+   "to": "baked",
+   "support": 2,
+   "via": {
+    "bake": 2
+   }
+  },
+  {
+   "from": "canned",
+   "to": "sliced",
+   "support": 2,
+   "via": {
+    "slice": 2
+   }
+  },
+  {
+   "from": "canned",
+   "to": "reduced",
+   "support": 2,
+   "via": {
+    "reduce": 2
+   }
+  },
+  {
+   "from": "canned",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "canned",
+   "to": "saut\u00e9ed",
+   "support": 2,
+   "via": {
+    "saut\u00e9": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "rinsed",
+   "support": 2,
+   "via": {
+    "rinse": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "trimmed",
+   "support": 2,
+   "via": {
+    "trim": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "browned",
+   "support": 2,
+   "via": {
+    "brown": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "blended",
+   "support": 2,
+   "via": {
+    "blend": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "whisked",
+   "support": 2,
+   "via": {
+    "whisk": 2
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "beaten",
+   "support": 2,
+   "via": {
+    "beat": 2
+   }
+  },
+  {
+   "from": "poached",
+   "to": "baked",
+   "support": 2,
+   "via": {
+    "bake": 2
+   }
+  },
+  {
+   "from": "poached",
+   "to": "toasted",
+   "support": 2,
+   "via": {
+    "toast": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "minced",
+   "support": 2,
+   "via": {
+    "mince": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "fried",
+   "support": 2,
+   "via": {
+    "fry": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "saut\u00e9ed",
+   "support": 2,
+   "via": {
+    "saut\u00e9": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "stuffed",
+   "support": 2,
+   "via": {
+    "stuff": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "marinated",
+   "support": 2,
+   "via": {
+    "marinate": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "whisked",
+   "support": 2,
+   "via": {
+    "whisk": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "coated",
+   "support": 2,
+   "via": {
+    "coat": 2
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "browned",
+   "support": 2,
+   "via": {
+    "brown": 2
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "coated",
+   "support": 2,
+   "via": {
+    "coat": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "diced",
+   "support": 2,
+   "via": {
+    "dice": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "fried",
+   "support": 2,
+   "via": {
+    "fry": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "blended",
+   "support": 2,
+   "via": {
+    "blend": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "caramelized",
+   "support": 2,
+   "via": {
+    "caramelize": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "ground",
+   "support": 2,
+   "via": {
+    "grind": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "coated",
+   "support": 2,
+   "via": {
+    "coat": 2
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "pureed",
+   "support": 2,
+   "via": {
+    "pur\u00e9e": 2
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "peeled",
+   "support": 2,
+   "via": {
+    "peel": 2
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "seasoned",
+   "support": 2,
+   "via": {
+    "season": 2
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "ground",
+   "support": 2,
+   "via": {
+    "grind": 2
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "simmered",
+   "support": 2,
+   "via": {
+    "simmer": 2
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "crushed",
+   "support": 2,
+   "via": {
+    "crush": 2
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "sliced",
+   "support": 2,
+   "via": {
+    "slice": 2
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "mixed",
+   "support": 2,
+   "via": {
+    "mix": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "boiled",
+   "support": 2,
+   "via": {
+    "boil": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "coated",
+   "support": 2,
+   "via": {
+    "coat": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "mixed",
+   "support": 2,
+   "via": {
+    "mix": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "simmered",
+   "support": 2,
+   "via": {
+    "simmer": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "combined",
+   "support": 2,
+   "via": {
+    "combine": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "grilled",
+   "support": 2,
+   "via": {
+    "grill": 2
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "fried",
+   "support": 2,
+   "via": {
+    "fry": 2
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "mixed",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "combined",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "combined",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "beaten",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "boiled",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "crumbled",
+   "support": 1,
+   "via": {
+    "crumble": 1
+   }
+  },
+  {
+   "from": "whisked",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "seasoned",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "browned",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "blended",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "blended",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "blended",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "blended",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "seasoned",
+   "support": 1,
+   "via": {
+    "season": 1
+   }
+  },
+  {
+   "from": "sifted",
+   "to": "simmered",
+   "support": 1,
+   "via": {
+    "simmer": 1
+   }
+  },
+  {
+   "from": "sliced",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "saut\u00e9ed",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "chopped",
+   "to": "julienned",
+   "support": 1,
+   "via": {
+    "julienne": 1
+   }
+  },
+  {
+   "from": "simmered",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "coated",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "coated",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "coated",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "coated",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "fried",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "fried",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "fried",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "fried",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "drained",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "drained",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "drained",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "crumbled",
+   "support": 1,
+   "via": {
+    "crumble": 1
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "peeled",
+   "to": "julienned",
+   "support": 1,
+   "via": {
+    "julienne": 1
+   }
+  },
+  {
+   "from": "ground",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "ground",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "ground",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "ground",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "boiled",
+   "support": 1,
+   "via": {
+    "boil": 1
+   }
+  },
+  {
+   "from": "whipped",
+   "to": "strained",
+   "support": 1,
+   "via": {
+    "strain": 1
+   }
+  },
+  {
+   "from": "roasted",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "whipped",
+   "support": 1,
+   "via": {
+    "whip": 1
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "strained",
+   "support": 1,
+   "via": {
+    "strain": 1
+   }
+  },
+  {
+   "from": "pureed",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "reduced",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "simmered",
+   "support": 1,
+   "via": {
+    "simmer": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "strained",
+   "support": 1,
+   "via": {
+    "strain": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "mashed",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "fresh",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "crushed",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "whisked",
+   "support": 1,
+   "via": {
+    "whisk": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "marinated",
+   "support": 1,
+   "via": {
+    "marinate": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "strained",
+   "support": 1,
+   "via": {
+    "strain": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "coated",
+   "support": 1,
+   "via": {
+    "coat": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "saut\u00e9ed",
+   "support": 1,
+   "via": {
+    "saut\u00e9": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "crushed",
+   "support": 1,
+   "via": {
+    "crush": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "cubed",
+   "support": 1,
+   "via": {
+    "cube": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "soaked",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "diced",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "diced",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "diced",
+   "to": "cubed",
+   "support": 1,
+   "via": {
+    "cube": 1
+   }
+  },
+  {
+   "from": "diced",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "diced",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "toasted",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "toasted",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "ground",
+   "support": 1,
+   "via": {
+    "grind": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "peeled",
+   "support": 1,
+   "via": {
+    "peel": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "softened",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "grated",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "grated",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "grated",
+   "to": "cored",
+   "support": 1,
+   "via": {
+    "core": 1
+   }
+  },
+  {
+   "from": "finely",
+   "to": "halved",
+   "support": 1,
+   "via": {
+    "halve": 1
+   }
+  },
+  {
+   "from": "finely",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "finely",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "blended",
+   "support": 1,
+   "via": {
+    "blend": 1
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "whisked",
+   "support": 1,
+   "via": {
+    "whisk": 1
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "rinsed",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "simmered",
+   "support": 1,
+   "via": {
+    "simmer": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "mashed",
+   "support": 1,
+   "via": {
+    "mash": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "cubed",
+   "support": 1,
+   "via": {
+    "cube": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "trimmed",
+   "support": 1,
+   "via": {
+    "trim": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "drained",
+   "support": 1,
+   "via": {
+    "drain": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "shredded",
+   "support": 1,
+   "via": {
+    "shred": 1
+   }
+  },
+  {
+   "from": "melted",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "minced",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "minced",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "minced",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "minced",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "minced",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "quartered",
+   "support": 1,
+   "via": {
+    "quarter": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "shredded",
+   "to": "whipped",
+   "support": 1,
+   "via": {
+    "whip": 1
+   }
+  },
+  {
+   "from": "grilled",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "grilled",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "whipped",
+   "support": 1,
+   "via": {
+    "whip": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "cubed",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "whole",
+   "to": "deboned",
+   "support": 1,
+   "via": {
+    "debone": 1
+   }
+  },
+  {
+   "from": "whole",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "whole",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "whole",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "whisked",
+   "support": 1,
+   "via": {
+    "whisk": 1
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "marinated",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "whipped",
+   "support": 1,
+   "via": {
+    "whip": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "ground",
+   "support": 1,
+   "via": {
+    "grind": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "saut\u00e9ed",
+   "support": 1,
+   "via": {
+    "saut\u00e9": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "julienned",
+   "support": 1,
+   "via": {
+    "julienne": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "peeled",
+   "support": 1,
+   "via": {
+    "peel": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "shredded",
+   "support": 1,
+   "via": {
+    "shred": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "packed",
+   "to": "seasoned",
+   "support": 1,
+   "via": {
+    "season": 1
+   }
+  },
+  {
+   "from": "crumbled",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "crumbled",
+   "to": "saut\u00e9ed",
+   "support": 1,
+   "via": {
+    "saut\u00e9": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "beaten",
+   "support": 1,
+   "via": {
+    "beat": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "halved",
+   "support": 1,
+   "via": {
+    "halve": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "ground",
+   "support": 1,
+   "via": {
+    "grind": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "rinsed",
+   "support": 1,
+   "via": {
+    "rinse": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "trimmed",
+   "to": "strained",
+   "support": 1,
+   "via": {
+    "strain": 1
+   }
+  },
+  {
+   "from": "kneaded",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "kneaded",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "kneaded",
+   "support": 1,
+   "via": {
+    "knead": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "shredded",
+   "support": 1,
+   "via": {
+    "shred": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "trimmed",
+   "support": 1,
+   "via": {
+    "trim": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "quartered",
+   "support": 1,
+   "via": {
+    "quarter": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "crumbled",
+   "support": 1,
+   "via": {
+    "crumble": 1
+   }
+  },
+  {
+   "from": "dried",
+   "to": "whipped",
+   "support": 1,
+   "via": {
+    "whip": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "blended",
+   "support": 1,
+   "via": {
+    "blend": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "diced",
+   "support": 1,
+   "via": {
+    "dice": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "beaten",
+   "support": 1,
+   "via": {
+    "beat": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "thinly",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "strained",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "strained",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "strained",
+   "to": "baked",
+   "support": 1,
+   "via": {
+    "bake": 1
+   }
+  },
+  {
+   "from": "strained",
+   "to": "braised",
+   "support": 1,
+   "via": {
+    "braise": 1
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "steamed",
+   "to": "simmered",
+   "support": 1,
+   "via": {
+    "simmer": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "ground",
+   "support": 1,
+   "via": {
+    "grind": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "broiled",
+   "support": 1,
+   "via": {
+    "broil": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "marinated",
+   "support": 1,
+   "via": {
+    "marinate": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "caramelized",
+   "support": 1,
+   "via": {
+    "caramelize": 1
+   }
+  },
+  {
+   "from": "cooked",
+   "to": "halved",
+   "support": 1,
+   "via": {
+    "halve": 1
+   }
+  },
+  {
+   "from": "stuffed",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "stuffed",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "quartered",
+   "support": 1,
+   "via": {
+    "quarter": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "blended",
+   "support": 1,
+   "via": {
+    "blend": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "diced",
+   "support": 1,
+   "via": {
+    "dice": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "halved",
+   "to": "crushed",
+   "support": 1,
+   "via": {
+    "crush": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "marinated",
+   "support": 1,
+   "via": {
+    "marinate": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "rinsed",
+   "support": 1,
+   "via": {
+    "rinse": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "blanched",
+   "support": 1,
+   "via": {
+    "blanch": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "quartered",
+   "to": "crushed",
+   "support": 1,
+   "via": {
+    "crush": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "shredded",
+   "support": 1,
+   "via": {
+    "shred": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "beaten",
+   "support": 1,
+   "via": {
+    "beat": 1
+   }
+  },
+  {
+   "from": "cored",
+   "to": "mashed",
+   "support": 1,
+   "via": {
+    "mash": 1
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "mashed",
+   "support": 1,
+   "via": {
+    "mash": 1
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "stuffed",
+   "support": 1,
+   "via": {
+    "stuff": 1
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "strained",
+   "support": 1,
+   "via": {
+    "strain": 1
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "crumbled",
+   "support": 1,
+   "via": {
+    "crumble": 1
+   }
+  },
+  {
+   "from": "coarsely",
+   "to": "sifted",
+   "support": 1,
+   "via": {
+    "sift": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "peeled",
+   "support": 1,
+   "via": {
+    "peel": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "sliced",
+   "support": 1,
+   "via": {
+    "slice": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "quartered",
+   "support": 1,
+   "via": {
+    "quarter": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "crushed",
+   "support": 1,
+   "via": {
+    "crush": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "seasoned",
+   "support": 1,
+   "via": {
+    "season": 1
+   }
+  },
+  {
+   "from": "uncooked",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "caramelized",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "broiled",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "broiled",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "crushed",
+   "support": 1,
+   "via": {
+    "crush": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "peeled",
+   "support": 1,
+   "via": {
+    "peel": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "mashed",
+   "support": 1,
+   "via": {
+    "mash": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "saut\u00e9ed",
+   "support": 1,
+   "via": {
+    "saut\u00e9": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "simmered",
+   "support": 1,
+   "via": {
+    "simmer": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "chopped",
+   "support": 1,
+   "via": {
+    "chop": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "lightly",
+   "to": "ground",
+   "support": 1,
+   "via": {
+    "grind": 1
+   }
+  },
+  {
+   "from": "seared",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "seared",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "seared",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "seared",
+   "to": "boiled",
+   "support": 1,
+   "via": {
+    "boil": 1
+   }
+  },
+  {
+   "from": "seared",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "seared",
+   "to": "grilled",
+   "support": 1,
+   "via": {
+    "grill": 1
+   }
+  },
+  {
+   "from": "blanched",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "blanched",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "rinsed",
+   "support": 1,
+   "via": {
+    "rinse": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "cubed",
+   "support": 1,
+   "via": {
+    "cube": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "refrigerate": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "marinated",
+   "support": 1,
+   "via": {
+    "marinate": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "frozen",
+   "support": 1,
+   "via": {
+    "freeze": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "thickened",
+   "support": 1,
+   "via": {
+    "thicken": 1
+   }
+  },
+  {
+   "from": "canned",
+   "to": "whipped",
+   "support": 1,
+   "via": {
+    "whip": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "crushed",
+   "support": 1,
+   "via": {
+    "crush": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "steamed",
+   "support": 1,
+   "via": {
+    "steam": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "marinated",
+   "support": 1,
+   "via": {
+    "marinate": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "coated",
+   "support": 1,
+   "via": {
+    "coat": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "chilled",
+   "support": 1,
+   "via": {
+    "chill": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "crumbled",
+   "support": 1,
+   "via": {
+    "crumble": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "thawed",
+   "to": "saut\u00e9ed",
+   "support": 1,
+   "via": {
+    "saut\u00e9": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "drained",
+   "support": 1,
+   "via": {
+    "drain": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "blended",
+   "support": 1,
+   "via": {
+    "blend": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "ground",
+   "support": 1,
+   "via": {
+    "grind": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "pitted",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "whisked",
+   "support": 1,
+   "via": {
+    "whisk": 1
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "boiled",
+   "support": 1,
+   "via": {
+    "boil": 1
+   }
+  },
+  {
+   "from": "julienned",
+   "to": "toasted",
+   "support": 1,
+   "via": {
+    "toast": 1
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "cubed",
+   "support": 1,
+   "via": {
+    "cube": 1
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "roasted",
+   "support": 1,
+   "via": {
+    "roast": 1
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "simmered",
+   "support": 1,
+   "via": {
+    "simmer": 1
+   }
+  },
+  {
+   "from": "smoked",
+   "to": "peeled",
+   "support": 1,
+   "via": {
+    "peel": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "grated",
+   "support": 1,
+   "via": {
+    "grate": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "fried",
+   "support": 1,
+   "via": {
+    "fry": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "whisked",
+   "support": 1,
+   "via": {
+    "whisk": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "diced",
+   "support": 1,
+   "via": {
+    "dice": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "beaten",
+   "support": 1,
+   "via": {
+    "beat": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "poached",
+   "support": 1,
+   "via": {
+    "poach": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "mashed",
+   "support": 1,
+   "via": {
+    "mash": 1
+   }
+  },
+  {
+   "from": "roughly",
+   "to": "cored",
+   "support": 1,
+   "via": {
+    "core": 1
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "combined",
+   "support": 1,
+   "via": {
+    "combine": 1
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "seared",
+   "support": 1,
+   "via": {
+    "sear": 1
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "soaked",
+   "support": 1,
+   "via": {
+    "soak": 1
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "seasoned",
+   "support": 1,
+   "via": {
+    "season": 1
+   }
+  },
+  {
+   "from": "deboned",
+   "to": "browned",
+   "support": 1,
+   "via": {
+    "brown": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "seasoned",
+   "support": 1,
+   "via": {
+    "season": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "minced",
+   "support": 1,
+   "via": {
+    "mince": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "cooled",
+   "support": 1,
+   "via": {
+    "cool": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "rinsed",
+   "support": 1,
+   "via": {
+    "rinse": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "chopped",
+   "support": 1,
+   "via": {
+    "chop": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "baked",
+   "support": 1,
+   "via": {
+    "bake": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "pureed",
+   "support": 1,
+   "via": {
+    "pur\u00e9e": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "reduced",
+   "support": 1,
+   "via": {
+    "reduce": 1
+   }
+  },
+  {
+   "from": "deveined",
+   "to": "stir-fried",
+   "support": 1,
+   "via": {
+    "stir-fry": 1
+   }
+  }
+ ]
+}

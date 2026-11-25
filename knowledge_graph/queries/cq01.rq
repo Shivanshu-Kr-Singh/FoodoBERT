@@ -1,0 +1,4 @@
+PREFIX fo: <http://foodobert.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?r WHERE { ?r fo:containsIngredient ?i . ?i fo:canonicalName "onion" } LIMIT 10

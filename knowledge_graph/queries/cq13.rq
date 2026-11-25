@@ -1,0 +1,4 @@
+PREFIX fo: <http://foodobert.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?r WHERE { ?r fo:hasStep ?a, ?b . ?a fo:usesProcess ?p1 . ?b fo:usesProcess ?p2 . ?p1 rdfs:label "mix" . ?p2 rdfs:label "bake" . ?a fo:nextStep+ ?b } LIMIT 10

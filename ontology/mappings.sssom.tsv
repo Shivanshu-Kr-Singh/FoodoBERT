@@ -1,0 +1,452 @@
+#curie_map:
+#  fo: http://foodobert.org/ontology#
+#  schema: https://schema.org/
+#  FOODON: http://purl.obolibrary.org/obo/FOODON_
+#  usda: https://fdc.nal.usda.gov/fdc-app.html#/food-details/
+#  skos: http://www.w3.org/2004/02/skos/core#
+#  semapv: https://w3id.org/semapv/vocab/
+#mapping_set_id: http://foodobert.org/ontology/mappings
+#license: https://creativecommons.org/licenses/by/4.0/
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	confidence	comment
+fo:Recipe	Recipe	skos:exactMatch	schema:Recipe	Recipe	semapv:ManualMappingCuration	1.0	
+fo:CookingStep	CookingStep	skos:exactMatch	schema:HowToStep	HowToStep	semapv:ManualMappingCuration	1.0	
+fo:Nutrient	Nutrient	skos:broadMatch	schema:NutritionInformation	NutritionInformation	semapv:ManualMappingCuration	1.0	schema:NutritionInformation bundles values; here one Nutrient per kind
+fo:Utensil	Utensil	skos:closeMatch	schema:HowToTool	HowToTool	semapv:ManualMappingCuration	1.0	
+fo:Cuisine	Cuisine	skos:relatedMatch	schema:recipeCuisine	recipeCuisine	semapv:ManualMappingCuration	1.0	schema:recipeCuisine is a property, fo:Cuisine a class
+fo:VeganRecipe	VeganRecipe	skos:relatedMatch	schema:VeganDiet	VeganDiet	semapv:ManualMappingCuration	1.0	schema:VeganDiet is a RestrictedDiet value
+fo:VegetarianRecipe	VegetarianRecipe	skos:relatedMatch	schema:VegetarianDiet	VegetarianDiet	semapv:ManualMappingCuration	1.0	
+fo:GlutenFreeRecipe	GlutenFreeRecipe	skos:relatedMatch	schema:GlutenFreeDiet	GlutenFreeDiet	semapv:ManualMappingCuration	1.0	
+fo:containsIngredient	containsIngredient	skos:closeMatch	schema:recipeIngredient	recipeIngredient	semapv:ManualMappingCuration	1.0	schema value is free text
+fo:hasStep	hasStep	skos:closeMatch	schema:recipeInstructions	recipeInstructions	semapv:ManualMappingCuration	1.0	
+fo:belongsToCuisine	belongsToCuisine	skos:closeMatch	schema:recipeCuisine	recipeCuisine	semapv:ManualMappingCuration	1.0	
+fo:hasDietaryAttribute	hasDietaryAttribute	skos:closeMatch	schema:suitableForDiet	suitableForDiet	semapv:ManualMappingCuration	1.0	
+fo:hasDuration	hasDuration	skos:relatedMatch	schema:performTime	performTime	semapv:ManualMappingCuration	1.0	per step; schema:cookTime is per recipe
+fo:nextStep	nextStep	skos:closeMatch	schema:nextItem	nextItem	semapv:ManualMappingCuration	1.0	schema:nextItem on ListItem
+fo:ing_salt	salt	skos:closeMatch	usda:173468	Salt, table	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sugar	sugar	skos:closeMatch	usda:169655	Sugars, granulated	semapv:LexicalMatching	0.8	method=alias
+fo:ing_butter	butter	skos:closeMatch	usda:173410	Butter, salted	semapv:LexicalMatching	1.0	method=exact
+fo:ing_egg	egg	skos:closeMatch	usda:171287	Egg, whole, raw, fresh	semapv:LexicalMatching	0.8	method=alias
+fo:ing_flour	flour	skos:closeMatch	usda:168893	Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	0.8	method=alias
+fo:ing_water	water	skos:closeMatch	usda:174158	Water, bottled, generic	semapv:LexicalMatching	1.0	method=exact
+fo:ing_milk	milk	skos:closeMatch	usda:172225	Milk, buttermilk, fluid, whole	semapv:LexicalMatching	0.8	method=alias
+fo:ing_onion	onion	skos:closeMatch	usda:170000	Onions, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pepper	pepper	skos:closeMatch	usda:170931	Spices, pepper, black	semapv:LexicalMatching	0.8	method=alias
+fo:ing_garlic	garlic	skos:closeMatch	usda:169230	Garlic, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_vanilla	vanilla	skos:closeMatch	usda:173471	Vanilla extract	semapv:LexicalMatching	0.8	method=alias
+fo:ing_cinnamon	cinnamon	skos:closeMatch	usda:171320	Spices, cinnamon, ground	semapv:LexicalMatching	0.8	method=alias
+fo:ing_brown_sugar	brown sugar	skos:closeMatch	usda:168833	Sugars, brown	semapv:LexicalMatching	0.8	method=alias
+fo:ing_baking_powder	baking powder	skos:closeMatch	usda:172805	Leavening agents, baking powder, low-sodium	semapv:LexicalMatching	0.8	method=alias
+fo:ing_black_pepper	black pepper	skos:closeMatch	usda:170931	Spices, pepper, black	semapv:LexicalMatching	0.8	method=alias
+fo:ing_lemon_juice	lemon juice	skos:closeMatch	usda:167747	Lemon juice, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_all_purpose_flour	all-purpose flour	skos:closeMatch	usda:169761	Wheat flour, white, all-purpose, unenriched	semapv:LexicalMatching	0.8	method=alias
+fo:ing_baking_soda	baking soda	skos:closeMatch	usda:175040	Leavening agents, baking soda	semapv:LexicalMatching	0.8	method=alias
+fo:ing_sour_cream	sour cream	skos:closeMatch	usda:171257	Cream, sour, cultured	semapv:LexicalMatching	0.8	method=alias
+fo:ing_cream_cheese	cream cheese	skos:closeMatch	usda:173418	Cheese, cream	semapv:LexicalMatching	0.8	method=alias
+fo:ing_parsley	parsley	skos:closeMatch	usda:170416	Parsley, fresh	semapv:LexicalMatching	1.0	method=exact
+fo:ing_celery	celery	skos:closeMatch	usda:169988	Celery, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_margarine	margarine	skos:closeMatch	usda:171018	Margarine, regular, hard, soybean (hydrogenated)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_vegetable_oil	vegetable oil	skos:closeMatch	usda:172370	Oil, vegetable, soybean, refined	semapv:LexicalMatching	0.8	method=alias
+fo:ing_vanilla_extract	vanilla extract	skos:closeMatch	usda:173471	Vanilla extract	semapv:LexicalMatching	1.0	method=exact
+fo:ing_parmesan_cheese	parmesan cheese	skos:closeMatch	usda:170848	Cheese, parmesan, hard	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_oil	oil	skos:closeMatch	usda:173576	Oil, oat	semapv:LexicalMatching	0.8	method=alias
+fo:ing_tomato	tomato	skos:closeMatch	usda:170456	Tomatoes, green, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_mayonnaise	mayonnaise	skos:closeMatch	usda:167695	Mayonnaise, made with tofu	semapv:LexicalMatching	1.0	method=exact
+fo:ing_nutmeg	nutmeg	skos:closeMatch	usda:171326	Spices, nutmeg, ground	semapv:LexicalMatching	0.8	method=alias
+fo:ing_unsalted_butter	unsalted butter	skos:closeMatch	usda:173430	Butter, without salt	semapv:LexicalMatching	1.0	method=exact
+fo:ing_large_egg	large egg	skos:closeMatch	usda:171287	Egg, whole, raw, fresh	semapv:LexicalMatching	1.0	method=exact
+fo:ing_nut	nut	skos:closeMatch	usda:170182	Nuts, pecans	semapv:LexicalMatching	1.0	method=exact
+fo:ing_garlic_powder	garlic powder	skos:closeMatch	usda:171325	Spices, garlic powder	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_beef	beef	skos:closeMatch	usda:170204	Beef, cured, pastrami	semapv:LexicalMatching	1.0	method=exact
+fo:ing_worcestershire_sauce	worcestershire sauce	skos:closeMatch	usda:171610	Sauce, worcestershire	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_honey	honey	skos:closeMatch	usda:169640	Honey	semapv:LexicalMatching	1.0	method=exact
+fo:ing_kosher_salt	kosher salt	skos:closeMatch	usda:173468	Salt, table	semapv:LexicalMatching	0.8	method=alias
+fo:ing_soy_sauce	soy sauce	skos:closeMatch	usda:172474	Soy sauce, reduced sodium, made from hydrolyzed vegetable protein	semapv:LexicalMatching	1.0	method=exact
+fo:ing_medium_onion	medium onion	skos:closeMatch	usda:170000	Onions, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cornstarch	cornstarch	skos:closeMatch	usda:169698	Cornstarch	semapv:LexicalMatching	0.8	method=alias
+fo:ing_powdered_sugar	powdered sugar	skos:closeMatch	usda:169656	Sugars, powdered	semapv:LexicalMatching	0.8	method=alias
+fo:ing_carrot	carrot	skos:closeMatch	usda:170393	Carrots, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_vinegar	vinegar	skos:closeMatch	usda:173469	Vinegar, cider	semapv:LexicalMatching	1.0	method=exact
+fo:ing_thyme	thyme	skos:closeMatch	usda:173470	Thyme, fresh	semapv:LexicalMatching	1.0	method=exact
+fo:ing_green_onion	green onion	skos:closeMatch	usda:170006	Onions, young green, tops only	semapv:LexicalMatching	0.8	method=alias
+fo:ing_mushroom	mushroom	skos:closeMatch	usda:168423	Mushrooms, morel, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_basil	basil	skos:closeMatch	usda:172232	Basil, fresh	semapv:LexicalMatching	1.0	method=exact
+fo:ing_granulated_sugar	granulated sugar	skos:closeMatch	usda:169655	Sugars, granulated	semapv:LexicalMatching	1.01	method=overlap
+fo:ing_cilantro	cilantro	skos:closeMatch	usda:169997	Coriander (cilantro) leaves, raw	semapv:LexicalMatching	0.8	method=alias
+fo:ing_shortening	shortening	skos:closeMatch	usda:172334	Shortening, confectionery, fractionated palm	semapv:LexicalMatching	1.0	method=exact
+fo:ing_bacon	bacon	skos:closeMatch	usda:171639	Bacon, turkey, microwaved	semapv:LexicalMatching	1.0	method=exact
+fo:ing_heavy_cream	heavy cream	skos:closeMatch	usda:170859	Cream, fluid, heavy whipping	semapv:LexicalMatching	0.8	method=alias
+fo:ing_chili_powder	chili powder	skos:closeMatch	usda:171319	Spices, chili powder	semapv:LexicalMatching	0.8	method=alias
+fo:ing_small_onion	small onion	skos:closeMatch	usda:170000	Onions, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_raisin	raisin	skos:closeMatch	usda:168166	Raisins, seeded	semapv:LexicalMatching	1.0	method=exact
+fo:ing_large_onion	large onion	skos:closeMatch	usda:170000	Onions, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_chicken	chicken	skos:closeMatch	usda:171116	Chicken, ground, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_orange_juice	orange juice	skos:closeMatch	usda:169098	Orange juice, raw (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pineapple	pineapple	skos:closeMatch	usda:169124	Pineapple, raw, all varieties	semapv:LexicalMatching	1.0	method=exact
+fo:ing_lime_juice	lime juice	skos:closeMatch	usda:168156	Lime juice, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cream_of_mushroom_soup	cream of mushroom soup	skos:closeMatch	usda:172901	CAMPBELL'S, Cream of Mushroom Soup, condensed	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_cheese	cheese	skos:closeMatch	usda:173413	Cheese, caraway	semapv:LexicalMatching	1.0	method=exact
+fo:ing_potato	potato	skos:closeMatch	usda:170032	Potatoes, raw, skin	semapv:LexicalMatching	1.0	method=exact
+fo:ing_tomato_sauce	tomato sauce	skos:closeMatch	usda:169074	Tomato sauce, canned, no salt added	semapv:LexicalMatching	1.0	method=exact
+fo:ing_rice	rice	skos:closeMatch	usda:169703	Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_lemon	lemon	skos:closeMatch	usda:167746	Lemons, raw, without peel	semapv:LexicalMatching	1.0	method=exact
+fo:ing_coconut	coconut	skos:closeMatch	usda:170169	Nuts, coconut meat, raw	semapv:LexicalMatching	0.8	method=alias
+fo:ing_canola_oil	canola oil	skos:closeMatch	usda:172336	Oil, canola	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_strawberry	strawberry	skos:closeMatch	usda:167762	Strawberries, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_broccoli	broccoli	skos:closeMatch	usda:170379	Broccoli, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_peanut_butter	peanut butter	skos:closeMatch	usda:174294	Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cocoa	cocoa	skos:closeMatch	usda:169593	Cocoa, dry powder, unsweetened	semapv:LexicalMatching	1.0	method=exact
+fo:ing_spinach	spinach	skos:closeMatch	usda:168462	Spinach, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_dry_mustard	dry mustard	skos:closeMatch	usda:172234	Mustard, prepared, yellow	semapv:LexicalMatching	1.0	method=exact
+fo:ing_garlic_salt	garlic salt	skos:closeMatch	usda:173468	Salt, table	semapv:LexicalMatching	0.8	method=alias
+fo:ing_light_brown_sugar	light brown sugar	skos:closeMatch	usda:168833	Sugars, brown	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_chocolate_chip	chocolate chip	skos:closeMatch	usda:170272	Chocolate, dark, 60-69% cacao solids	semapv:LexicalMatching	0.8	method=alias
+fo:ing_rosemary	rosemary	skos:closeMatch	usda:173473	Rosemary, fresh	semapv:LexicalMatching	1.0	method=exact
+fo:ing_bay_leaf	bay leaf	skos:closeMatch	usda:170917	Spices, bay leaf	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_whipping_cream	whipping cream	skos:closeMatch	usda:170858	Cream, fluid, light whipping	semapv:LexicalMatching	0.8	method=alias
+fo:ing_chive	chive	skos:closeMatch	usda:169994	Chives, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_scallion	scallion	skos:closeMatch	usda:170005	Onions, spring or scallions (includes tops and bulb), raw	semapv:LexicalMatching	0.8	method=alias
+fo:ing_chicken_breast	chicken breast	skos:closeMatch	usda:172962	Chicken breast, fat-free, mesquite flavor, sliced	semapv:LexicalMatching	1.0	method=exact
+fo:ing_red_wine_vinegar	red wine vinegar	skos:closeMatch	usda:172240	Vinegar, red wine	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_sea_salt	sea salt	skos:closeMatch	usda:173468	Salt, table	semapv:LexicalMatching	0.8	method=alias
+fo:ing_balsamic_vinegar	balsamic vinegar	skos:closeMatch	usda:172241	Vinegar, balsamic	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_apple	apple	skos:closeMatch	usda:171689	Apples, raw, without skin	semapv:LexicalMatching	1.0	method=exact
+fo:ing_corn	corn	skos:closeMatch	usda:168538	Corn, sweet, white, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_onion_powder	onion powder	skos:closeMatch	usda:171327	Spices, onion powder	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_banana	banana	skos:closeMatch	usda:173944	Bananas, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_mustard	mustard	skos:closeMatch	usda:172234	Mustard, prepared, yellow	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cranberry	cranberry	skos:closeMatch	usda:171722	Cranberries, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cider_vinegar	cider vinegar	skos:closeMatch	usda:173469	Vinegar, cider	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_pea	pea	skos:closeMatch	usda:170419	Peas, green, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_curry_powder	curry powder	skos:closeMatch	usda:170924	Spices, curry powder	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_wheat_flour	wheat flour	skos:closeMatch	usda:168893	Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sharp_cheddar_cheese	sharp cheddar cheese	skos:closeMatch	usda:170899	Cheese, cheddar, sharp, sliced	semapv:LexicalMatching	0.73	method=overlap
+fo:ing_white_pepper	white pepper	skos:closeMatch	usda:170933	Spices, pepper, white	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_ham	ham	skos:closeMatch	usda:173865	Ham, minced	semapv:LexicalMatching	1.0	method=exact
+fo:ing_shrimp	shrimp	skos:closeMatch	usda:175179	Crustaceans, shrimp, raw	semapv:LexicalMatching	0.8	method=alias
+fo:ing_shallot	shallot	skos:closeMatch	usda:170499	Shallots, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_white_wine	white wine	skos:closeMatch	usda:174837	Alcoholic beverage, wine, table, white	semapv:LexicalMatching	0.8	method=alias
+fo:ing_blueberry	blueberry	skos:closeMatch	usda:171711	Blueberries, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_molass	molass	skos:closeMatch	usda:168820	Molasses	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cream_of_tartar	cream of tartar	skos:closeMatch	usda:175041	Leavening agents, cream of tartar	semapv:LexicalMatching	0.8	method=alias
+fo:ing_cabbage	cabbage	skos:closeMatch	usda:169975	Cabbage, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_swiss_cheese	swiss cheese	skos:closeMatch	usda:171251	Cheese, swiss	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_cooking_oil	cooking oil	skos:closeMatch	usda:171430	Oil, PAM cooking spray, original	semapv:LexicalMatching	0.8	method=alias
+fo:ing_lettuce	lettuce	skos:closeMatch	usda:168431	Lettuce, red leaf, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_maple_syrup	maple syrup	skos:closeMatch	usda:169661	Syrups, maple	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_medium_potato	medium potato	skos:closeMatch	usda:170032	Potatoes, raw, skin	semapv:LexicalMatching	1.0	method=exact
+fo:ing_catsup	catsup	skos:closeMatch	usda:168556	Catsup	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pumpkin	pumpkin	skos:closeMatch	usda:168448	Pumpkin, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sweetened_condensed_milk	sweetened condensed milk	skos:closeMatch	usda:171275	Milk, canned, condensed, sweetened	semapv:LexicalMatching	0.67	method=overlap
+fo:ing_lean_beef	lean beef	skos:closeMatch	usda:170204	Beef, cured, pastrami	semapv:LexicalMatching	1.0	method=exact
+fo:ing_celery_seed	celery seed	skos:closeMatch	usda:170920	Spices, celery seed	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_bread	bread	skos:closeMatch	usda:168013	Bread, multi-grain (includes whole-grain)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_date	date	skos:closeMatch	usda:168191	Dates, medjool	semapv:LexicalMatching	1.0	method=exact
+fo:ing_monterey_jack_cheese	monterey jack cheese	skos:closeMatch	usda:170844	Cheese, monterey	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_lime	lime	skos:closeMatch	usda:168155	Limes, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_light_corn_syrup	light corn syrup	skos:closeMatch	usda:168836	Syrups, corn, dark	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_pineapple_juice	pineapple juice	skos:closeMatch	usda:169948	Pineapple juice, frozen concentrate, unsweetened, undiluted	semapv:LexicalMatching	1.0	method=exact
+fo:ing_dark_brown_sugar	dark brown sugar	skos:closeMatch	usda:168833	Sugars, brown	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_cream	cream	skos:closeMatch	usda:171257	Cream, sour, cultured	semapv:LexicalMatching	1.0	method=exact
+fo:ing_prepared_mustard	prepared mustard	skos:closeMatch	usda:172234	Mustard, prepared, yellow	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_feta_cheese	feta cheese	skos:closeMatch	usda:173420	Cheese, feta	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_cucumber	cucumber	skos:closeMatch	usda:169225	Cucumber, peeled, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_turkey	turkey	skos:closeMatch	usda:171505	Turkey, Ground, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_caper	caper	skos:closeMatch	usda:172238	Capers, canned	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sausage	sausage	skos:closeMatch	usda:169781	Sausage, egg and cheese breakfast biscuit	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pure_vanilla_extract	pure vanilla extract	skos:closeMatch	usda:173471	Vanilla extract	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cornmeal	cornmeal	skos:closeMatch	usda:167628	Cornmeal, blue (Navajo)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_apple_cider_vinegar	apple cider vinegar	skos:closeMatch	usda:173469	Vinegar, cider	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_boneless_skinless_chicken_breast	boneless skinless chicken breast	skos:closeMatch	usda:172962	Chicken breast, fat-free, mesquite flavor, sliced	semapv:LexicalMatching	1.0	method=exact
+fo:ing_avocado	avocado	skos:closeMatch	usda:171707	Avocados, raw, Florida	semapv:LexicalMatching	1.0	method=exact
+fo:ing_dill_weed	dill weed	skos:closeMatch	usda:172233	Dill weed, fresh	semapv:LexicalMatching	1.0	method=exact
+fo:ing_peanut	peanut	skos:closeMatch	usda:174263	Peanuts, spanish, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_raspberry	raspberry	skos:closeMatch	usda:167755	Raspberries, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pork	pork	skos:closeMatch	usda:169157	Pork, pickled pork hocks	semapv:LexicalMatching	1.0	method=exact
+fo:ing_spaghetti	spaghetti	skos:closeMatch	usda:168911	Spaghetti, spinach, dry	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sweet_potato	sweet potato	skos:closeMatch	usda:170032	Potatoes, raw, skin	semapv:LexicalMatching	1.0	method=exact
+fo:ing_peach	peach	skos:closeMatch	usda:169928	Peaches, yellow, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_medium_tomato	medium tomato	skos:closeMatch	usda:170456	Tomatoes, green, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_plain_yogurt	plain yogurt	skos:closeMatch	usda:171284	Yogurt, plain, whole milk	semapv:LexicalMatching	1.0	method=exact
+fo:ing_red_wine	red wine	skos:closeMatch	usda:169071	Alcoholic beverage, wine, light	semapv:LexicalMatching	0.8	method=alias
+fo:ing_asparagus	asparagus	skos:closeMatch	usda:168389	Asparagus, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_medium_carrot	medium carrot	skos:closeMatch	usda:170393	Carrots, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_jalapeno_pepper	jalapeno pepper	skos:closeMatch	usda:168576	Peppers, jalapeno, raw	semapv:LexicalMatching	0.672	method=overlap
+fo:ing_vanilla_ice_cream	vanilla ice cream	skos:closeMatch	usda:167575	Ice creams, vanilla	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_cherry_pie_filling	cherry pie filling	skos:closeMatch	usda:168824	Pie fillings, canned, cherry	semapv:LexicalMatching	0.675	method=overlap
+fo:ing_cauliflower	cauliflower	skos:closeMatch	usda:169986	Cauliflower, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_orange	orange	skos:closeMatch	usda:169918	Oranges, raw, Florida	semapv:LexicalMatching	1.0	method=exact
+fo:ing_applesauce	applesauce	skos:closeMatch	usda:167773	Applesauce, canned, sweetened, with salt	semapv:LexicalMatching	1.0	method=exact
+fo:ing_yellow_onion	yellow onion	skos:closeMatch	usda:170000	Onions, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_unsweetened_cocoa_powder	unsweetened cocoa powder	skos:closeMatch	usda:169593	Cocoa, dry powder, unsweetened	semapv:LexicalMatching	0.735	method=overlap
+fo:ing_whipped_topping	whipped topping	skos:closeMatch	usda:167687	Whipped topping, frozen, low fat	semapv:LexicalMatching	1.0	method=exact
+fo:ing_lemon_peel	lemon peel	skos:closeMatch	usda:167749	Lemon peel, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_tomato_juice	tomato juice	skos:closeMatch	usda:170458	Tomato juice, canned, with salt added	semapv:LexicalMatching	1.0	method=exact
+fo:ing_graham_cracker	graham cracker	skos:closeMatch	usda:175083	Nabisco, Nabisco Grahams Crackers	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_large_tomato	large tomato	skos:closeMatch	usda:170456	Tomatoes, green, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_barbecue_sauce	barbecue sauce	skos:closeMatch	usda:174523	Sauce, barbecue	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_coarse_salt	coarse salt	skos:closeMatch	usda:173468	Salt, table	semapv:LexicalMatching	0.8	method=alias
+fo:ing_maraschino_cherry	maraschino cherry	skos:closeMatch	usda:167766	Maraschino cherries, canned, drained	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cherry	cherry	skos:closeMatch	usda:171719	Cherries, sweet, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_oat	oat	skos:closeMatch	usda:169705	Oats (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_tuna	tuna	skos:closeMatch	usda:173706	Fish, tuna, fresh, bluefin, raw	semapv:LexicalMatching	0.8	method=alias
+fo:ing_blue_cheese	blue cheese	skos:closeMatch	usda:172175	Cheese, blue	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_large_potato	large potato	skos:closeMatch	usda:170032	Potatoes, raw, skin	semapv:LexicalMatching	1.0	method=exact
+fo:ing_apple_juice	apple juice	skos:closeMatch	usda:167771	Apple juice, canned or bottled, unsweetened, with added ascorbic acid	semapv:LexicalMatching	1.0	method=exact
+fo:ing_dry_red_wine	dry red wine	skos:closeMatch	usda:172240	Vinegar, red wine	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_macaroni	macaroni	skos:closeMatch	usda:168903	Macaroni, vegetable, enriched, dry	semapv:LexicalMatching	1.0	method=exact
+fo:ing_salmon	salmon	skos:closeMatch	usda:169813	Salmon, red (sockeye), filets with skin, smoked (Alaska Native)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_corn_syrup	corn syrup	skos:closeMatch	usda:168836	Syrups, corn, dark	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_horseradish	horseradish	skos:closeMatch	usda:173472	Horseradish, prepared	semapv:LexicalMatching	1.0	method=exact
+fo:ing_ripe_olive	ripe olive	skos:closeMatch	usda:169094	Olives, ripe, canned (small-extra large)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_large_can_pineapple	large can pineapple	skos:closeMatch	usda:169124	Pineapple, raw, all varieties	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pumpkin_pie_spice	pumpkin pie spice	skos:closeMatch	usda:171332	Spices, pumpkin pie spice	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_tortilla_chip	tortilla chip	skos:closeMatch	usda:173143	Tortilla chips, yellow, plain, salted	semapv:LexicalMatching	1.0	method=exact
+fo:ing_white_bread	white bread	skos:closeMatch	usda:167532	Bread, white wheat	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_large_carrot	large carrot	skos:closeMatch	usda:170393	Carrots, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pimento	pimento	skos:closeMatch	usda:168559	Pimento, canned	semapv:LexicalMatching	1.0	method=exact
+fo:ing_philadelphia_cream_cheese	philadelphia cream cheese	skos:closeMatch	usda:173418	Cheese, cream	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_small_can_pineapple	small can pineapple	skos:closeMatch	usda:169124	Pineapple, raw, all varieties	semapv:LexicalMatching	1.0	method=exact
+fo:ing_cumin_seed	cumin seed	skos:closeMatch	usda:170923	Spices, cumin seed	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_apricot	apricot	skos:closeMatch	usda:171697	Apricots, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_ritz_cracker	ritz cracker	skos:closeMatch	usda:173258	Nabisco, Nabisco Ritz Crackers	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_pasta	pasta	skos:closeMatch	usda:169738	Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_poultry_seasoning	poultry seasoning	skos:closeMatch	usda:171331	Spices, poultry seasoning	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_coconut_oil	coconut oil	skos:closeMatch	usda:171412	Oil, coconut	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_rhubarb	rhubarb	skos:closeMatch	usda:167758	Rhubarb, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_onion_soup_mix	onion soup mix	skos:closeMatch	usda:171165	Soup, onion, dry, mix	semapv:LexicalMatching	0.73	method=overlap
+fo:ing_orange_peel	orange peel	skos:closeMatch	usda:169103	Orange peel, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_ripe_banana	ripe banana	skos:closeMatch	usda:173944	Bananas, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_pepperoni	pepperoni	skos:closeMatch	usda:174575	Pepperoni, beef and pork, sliced	semapv:LexicalMatching	1.0	method=exact
+fo:ing_boneless_chicken_breast	boneless chicken breast	skos:closeMatch	usda:172962	Chicken breast, fat-free, mesquite flavor, sliced	semapv:LexicalMatching	1.0	method=exact
+fo:ing_brown_rice	brown rice	skos:closeMatch	usda:168898	Rice flour, brown	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_yellow_cornmeal	yellow cornmeal	skos:closeMatch	usda:167628	Cornmeal, blue (Navajo)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_refried_bean	refried bean	skos:closeMatch	usda:172465	Refried beans, canned, fat-free	semapv:LexicalMatching	1.0	method=exact
+fo:ing_light_cream	light cream	skos:closeMatch	usda:171257	Cream, sour, cultured	semapv:LexicalMatching	1.0	method=exact
+fo:ing_golden_raisin	golden raisin	skos:closeMatch	usda:168164	Raisins, golden, seedless	semapv:LexicalMatching	0.652	method=overlap
+fo:ing_leek	leek	skos:closeMatch	usda:169246	Leeks, (bulb and lower leaf-portion), raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sauerkraut	sauerkraut	skos:closeMatch	usda:169279	Sauerkraut, canned, solids and liquids	semapv:LexicalMatching	1.0	method=exact
+fo:ing_prepared_horseradish	prepared horseradish	skos:closeMatch	usda:173472	Horseradish, prepared	semapv:LexicalMatching	0.99	method=overlap
+fo:ing_hazelnut	hazelnut	skos:closeMatch	usda:169827	Hazelnuts, beaked (Northern Plains Indians)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_semisweet_chocolate_chip	semisweet chocolate chip	skos:closeMatch	usda:170272	Chocolate, dark, 60-69% cacao solids	semapv:LexicalMatching	0.8	method=alias
+fo:ing_squeezed_lemon_juice	squeezed lemon juice	skos:closeMatch	usda:167747	Lemon juice, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_poppy_seed	poppy seed	skos:closeMatch	usda:171330	Spices, poppy seed	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_butternut_squash	butternut squash	skos:closeMatch	usda:169295	Squash, winter, butternut, raw	semapv:LexicalMatching	0.8	method=alias
+fo:ing_sweet_onion	sweet onion	skos:closeMatch	usda:170000	Onions, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_noodle	noodle	skos:closeMatch	usda:168905	Noodles, chinese, chow mein	semapv:LexicalMatching	1.0	method=exact
+fo:ing_green_pea	green pea	skos:closeMatch	usda:170419	Peas, green, raw	semapv:LexicalMatching	0.672	method=overlap
+fo:ing_wheat_germ	wheat germ	skos:closeMatch	usda:168892	Wheat germ, crude	semapv:LexicalMatching	1.0	method=exact
+fo:ing_radish	radish	skos:closeMatch	usda:169276	Radishes, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_quinoa	quinoa	skos:closeMatch	usda:168917	Quinoa, cooked	semapv:LexicalMatching	1.0	method=exact
+fo:ing_topping	topping	skos:closeMatch	usda:168758	Toppings, strawberry	semapv:LexicalMatching	1.0	method=exact
+fo:ing_arugula	arugula	skos:closeMatch	usda:169387	Arugula, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_sunflower_seed	sunflower seed	skos:closeMatch	usda:170155	Seeds, sunflower seed butter, without salt	semapv:LexicalMatching	0.8	method=alias
+fo:ing_baby_carrot	baby carrot	skos:closeMatch	usda:168568	Carrots, baby, raw	semapv:LexicalMatching	0.672	method=overlap
+fo:ing_mango	mango	skos:closeMatch	usda:169910	Mangos, raw	semapv:LexicalMatching	1.0	method=exact
+fo:ing_semisweet_chocolate	semisweet chocolate	skos:closeMatch	usda:167976	Candies, semisweet chocolate	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_crescent_roll	crescent roll	skos:closeMatch	usda:172795	Rolls, french	semapv:LexicalMatching	0.8	method=alias
+fo:ing_yellow_squash	yellow squash	skos:closeMatch	usda:168040	Squash, Indian, raw (Navajo)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_yogurt	yogurt	skos:closeMatch	usda:171284	Yogurt, plain, whole milk	semapv:LexicalMatching	1.0	method=exact
+fo:ing_olive	olive	skos:closeMatch	usda:169094	Olives, ripe, canned (small-extra large)	semapv:LexicalMatching	1.0	method=exact
+fo:ing_fennel_seed	fennel seed	skos:closeMatch	usda:171323	Spices, fennel seed	semapv:LexicalMatching	0.657	method=overlap
+fo:ing_sugar	sugar	skos:exactMatch	FOODON:03420108	sugar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_butter	butter	skos:exactMatch	FOODON:03310351	butter	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_flour	flour	skos:exactMatch	FOODON:00004510	flour	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_onion	onion	skos:exactMatch	FOODON:03316347	onion	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_olive_oil	olive oil	skos:exactMatch	FOODON:03301826	olive oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pepper	pepper	skos:exactMatch	FOODON:00003520	pepper	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cinnamon	cinnamon	skos:exactMatch	FOODON:03301175	cinnamon	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_brown_sugar	brown sugar	skos:exactMatch	FOODON:03420156	brown sugar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_baking_powder	baking powder	skos:exactMatch	FOODON:03301940	baking powder	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lemon_juice	lemon juice	skos:exactMatch	FOODON:03305428	lemon juice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_baking_soda	baking soda	skos:exactMatch	FOODON:00002385	baking soda	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sour_cream	sour cream	skos:exactMatch	FOODON:03302515	sour cream	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cream_cheese	cream cheese	skos:exactMatch	FOODON:03301889	cream cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_garlic_clove	garlic clove	skos:exactMatch	FOODON:00003583	garlic clove	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_margarine	margarine	skos:exactMatch	FOODON:03301672	margarine	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vegetable_oil	vegetable oil	skos:exactMatch	FOODON:03305263	vegetable oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tomato	tomato	skos:exactMatch	FOODON:03301453	tomato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_mayonnaise	mayonnaise	skos:exactMatch	FOODON:03301440	mayonnaise	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pecan	pecan	skos:exactMatch	FOODON:00003699	pecan	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cheddar_cheese	cheddar cheese	skos:exactMatch	FOODON:03302458	cheddar cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_nut	nut	skos:exactMatch	FOODON:03303171	nut	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_garlic_powder	garlic powder	skos:exactMatch	FOODON:03301844	garlic powder	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_worcestershire_sauce	worcestershire sauce	skos:exactMatch	FOODON:03305003	worcestershire sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vinegar	vinegar	skos:exactMatch	FOODON:03301705	vinegar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_shortening	shortening	skos:exactMatch	FOODON:03301314	shortening	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chicken_broth	chicken broth	skos:exactMatch	FOODON:03303004	chicken broth	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_heavy_cream	heavy cream	skos:exactMatch	FOODON:03310795	heavy cream	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_walnut	walnut	skos:exactMatch	FOODON:03301364	walnut	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chili_powder	chili powder	skos:exactMatch	FOODON:03302030	chili powder	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_raisin	raisin	skos:exactMatch	FOODON:03301283	raisin	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_white_sugar	white sugar	skos:exactMatch	FOODON:03420157	white sugar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chicken	chicken	skos:exactMatch	FOODON:03411457	chicken	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_orange_juice	orange juice	skos:exactMatch	FOODON:03301103	orange juice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cayenne_pepper	cayenne pepper	skos:exactMatch	FOODON:00003798	cayenne pepper	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pineapple	pineapple	skos:exactMatch	FOODON:00003459	pineapple	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lime_juice	lime juice	skos:exactMatch	FOODON:03306160	lime juice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_boiling_water	boiling water	skos:exactMatch	FOODON:00004090	boiling water	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cream_of_mushroom_soup	cream of mushroom soup	skos:exactMatch	FOODON:03305128	cream of mushroom soup	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cheese	cheese	skos:exactMatch	FOODON:03000287	cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_potato	potato	skos:exactMatch	FOODON:03315354	potato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tomato_sauce	tomato sauce	skos:exactMatch	FOODON:03301217	tomato sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_rice	rice	skos:exactMatch	FOODON:00004327	rice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cream_of_chicken_soup	cream of chicken soup	skos:exactMatch	FOODON:03305127	cream of chicken soup	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_mozzarella_cheese	mozzarella cheese	skos:exactMatch	FOODON:03303578	mozzarella cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lemon	lemon	skos:exactMatch	FOODON:03315104	lemon	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_coconut	coconut	skos:exactMatch	FOODON:00003449	coconut	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_canola_oil	canola oil	skos:exactMatch	FOODON:03302578	canola oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_strawberry	strawberry	skos:exactMatch	FOODON:00003443	strawberry	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tomato_paste	tomato paste	skos:exactMatch	FOODON:03301455	tomato paste	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_almond	almond	skos:exactMatch	FOODON:00003523	almond	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_peanut_butter	peanut butter	skos:exactMatch	FOODON:03306867	peanut butter	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cocoa	cocoa	skos:exactMatch	FOODON:03301072	cocoa	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_red_onion	red onion	skos:exactMatch	FOODON:00003516	red onion	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_garlic_salt	garlic salt	skos:exactMatch	FOODON:03307739	garlic salt	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chocolate_chip	chocolate chip	skos:exactMatch	FOODON:03304096	chocolate chip	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_bay_leaf	bay leaf	skos:exactMatch	FOODON:00003802	bay leaf	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_allspice	allspice	skos:exactMatch	FOODON:00002667	allspice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_scallion	scallion	skos:exactMatch	FOODON:00003697	scallion	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chicken_breast	chicken breast	skos:exactMatch	FOODON:00002703	chicken breast	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_evaporated_milk	evaporated milk	skos:exactMatch	FOODON:03301505	evaporated milk	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_balsamic_vinegar	balsamic vinegar	skos:exactMatch	FOODON:00005503	balsamic vinegar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_apple	apple	skos:exactMatch	FOODON:00002473	apple	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sesame_oil	sesame oil	skos:exactMatch	FOODON:03304152	sesame oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_onion_powder	onion powder	skos:exactMatch	FOODON:03301845	onion powder	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_banana	banana	skos:exactMatch	FOODON:00004183	banana	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cranberry	cranberry	skos:exactMatch	FOODON:00003657	cranberry	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cider_vinegar	cider vinegar	skos:exactMatch	FOODON:03307916	cider vinegar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pea	pea	skos:exactMatch	FOODON:03301300	pea	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_curry_powder	curry powder	skos:exactMatch	FOODON:03301842	curry powder	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_coriander	coriander	skos:exactMatch	FOODON:03310370	coriander	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lemon_zest	lemon zest	skos:exactMatch	FOODON:00003284	lemon zest	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_ham	ham	skos:exactMatch	FOODON:00005591	ham	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_shrimp	shrimp	skos:exactMatch	FOODON:03411237	shrimp	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_shallot	shallot	skos:exactMatch	FOODON:00003748	shallot	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_white_wine	white wine	skos:exactMatch	FOODON:03310273	white wine	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_blueberry	blueberry	skos:exactMatch	FOODON:00003541	blueberry	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_bell_pepper	bell pepper	skos:exactMatch	FOODON:00003546	bell pepper	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_swiss_cheese	swiss cheese	skos:exactMatch	FOODON:03303659	swiss cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sesame_seed	sesame seed	skos:exactMatch	FOODON:03310306	sesame seed	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cooking_oil	cooking oil	skos:exactMatch	FOODON:03302653	cooking oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_maple_syrup	maple syrup	skos:exactMatch	FOODON:03301848	maple syrup	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_yellow_cake_mix	yellow cake mix	skos:exactMatch	FOODON:03302835	yellow cake mix	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_black_olive	black olive	skos:exactMatch	FOODON:00003025	black olive	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pumpkin	pumpkin	skos:exactMatch	FOODON:00003486	pumpkin	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sweetened_condensed_milk	sweetened condensed milk	skos:exactMatch	FOODON:03304384	sweetened condensed milk	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_salad_oil	salad oil	skos:exactMatch	FOODON:03306562	salad oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_bread	bread	skos:exactMatch	FOODON:03000288	bread	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lime	lime	skos:exactMatch	FOODON:00003661	lime	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cake_flour	cake flour	skos:exactMatch	FOODON:03311511	cake flour	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_hot_sauce	hot sauce	skos:exactMatch	FOODON:03304006	hot sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_feta_cheese	feta cheese	skos:exactMatch	FOODON:03307280	feta cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cucumber	cucumber	skos:exactMatch	FOODON:00003415	cucumber	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_yeast	yeast	skos:exactMatch	FOODON:03411345	yeast	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_salsa	salsa	skos:exactMatch	FOODON:03310086	salsa	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_kidney_bean	kidney bean	skos:exactMatch	FOODON:00002761	kidney bean	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_turkey	turkey	skos:exactMatch	FOODON:02020418	turkey	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_caper	caper	skos:exactMatch	FOODON:00003493	caper	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cornmeal	cornmeal	skos:exactMatch	FOODON:03310257	cornmeal	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cottage_cheese	cottage cheese	skos:exactMatch	FOODON:03301605	cottage cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_beef_broth	beef broth	skos:exactMatch	FOODON:03302091	beef broth	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tomato_soup	tomato soup	skos:exactMatch	FOODON:03304909	tomato soup	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_parsley_flake	parsley flake	skos:exactMatch	FOODON:03309943	parsley flake	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_avocado	avocado	skos:exactMatch	FOODON:00003600	avocado	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_peanut	peanut	skos:exactMatch	FOODON:00003206	peanut	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_raspberry	raspberry	skos:exactMatch	FOODON:00003433	raspberry	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cream_of_celery_soup	cream of celery soup	skos:exactMatch	FOODON:03310560	cream of celery soup	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sweet_potato	sweet potato	skos:exactMatch	FOODON:00003445	sweet potato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_peach	peach	skos:exactMatch	FOODON:03315502	peach	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_ricotta_cheese	ricotta cheese	skos:exactMatch	FOODON:03302908	ricotta cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_mandarin_orange	mandarin orange	skos:exactMatch	FOODON:00003555	mandarin orange	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_whipped_cream	whipped cream	skos:exactMatch	FOODON:03302897	whipped cream	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_red_wine	red wine	skos:exactMatch	FOODON:03310272	red wine	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_coconut_milk	coconut milk	skos:exactMatch	FOODON:03303084	coconut milk	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_jalapeno_pepper	jalapeno pepper	skos:exactMatch	FOODON:00003494	jalapeno pepper	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vanilla_ice_cream	vanilla ice cream	skos:exactMatch	FOODON:03305800	vanilla ice cream	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_applesauce	applesauce	skos:exactMatch	FOODON:03301126	applesauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_yellow_onion	yellow onion	skos:exactMatch	FOODON:00003517	yellow onion	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_whipped_topping	whipped topping	skos:exactMatch	FOODON:03302772	whipped topping	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_peanut_oil	peanut oil	skos:exactMatch	FOODON:03309857	peanut oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_fish_sauce	fish sauce	skos:exactMatch	FOODON:03317197	fish sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lemon_peel	lemon peel	skos:exactMatch	FOODON:03306143	lemon peel	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_celery_salt	celery salt	skos:exactMatch	FOODON:03304738	celery salt	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tomato_juice	tomato juice	skos:exactMatch	FOODON:03301454	tomato juice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_black_peppercorn	black peppercorn	skos:exactMatch	FOODON:03310917	black peppercorn	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_american_cheese	american cheese	skos:exactMatch	FOODON:03000480	american cheese	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_plum_tomato	plum tomato	skos:exactMatch	FOODON:00003756	plum tomato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_maraschino_cherry	maraschino cherry	skos:exactMatch	FOODON:03301256	maraschino cherry	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cherry	cherry	skos:exactMatch	FOODON:00003478	cherry	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_oat	oat	skos:exactMatch	FOODON:00003429	oat	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_brandy	brandy	skos:exactMatch	FOODON:03301632	brandy	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chili_sauce	chili sauce	skos:exactMatch	FOODON:03304583	chili sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tuna	tuna	skos:exactMatch	FOODON:03411269	tuna	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chickpea	chickpea	skos:exactMatch	FOODON:03306811	chickpea	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_baby_spinach	baby spinach	skos:exactMatch	FOODON:00002977	baby spinach	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pork_chop	pork chop	skos:exactMatch	FOODON:00004490	pork chop	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vegetable_stock	vegetable stock	skos:exactMatch	FOODON:03315835	vegetable stock	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_broccoli_floret	broccoli floret	skos:exactMatch	FOODON:00003405	broccoli floret	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pinto_bean	pinto bean	skos:exactMatch	FOODON:03309759	pinto bean	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_apple_juice	apple juice	skos:exactMatch	FOODON:00001059	apple juice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_spaghetti_sauce	spaghetti sauce	skos:exactMatch	FOODON:03303886	spaghetti sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_ginger_ale	ginger ale	skos:exactMatch	FOODON:03307130	ginger ale	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_salmon	salmon	skos:exactMatch	FOODON:00003473	salmon	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_corn_syrup	corn syrup	skos:exactMatch	FOODON:03301061	corn syrup	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_horseradish	horseradish	skos:exactMatch	FOODON:03316284	horseradish	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vodka	vodka	skos:exactMatch	FOODON:03305518	vodka	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pumpkin_pie_spice	pumpkin pie spice	skos:exactMatch	FOODON:00002876	pumpkin pie spice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tortilla_chip	tortilla chip	skos:exactMatch	FOODON:03310710	tortilla chip	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_half_and_half	half and half	skos:exactMatch	FOODON:03301794	half and half	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chuck	chuck	skos:exactMatch	FOODON:03530021	chuck	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vanilla_wafer	vanilla wafer	skos:exactMatch	FOODON:03307348	vanilla wafer	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_white_bread	white bread	skos:exactMatch	FOODON:03301055	white bread	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_artichoke_heart	artichoke heart	skos:exactMatch	FOODON:03301188	artichoke heart	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cinnamon_stick	cinnamon stick	skos:exactMatch	FOODON:03301224	cinnamon stick	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_cumin_seed	cumin seed	skos:exactMatch	FOODON:00003396	cumin seed	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_apricot	apricot	skos:exactMatch	FOODON:00003476	apricot	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pasta	pasta	skos:exactMatch	FOODON:03306347	pasta	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_seasoning_salt	seasoning salt	skos:exactMatch	FOODON:03306222	seasoning salt	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_coconut_oil	coconut oil	skos:exactMatch	FOODON:03310046	coconut oil	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_onion_soup_mix	onion soup mix	skos:exactMatch	FOODON:03309457	onion soup mix	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_white_rice	white rice	skos:exactMatch	FOODON:00003787	white rice	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_orange_peel	orange peel	skos:exactMatch	FOODON:00005736	orange peel	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_corn_kernel	corn kernel	skos:exactMatch	FOODON:03317387	corn kernel	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_lasagna_noodle	lasagna noodle	skos:exactMatch	FOODON:03306124	lasagna noodle	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_white_onion	white onion	skos:exactMatch	FOODON:00003518	white onion	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pepperoni	pepperoni	skos:exactMatch	FOODON:03311003	pepperoni	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_bean_sprout	bean sprout	skos:exactMatch	FOODON:00002576	bean sprout	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_yellow_cornmeal	yellow cornmeal	skos:exactMatch	FOODON:03305642	yellow cornmeal	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_light_cream	light cream	skos:exactMatch	FOODON:03301486	light cream	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vanilla_bean	vanilla bean	skos:exactMatch	FOODON:00003738	vanilla bean	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_leek	leek	skos:exactMatch	FOODON:00003670	leek	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sauerkraut	sauerkraut	skos:exactMatch	FOODON:03301397	sauerkraut	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_tomato_puree	tomato puree	skos:exactMatch	FOODON:03301457	tomato puree	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_hazelnut	hazelnut	skos:exactMatch	FOODON:00002933	hazelnut	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_marshmallow	marshmallow	skos:exactMatch	FOODON:03305639	marshmallow	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_onion_salt	onion salt	skos:exactMatch	FOODON:03304740	onion salt	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_mustard_seed	mustard seed	skos:exactMatch	FOODON:00003420	mustard seed	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_red_kidney_bean	red kidney bean	skos:exactMatch	FOODON:03309779	red kidney bean	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_vegetable_shortening	vegetable shortening	skos:exactMatch	FOODON:03302604	vegetable shortening	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_poppy_seed	poppy seed	skos:exactMatch	FOODON:03000025	poppy seed	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_butternut_squash	butternut squash	skos:exactMatch	FOODON:00005354	butternut squash	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_rum	rum	skos:exactMatch	FOODON:03301614	rum	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pork_tenderloin	pork tenderloin	skos:exactMatch	FOODON:02000306	pork tenderloin	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_rice_wine_vinegar	rice wine vinegar	skos:exactMatch	FOODON:03307370	rice wine vinegar	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sake	sake	skos:exactMatch	FOODON:03301670	sake	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_sweet_onion	sweet onion	skos:exactMatch	FOODON:00003714	sweet onion	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_noodle	noodle	skos:exactMatch	FOODON:03306944	noodle	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_green_pea	green pea	skos:exactMatch	FOODON:03317199	green pea	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_wheat_germ	wheat germ	skos:exactMatch	FOODON:03301595	wheat germ	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_radish	radish	skos:exactMatch	FOODON:00003431	radish	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_roma_tomato	roma tomato	skos:exactMatch	FOODON:00004950	Roma tomato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_hoisin_sauce	hoisin sauce	skos:exactMatch	FOODON:00002526	hoisin sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_green_olive	green olive	skos:exactMatch	FOODON:03301269	green olive	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_mango	mango	skos:exactMatch	FOODON:00003538	mango	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_oyster_sauce	oyster sauce	skos:exactMatch	FOODON:03317654	oyster sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_grape_tomato	grape tomato	skos:exactMatch	FOODON:00003580	grape tomato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_chicken_wing	chicken wing	skos:exactMatch	FOODON:00002674	chicken wing	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_prosciutto	prosciutto	skos:exactMatch	FOODON:00003246	prosciutto	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_red_potato	red potato	skos:exactMatch	FOODON:00003769	red potato	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_olive	olive	skos:exactMatch	FOODON:03317509	olive	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_orange_juice_concentrate	orange juice concentrate	skos:exactMatch	FOODON:03311343	orange juice concentrate	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_pizza_sauce	pizza sauce	skos:exactMatch	FOODON:03306786	pizza sauce	semapv:LexicalMatching	0.95	exact label via OLS4
+fo:ing_fennel_seed	fennel seed	skos:exactMatch	FOODON:00004266	fennel seed	semapv:LexicalMatching	0.95	exact label via OLS4

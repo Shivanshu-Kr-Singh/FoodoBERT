@@ -1,0 +1,4 @@
+PREFIX fo: <http://foodobert.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?nl ?v WHERE { ?i fo:canonicalName "onion" ; fo:hasNutrientAmount ?a . ?a fo:ofNutrient ?nu ; fo:amountPer100g ?v . ?nu rdfs:label ?nl }

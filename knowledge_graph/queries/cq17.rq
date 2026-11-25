@@ -1,0 +1,4 @@
+PREFIX fo: <http://foodobert.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?r WHERE { ?r a fo:Recipe . FILTER NOT EXISTS { ?r fo:hasStep/fo:usesUtensil ?u . FILTER(?u NOT IN (<http://foodobert.org/ontology#utensil_oven>, <http://foodobert.org/ontology#utensil_bowl>)) } ?r fo:hasStep/fo:usesUtensil <http://foodobert.org/ontology#utensil_oven> } LIMIT 10

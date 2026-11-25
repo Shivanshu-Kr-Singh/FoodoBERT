@@ -1,0 +1,74 @@
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fo:  <http://foodobert.org/ontology#> .
+@prefix fs:  <http://foodobert.org/shapes#> .
+
+# Closed-world data-quality constraints (OWL is open-world; SHACL catches
+# missing / malformed data that a reasoner would silently accept).
+
+fs:RecipeShape a sh:NodeShape ;
+    sh:targetClass fo:Recipe ;
+    sh:property [ sh:path fo:hasIngredient ; sh:minCount 1 ; sh:class fo:IngredientSpecification ;
+                  sh:message "A recipe needs at least one ingredient specification." ] ;
+    sh:property [ sh:path fo:hasStep ; sh:minCount 1 ; sh:class fo:CookingStep ;
+                  sh:message "A recipe needs at least one step." ] ;
+    sh:property [ sh:path fo:belongsToCuisine ; sh:maxCount 1 ; sh:class fo:Cuisine ;
+                  sh:message "At most one cuisine per recipe." ] .
+
+fs:SpecShape a sh:NodeShape ;
+    sh:targetClass fo:IngredientSpecification ;
+    sh:property [ sh:path fo:refersToIngredient ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fo:Ingredient ;
+                  sh:message "A specification refers to exactly one ingredient." ] ;
+    sh:property [ sh:path fo:hasQuantity ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+                  sh:minExclusive 0 ; sh:maxInclusive 10000 ;
+                  sh:message "Quantity must be a positive decimal <= 10000." ] ;
+    sh:property [ sh:path fo:hasUnit ; sh:maxCount 1 ; sh:class fo:Unit ] ;
+    sh:property [ sh:path fo:hasState ; sh:class fo:IngredientState ] .
+
+fs:StepShape a sh:NodeShape ;
+    sh:targetClass fo:CookingStep ;
+    sh:property [ sh:path fo:stepIndex ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+    sh:property [ sh:path fo:nextStep ; sh:maxCount 1 ; sh:class fo:CookingStep ] ;
+    sh:property [ sh:path fo:usesProcess ; sh:class fo:CookingProcess ] ;
+    sh:property [ sh:path fo:usesUtensil ; sh:class fo:Utensil ] ;
+    sh:property [ sh:path fo:hasDuration ; sh:datatype xsd:decimal ; sh:minExclusive 0 ; sh:maxInclusive 10080 ;
+                  sh:message "Duration (minutes) must be in (0, 10080]." ] ;
+    sh:property [ sh:path fo:hasTemperature ; sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:maxInclusive 1200 ;
+                  sh:message "Temperature outside plausible range 0-1200." ] .
+
+fs:IngredientShape a sh:NodeShape ;
+    sh:targetClass fo:Ingredient ;
+    sh:property [ sh:path fo:canonicalName ; sh:minCount 1 ; sh:datatype xsd:string ;
+                  sh:message "Every ingredient needs a canonical name." ] .
+
+fs:TransitionShape a sh:NodeShape ;
+    sh:targetClass fo:StateTransition ;
+    sh:property [ sh:path fo:fromState ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path fo:toState ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path fo:viaProcess ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# Cross-class business rules over the materialised dietary attributes.
+fs:VeganConsistency a sh:NodeShape ;
+    sh:targetClass fo:Recipe ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Recipe is marked Vegan but contains an animal-product ingredient." ;
+        sh:select """
+            PREFIX fo: <http://foodobert.org/ontology#>
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            SELECT $this ?ing WHERE {
+              $this fo:hasDietaryAttribute fo:Vegan ; fo:containsIngredient ?ing .
+              ?ing a/rdfs:subClassOf* fo:AnimalProduct .
+            }""" ] .
+
+fs:VegetarianConsistency a sh:NodeShape ;
+    sh:targetClass fo:Recipe ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Recipe is marked Vegetarian but contains a meat, seafood or animal-derived ingredient." ;
+        sh:select """
+            PREFIX fo: <http://foodobert.org/ontology#>
+            SELECT $this ?ing WHERE {
+              $this fo:hasDietaryAttribute fo:Vegetarian ; fo:containsIngredient ?ing .
+              ?ing a fo:NonVegetarianIngredient .
+            }""" ] .

@@ -1,0 +1,1782 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fo: <http://foodobert.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://foodobert.org/ontology> a owl:Ontology ;
+    dcterms:creator "Shivanshu Kumar Singh" ;
+    dcterms:title "FoodoBERT Recipe Ontology" ;
+    rdfs:comment "Ontology for recipes: reified ingredient specifications, procedural steps, state transitions and reasoner-derived dietary attributes. Built with SAMOD (test-driven: every Week-5 competency question is a SPARQL test)." ;
+    owl:versionInfo "1.0" .
+
+fo:BakingIngredient a owl:Class ;
+    rdfs:label "BakingIngredient" ;
+    rdfs:comment "Leaveners, cocoa, chocolate, thickeners." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:Beverage a owl:Class ;
+    rdfs:label "Beverage" ;
+    rdfs:comment "Liquids: juices, wines, spirits, broths." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:Condiment a owl:Class ;
+    rdfs:label "Condiment" ;
+    rdfs:comment "Sauces, vinegars, pastes." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:Fruit a owl:Class ;
+    rdfs:label "Fruit" ;
+    rdfs:comment "Fruit (botanical fruit incl. tomato)." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:GlutenFreeRecipe a owl:Class ;
+    rdfs:label "GlutenFreeRecipe" ;
+    rdfs:comment "Recipe whose (closed) ingredient list contains only known gluten-free ingredients." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue fo:GlutenFree ;
+            owl:onProperty fo:hasDietaryAttribute ],
+        fo:Recipe ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( fo:Recipe _:N3146e178217a46c7b6e2e660e2550623 [ a owl:Restriction ;
+                        owl:allValuesFrom fo:GlutenFreeIngredient ;
+                        owl:onProperty fo:containsIngredient ] ) ] .
+
+fo:Grain a owl:Class ;
+    rdfs:label "Grain" ;
+    rdfs:comment "Cereals, flours, pasta, bread." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:Legume a owl:Class ;
+    rdfs:label "Legume" ;
+    rdfs:comment "Beans, lentils, peas, soy products." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:NonVeganRecipe a owl:Class ;
+    rdfs:label "NonVeganRecipe" ;
+    rdfs:comment "Recipe with at least one animal-product ingredient (open-world safe)." ;
+    rdfs:subClassOf fo:Recipe ;
+    owl:disjointWith fo:VeganRecipe ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( fo:Recipe [ a owl:Restriction ;
+                        owl:onProperty fo:containsIngredient ;
+                        owl:someValuesFrom fo:AnimalProduct ] ) ] .
+
+fo:NutSeed a owl:Class ;
+    rdfs:label "NutSeed" ;
+    rdfs:comment "Nuts and seeds." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:OilFat a owl:Class ;
+    rdfs:label "OilFat" ;
+    rdfs:comment "Cooking oils and plant fats." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:OtherFood a owl:Class ;
+    rdfs:label "OtherFood" ;
+    rdfs:comment "Unclassified ingredient (fallback)." ;
+    rdfs:subClassOf fo:FoodCategory .
+
+fo:SpiceHerb a owl:Class ;
+    rdfs:label "SpiceHerb" ;
+    rdfs:comment "Spices, herbs, flavourings and salt." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:Sweetener a owl:Class ;
+    rdfs:label "Sweetener" ;
+    rdfs:comment "Sugars, syrups and sweet preserves." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:Vegetable a owl:Class ;
+    rdfs:label "Vegetable" ;
+    rdfs:comment "Vegetables and fungi." ;
+    rdfs:subClassOf fo:PlantProduct .
+
+fo:VegetarianRecipe a owl:Class ;
+    rdfs:label "VegetarianRecipe" ;
+    rdfs:comment "Recipe whose (closed) ingredient list has no meat, seafood or animal-derived additive." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue fo:Vegetarian ;
+            owl:onProperty fo:hasDietaryAttribute ],
+        fo:Recipe ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( fo:Recipe _:N3146e178217a46c7b6e2e660e2550623 [ a owl:Restriction ;
+                        owl:allValuesFrom [ a owl:Class ;
+                                owl:complementOf fo:NonVegetarianIngredient ] ;
+                        owl:onProperty fo:containsIngredient ] ) ] .
+
+fo:amountPer100g a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "amountPer100g" ;
+    rdfs:comment "Nutrient amount per 100 g." ;
+    rdfs:domain fo:NutrientAmount ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal> .
+
+fo:canonicalName a owl:DatatypeProperty ;
+    rdfs:label "canonicalName" ;
+    rdfs:comment "Normalised ingredient name." ;
+    rdfs:domain fo:Ingredient ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#string> .
+
+fo:confidence a owl:DatatypeProperty ;
+    rdfs:label "confidence" ;
+    rdfs:comment "Confidence of a reified assertion." ;
+    rdfs:domain rdf:Statement ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal> .
+
+fo:cuisineOfRecipe a owl:ObjectProperty ;
+    rdfs:label "cuisineOfRecipe" ;
+    rdfs:comment "Inverse of belongsToCuisine." ;
+    rdfs:domain fo:Cuisine ;
+    rdfs:range fo:Recipe ;
+    owl:inverseOf fo:belongsToCuisine .
+
+fo:cuisine_american a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "American" .
+
+fo:cuisine_chinese a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Chinese" .
+
+fo:cuisine_french a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "French" .
+
+fo:cuisine_greek a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Greek" .
+
+fo:cuisine_indian a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Indian" .
+
+fo:cuisine_italian a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Italian" .
+
+fo:cuisine_japanese a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Japanese" .
+
+fo:cuisine_mexican a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Mexican" .
+
+fo:cuisine_thai a fo:Cuisine,
+        owl:NamedIndividual ;
+    rdfs:label "Thai" .
+
+fo:dietaryAttributeOf a owl:ObjectProperty ;
+    rdfs:label "dietaryAttributeOf" ;
+    rdfs:comment "Inverse of hasDietaryAttribute." ;
+    rdfs:domain fo:DietaryAttribute ;
+    rdfs:range fo:Recipe ;
+    owl:inverseOf fo:hasDietaryAttribute .
+
+fo:hasDuration a owl:DatatypeProperty ;
+    rdfs:label "hasDuration" ;
+    rdfs:comment "Duration in minutes." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal> .
+
+fo:hasQuantity a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "hasQuantity" ;
+    rdfs:comment "Numeric quantity of a specification." ;
+    rdfs:domain fo:IngredientSpecification ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal> .
+
+fo:hasTemperature a owl:DatatypeProperty ;
+    rdfs:label "hasTemperature" ;
+    rdfs:comment "Temperature in the step text (as written)." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#decimal> .
+
+fo:hasUnit a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "hasUnit" ;
+    rdfs:comment "Unit of measure of a specification." ;
+    rdfs:domain fo:IngredientSpecification ;
+    rdfs:range fo:Unit .
+
+fo:ingredientOf a owl:ObjectProperty ;
+    rdfs:label "ingredientOf" ;
+    rdfs:domain fo:Ingredient ;
+    rdfs:range fo:Recipe ;
+    owl:inverseOf fo:containsIngredient .
+
+fo:isIngredientSpecOf a owl:ObjectProperty ;
+    rdfs:label "isIngredientSpecOf" ;
+    rdfs:comment "Inverse of hasIngredient." ;
+    rdfs:domain fo:IngredientSpecification ;
+    rdfs:range fo:Recipe ;
+    owl:inverseOf fo:hasIngredient .
+
+fo:nutrientAmountOf a owl:ObjectProperty ;
+    rdfs:label "nutrientAmountOf" ;
+    rdfs:comment "Inverse of hasNutrientAmount." ;
+    rdfs:domain fo:NutrientAmount ;
+    rdfs:range fo:Ingredient ;
+    owl:inverseOf fo:hasNutrientAmount .
+
+fo:nutrient_carbohydrate a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Carbohydrate" .
+
+fo:nutrient_energy a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Energy" .
+
+fo:nutrient_fat a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Fat" .
+
+fo:nutrient_fiber a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Fiber" .
+
+fo:nutrient_protein a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Protein" .
+
+fo:nutrient_sodium a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Sodium" .
+
+fo:nutrient_sugar a fo:Nutrient,
+        owl:NamedIndividual ;
+    rdfs:label "Sugar" .
+
+fo:ofNutrient a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "ofNutrient" ;
+    rdfs:comment "Which nutrient an amount is for." ;
+    rdfs:domain fo:NutrientAmount ;
+    rdfs:range fo:Nutrient .
+
+fo:previousStep a owl:ObjectProperty ;
+    rdfs:label "previousStep" ;
+    rdfs:comment "Immediate predecessor step." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:CookingStep ;
+    owl:inverseOf fo:nextStep .
+
+fo:proc_bake a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "bake" .
+
+fo:proc_beat a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "beat" .
+
+fo:proc_blanch a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "blanch" .
+
+fo:proc_blend a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "blend" .
+
+fo:proc_boil a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "boil" .
+
+fo:proc_braise a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "braise" .
+
+fo:proc_broil a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "broil" .
+
+fo:proc_brown a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "brown" .
+
+fo:proc_caramelise a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "caramelise" .
+
+fo:proc_caramelize a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "caramelize" .
+
+fo:proc_chill a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "chill" .
+
+fo:proc_chop a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "chop" .
+
+fo:proc_coat a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "coat" .
+
+fo:proc_combine a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "combine" .
+
+fo:proc_cool a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "cool" .
+
+fo:proc_core a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "core" .
+
+fo:proc_cream a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "cream" .
+
+fo:proc_crumble a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "crumble" .
+
+fo:proc_crush a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "crush" .
+
+fo:proc_cube a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "cube" .
+
+fo:proc_debone a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "debone" .
+
+fo:proc_deep_fry a fo:FatCookingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "deep-fry" .
+
+fo:proc_deglaze a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "deglaze" .
+
+fo:proc_deglazing a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "deglazing" .
+
+fo:proc_dice a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "dice" .
+
+fo:proc_drain a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "drain" .
+
+fo:proc_dust a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "dust" .
+
+fo:proc_flambe a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "flambe" .
+
+fo:proc_flour a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "flour" .
+
+fo:proc_fold a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "fold" .
+
+fo:proc_freeze a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "freeze" .
+
+fo:proc_fry a fo:FatCookingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "fry" .
+
+fo:proc_garnish a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "garnish" .
+
+fo:proc_grate a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "grate" .
+
+fo:proc_grease a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "grease" .
+
+fo:proc_grill a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "grill" .
+
+fo:proc_grind a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "grind" .
+
+fo:proc_halve a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "halve" .
+
+fo:proc_julienne a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "julienne" .
+
+fo:proc_knead a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "knead" .
+
+fo:proc_line a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "line" .
+
+fo:proc_marinate a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "marinate" .
+
+fo:proc_mash a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "mash" .
+
+fo:proc_mince a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "mince" .
+
+fo:proc_mix a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "mix" .
+
+fo:proc_pan_fry a fo:FatCookingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "pan-fry" .
+
+fo:proc_parboil a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "parboil" .
+
+fo:proc_parboiled a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "parboiled" .
+
+fo:proc_parboiling a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "parboiling" .
+
+fo:proc_peel a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "peel" .
+
+fo:proc_plate a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "plate" .
+
+fo:proc_poach a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "poach" .
+
+fo:proc_preheat a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "preheat" .
+
+fo:proc_press a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "press" .
+
+fo:proc_pur_e a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "purée" .
+
+fo:proc_quarter a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "quarter" .
+
+fo:proc_reduce a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "reduce" .
+
+fo:proc_refrigerate a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "refrigerate" .
+
+fo:proc_rest a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "rest" .
+
+fo:proc_rinse a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "rinse" .
+
+fo:proc_roast a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "roast" .
+
+fo:proc_saut a fo:FatCookingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "sauté" .
+
+fo:proc_score a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "score" .
+
+fo:proc_sear a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "sear" .
+
+fo:proc_season a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "season" .
+
+fo:proc_serve a fo:FinishingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "serve" .
+
+fo:proc_shallow_fry a fo:FatCookingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "shallow-fry" .
+
+fo:proc_shred a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "shred" .
+
+fo:proc_sift a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "sift" .
+
+fo:proc_simmer a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "simmer" .
+
+fo:proc_slice a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "slice" .
+
+fo:proc_soak a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "soak" .
+
+fo:proc_sprinkle a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "sprinkle" .
+
+fo:proc_steam a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "steam" .
+
+fo:proc_stew a fo:MoistHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "stew" .
+
+fo:proc_stir a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "stir" .
+
+fo:proc_stir_fry a fo:FatCookingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "stir-fry" .
+
+fo:proc_strain a fo:TextureProcess,
+        owl:NamedIndividual ;
+    rdfs:label "strain" .
+
+fo:proc_stuff a fo:PreparationProcess,
+        owl:NamedIndividual ;
+    rdfs:label "stuff" .
+
+fo:proc_thicken a fo:HeatControlProcess,
+        owl:NamedIndividual ;
+    rdfs:label "thicken" .
+
+fo:proc_toast a fo:DryHeatProcess,
+        owl:NamedIndividual ;
+    rdfs:label "toast" .
+
+fo:proc_toss a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "toss" .
+
+fo:proc_trim a fo:CuttingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "trim" .
+
+fo:proc_whip a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "whip" .
+
+fo:proc_whisk a fo:MixingProcess,
+        owl:NamedIndividual ;
+    rdfs:label "whisk" .
+
+fo:processOfStep a owl:ObjectProperty ;
+    rdfs:label "processOfStep" ;
+    rdfs:comment "Inverse of usesProcess." ;
+    rdfs:domain fo:CookingProcess ;
+    rdfs:range fo:CookingStep ;
+    owl:inverseOf fo:usesProcess .
+
+fo:resultsInState a owl:ObjectProperty ;
+    rdfs:label "resultsInState" ;
+    rdfs:comment "State the affected ingredient is in after the step." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:IngredientState .
+
+fo:specAffectedByStep a owl:ObjectProperty ;
+    rdfs:label "specAffectedByStep" ;
+    rdfs:comment "Inverse of affectsSpecification." ;
+    rdfs:domain fo:IngredientSpecification ;
+    rdfs:range fo:CookingStep ;
+    owl:inverseOf fo:affectsSpecification .
+
+fo:stateOfSpecification a owl:ObjectProperty ;
+    rdfs:label "stateOfSpecification" ;
+    rdfs:comment "Inverse of hasState." ;
+    rdfs:domain fo:IngredientState ;
+    rdfs:range fo:IngredientSpecification ;
+    owl:inverseOf fo:hasState .
+
+fo:state_baked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "baked" .
+
+fo:state_beaten a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "beaten" .
+
+fo:state_blanched a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "blanched" .
+
+fo:state_blended a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "blended" .
+
+fo:state_boiled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "boiled" .
+
+fo:state_braised a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "braised" .
+
+fo:state_broiled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "broiled" .
+
+fo:state_browned a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "browned" .
+
+fo:state_canned a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "canned" .
+
+fo:state_caramelized a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "caramelized" .
+
+fo:state_chilled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "chilled" .
+
+fo:state_chopped a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "chopped" .
+
+fo:state_coarsely a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "coarsely" .
+
+fo:state_coated a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "coated" .
+
+fo:state_combined a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "combined" .
+
+fo:state_cooked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "cooked" .
+
+fo:state_cooled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "cooled" .
+
+fo:state_cored a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "cored" .
+
+fo:state_crumbled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "crumbled" .
+
+fo:state_crushed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "crushed" .
+
+fo:state_cubed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "cubed" .
+
+fo:state_deboned a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "deboned" .
+
+fo:state_deveined a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "deveined" .
+
+fo:state_diced a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "diced" .
+
+fo:state_drained a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "drained" .
+
+fo:state_dried a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "dried" .
+
+fo:state_finely a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "finely" .
+
+fo:state_fresh a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "fresh" .
+
+fo:state_fried a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "fried" .
+
+fo:state_frozen a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "frozen" .
+
+fo:state_grated a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "grated" .
+
+fo:state_grilled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "grilled" .
+
+fo:state_ground a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "ground" .
+
+fo:state_halved a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "halved" .
+
+fo:state_heavily a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "heavily" .
+
+fo:state_julienned a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "julienned" .
+
+fo:state_kneaded a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "kneaded" .
+
+fo:state_levelled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "levelled" .
+
+fo:state_lightly a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "lightly" .
+
+fo:state_marinated a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "marinated" .
+
+fo:state_mashed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "mashed" .
+
+fo:state_melted a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "melted" .
+
+fo:state_minced a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "minced" .
+
+fo:state_mixed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "mixed" .
+
+fo:state_packed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "packed" .
+
+fo:state_peeled a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "peeled" .
+
+fo:state_pitted a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "pitted" .
+
+fo:state_poached a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "poached" .
+
+fo:state_pre_cooked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "pre-cooked" .
+
+fo:state_pur_ed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "puréed" .
+
+fo:state_pureed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "pureed" .
+
+fo:state_quartered a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "quartered" .
+
+fo:state_raw a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "raw" .
+
+fo:state_reduced a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "reduced" .
+
+fo:state_rinsed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "rinsed" .
+
+fo:state_roasted a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "roasted" .
+
+fo:state_room_temperature a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "room temperature" .
+
+fo:state_roughly a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "roughly" .
+
+fo:state_saut_ed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "sautéed" .
+
+fo:state_seared a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "seared" .
+
+fo:state_seasoned a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "seasoned" .
+
+fo:state_shredded a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "shredded" .
+
+fo:state_sifted a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "sifted" .
+
+fo:state_simmered a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "simmered" .
+
+fo:state_sliced a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "sliced" .
+
+fo:state_smoked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "smoked" .
+
+fo:state_soaked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "soaked" .
+
+fo:state_softened a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "softened" .
+
+fo:state_steamed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "steamed" .
+
+fo:state_stir_fried a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "stir-fried" .
+
+fo:state_strained a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "strained" .
+
+fo:state_stuffed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "stuffed" .
+
+fo:state_thawed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "thawed" .
+
+fo:state_thickened a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "thickened" .
+
+fo:state_thinly a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "thinly" .
+
+fo:state_toasted a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "toasted" .
+
+fo:state_trimmed a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "trimmed" .
+
+fo:state_uncooked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "uncooked" .
+
+fo:state_whipped a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "whipped" .
+
+fo:state_whisked a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "whisked" .
+
+fo:state_whole a fo:IngredientState,
+        owl:NamedIndividual ;
+    rdfs:label "whole" .
+
+fo:stepIndex a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "stepIndex" ;
+    rdfs:comment "Zero-based position of a step in its recipe." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#integer> .
+
+fo:stepOf a owl:ObjectProperty ;
+    rdfs:label "stepOf" ;
+    rdfs:comment "The recipe a step belongs to." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:Recipe ;
+    owl:inverseOf fo:hasStep .
+
+fo:substitutableWith a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "substitutableWith" ;
+    rdfs:comment "Plausible substitute (symmetric); populated in Week 13." ;
+    rdfs:domain fo:Ingredient ;
+    rdfs:range fo:Ingredient .
+
+fo:support a owl:DatatypeProperty ;
+    rdfs:label "support" ;
+    rdfs:comment "Number of recipes supporting the transition." ;
+    rdfs:domain fo:StateTransition ;
+    rdfs:range <http://foodobert.org/ontology#http://www.w3.org/2001/XMLSchema#integer> .
+
+fo:transformsTo a owl:ObjectProperty ;
+    rdfs:label "transformsTo" ;
+    rdfs:comment "Direct state transition (acyclic by construction, see state_graph)." ;
+    rdfs:domain fo:IngredientState ;
+    rdfs:range fo:IngredientState .
+
+fo:unit_bag a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "bag" .
+
+fo:unit_bottle a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "bottle" .
+
+fo:unit_box a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "box" .
+
+fo:unit_bunch a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "bunch" .
+
+fo:unit_can a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "can" .
+
+fo:unit_carton a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "carton" .
+
+fo:unit_clove a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "clove" .
+
+fo:unit_container a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "container" .
+
+fo:unit_cup a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "cup" .
+
+fo:unit_dash a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "dash" .
+
+fo:unit_drop a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "drop" .
+
+fo:unit_ear a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "ear" .
+
+fo:unit_envelope a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "envelope" .
+
+fo:unit_fillet a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "fillet" .
+
+fo:unit_fluid_ounce a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "fluid ounce" .
+
+fo:unit_gallon a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "gallon" .
+
+fo:unit_gram a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "gram" .
+
+fo:unit_handful a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "handful" .
+
+fo:unit_head a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "head" .
+
+fo:unit_jar a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "jar" .
+
+fo:unit_kilogram a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "kilogram" .
+
+fo:unit_liter a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "liter" .
+
+fo:unit_milligram a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "milligram" .
+
+fo:unit_milliliter a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "milliliter" .
+
+fo:unit_ounce a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "ounce" .
+
+fo:unit_package a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "package" .
+
+fo:unit_piece a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "piece" .
+
+fo:unit_pinch a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "pinch" .
+
+fo:unit_pint a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "pint" .
+
+fo:unit_pound a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "pound" .
+
+fo:unit_quart a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "quart" .
+
+fo:unit_slice a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "slice" .
+
+fo:unit_sprig a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "sprig" .
+
+fo:unit_stalk a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "stalk" .
+
+fo:unit_stick a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "stick" .
+
+fo:unit_tablespoon a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "tablespoon" .
+
+fo:unit_teaspoon a fo:Unit,
+        owl:NamedIndividual ;
+    rdfs:label "teaspoon" .
+
+fo:utensilOfStep a owl:ObjectProperty ;
+    rdfs:label "utensilOfStep" ;
+    rdfs:comment "Inverse of usesUtensil." ;
+    rdfs:domain fo:Utensil ;
+    rdfs:range fo:CookingStep ;
+    owl:inverseOf fo:usesUtensil .
+
+fo:utensil_aluminum_foil a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "aluminum foil" .
+
+fo:utensil_baking_dish a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "baking dish" .
+
+fo:utensil_baking_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "baking pan" .
+
+fo:utensil_baking_sheet a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "baking sheet" .
+
+fo:utensil_blender a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "blender" .
+
+fo:utensil_bowl a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "bowl" .
+
+fo:utensil_box_grater a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "box grater" .
+
+fo:utensil_broiler a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "broiler" .
+
+fo:utensil_burner a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "burner" .
+
+fo:utensil_cake_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "cake pan" .
+
+fo:utensil_casserole a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "casserole" .
+
+fo:utensil_casserole_dish a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "casserole dish" .
+
+fo:utensil_cheesecloth a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "cheesecloth" .
+
+fo:utensil_chef_s_knife a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "chef's knife" .
+
+fo:utensil_colander a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "colander" .
+
+fo:utensil_cookie_sheet a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "cookie sheet" .
+
+fo:utensil_crock_pot a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "crock pot" .
+
+fo:utensil_crockpot a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "crockpot" .
+
+fo:utensil_cutting_board a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "cutting board" .
+
+fo:utensil_deep_fryer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "deep fryer" .
+
+fo:utensil_double_boiler a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "double boiler" .
+
+fo:utensil_dutch_oven a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "dutch oven" .
+
+fo:utensil_food_processor a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "food processor" .
+
+fo:utensil_frying_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "frying pan" .
+
+fo:utensil_grater a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "grater" .
+
+fo:utensil_griddle a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "griddle" .
+
+fo:utensil_grill a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "grill" .
+
+fo:utensil_hand_mixer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "hand mixer" .
+
+fo:utensil_immersion_blender a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "immersion blender" .
+
+fo:utensil_instant_pot a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "instant pot" .
+
+fo:utensil_knife a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "knife" .
+
+fo:utensil_ladle a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "ladle" .
+
+fo:utensil_loaf_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "loaf pan" .
+
+fo:utensil_measuring_cup a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "measuring cup" .
+
+fo:utensil_measuring_spoon a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "measuring spoon" .
+
+fo:utensil_microwave a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "microwave" .
+
+fo:utensil_mixer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "mixer" .
+
+fo:utensil_mixing_bowl a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "mixing bowl" .
+
+fo:utensil_mortar a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "mortar" .
+
+fo:utensil_muffin_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "muffin pan" .
+
+fo:utensil_muffin_tin a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "muffin tin" .
+
+fo:utensil_oven a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "oven" .
+
+fo:utensil_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "pan" .
+
+fo:utensil_parchment_paper a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "parchment paper" .
+
+fo:utensil_paring_knife a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "paring knife" .
+
+fo:utensil_peeler a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "peeler" .
+
+fo:utensil_pestle a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "pestle" .
+
+fo:utensil_pie_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "pie pan" .
+
+fo:utensil_pie_plate a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "pie plate" .
+
+fo:utensil_plastic_wrap a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "plastic wrap" .
+
+fo:utensil_pot a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "pot" .
+
+fo:utensil_pressure_cooker a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "pressure cooker" .
+
+fo:utensil_ramekin a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "ramekin" .
+
+fo:utensil_roasting_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "roasting pan" .
+
+fo:utensil_rolling_pin a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "rolling pin" .
+
+fo:utensil_saucepan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "saucepan" .
+
+fo:utensil_sheet_pan a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "sheet pan" .
+
+fo:utensil_sieve a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "sieve" .
+
+fo:utensil_skewer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "skewer" .
+
+fo:utensil_skewers a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "skewers" .
+
+fo:utensil_skillet a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "skillet" .
+
+fo:utensil_slotted_spoon a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "slotted spoon" .
+
+fo:utensil_slow_cooker a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "slow cooker" .
+
+fo:utensil_spatula a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "spatula" .
+
+fo:utensil_stand_mixer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "stand mixer" .
+
+fo:utensil_steamer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "steamer" .
+
+fo:utensil_stockpot a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "stockpot" .
+
+fo:utensil_stove a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "stove" .
+
+fo:utensil_stovetop a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "stovetop" .
+
+fo:utensil_strainer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "strainer" .
+
+fo:utensil_thermometer a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "thermometer" .
+
+fo:utensil_tongs a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "tongs" .
+
+fo:utensil_toothpick a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "toothpick" .
+
+fo:utensil_whisk a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "whisk" .
+
+fo:utensil_wok a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "wok" .
+
+fo:utensil_wooden_spoon a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "wooden spoon" .
+
+fo:utensil_zester a fo:Utensil,
+        owl:NamedIndividual ;
+    rdfs:label "zester" .
+
+fo:viaProcess a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "viaProcess" ;
+    rdfs:comment "Process that effects a transition." ;
+    rdfs:domain fo:StateTransition ;
+    rdfs:range fo:CookingProcess .
+
+fo:GlutenFree a fo:DietaryAttribute,
+        owl:NamedIndividual ;
+    rdfs:label "GlutenFree" .
+
+fo:GlutenSource a owl:Class ;
+    rdfs:label "GlutenSource" ;
+    rdfs:comment "Ingredient containing gluten (wheat, barley, rye ...)." ;
+    rdfs:subClassOf fo:Ingredient .
+
+fo:NonVegetarianIngredient a owl:Class ;
+    rdfs:label "NonVegetarianIngredient" ;
+    rdfs:comment "Meat, seafood or animal-derived (gelatin, stock) ingredient." ;
+    rdfs:subClassOf fo:AnimalProduct ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( fo:Meat fo:Seafood fo:AnimalDerivedOther ) ] .
+
+fo:Vegan a fo:DietaryAttribute,
+        owl:NamedIndividual ;
+    rdfs:label "Vegan" .
+
+fo:VeganRecipe a owl:Class ;
+    rdfs:label "VeganRecipe" ;
+    rdfs:comment "Recipe whose (closed) ingredient list has no animal product." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue fo:Vegan ;
+            owl:onProperty fo:hasDietaryAttribute ],
+        fo:Recipe ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( fo:Recipe _:N3146e178217a46c7b6e2e660e2550623 [ a owl:Restriction ;
+                        owl:allValuesFrom [ a owl:Class ;
+                                owl:complementOf fo:AnimalProduct ] ;
+                        owl:onProperty fo:containsIngredient ] ) ] .
+
+fo:Vegetarian a fo:DietaryAttribute,
+        owl:NamedIndividual ;
+    rdfs:label "Vegetarian" .
+
+fo:affectsSpecification a owl:ObjectProperty ;
+    rdfs:label "affectsSpecification" ;
+    rdfs:comment "The step acts on this ingredient specification." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:IngredientSpecification .
+
+fo:belongsToCuisine a owl:ObjectProperty ;
+    rdfs:label "belongsToCuisine" ;
+    rdfs:comment "Cuisine of a recipe (weak label)." ;
+    rdfs:domain fo:Recipe ;
+    rdfs:range fo:Cuisine .
+
+fo:fromState a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "fromState" ;
+    rdfs:comment "Source state of a transition." ;
+    rdfs:domain fo:StateTransition ;
+    rdfs:range fo:IngredientState .
+
+fo:hasNutrientAmount a owl:ObjectProperty ;
+    rdfs:label "hasNutrientAmount" ;
+    rdfs:comment "Links an ingredient to a nutrient amount per 100 g." ;
+    rdfs:domain fo:Ingredient ;
+    rdfs:range fo:NutrientAmount .
+
+fo:hasState a owl:ObjectProperty ;
+    rdfs:label "hasState" ;
+    rdfs:comment "Preparation state stated on the ingredient line." ;
+    rdfs:domain fo:IngredientSpecification ;
+    rdfs:range fo:IngredientState .
+
+fo:nextStep a owl:FunctionalProperty,
+        owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "nextStep" ;
+    rdfs:comment "Immediate successor step." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:CookingStep ;
+    rdfs:subPropertyOf fo:precedes .
+
+fo:precedes a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "precedes" ;
+    rdfs:comment "Transitive step ordering." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:CookingStep .
+
+fo:toState a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "toState" ;
+    rdfs:comment "Target state of a transition." ;
+    rdfs:domain fo:StateTransition ;
+    rdfs:range fo:IngredientState .
+
+fo:usesProcess a owl:ObjectProperty ;
+    rdfs:label "usesProcess" ;
+    rdfs:comment "Cooking process mentioned in a step." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:CookingProcess .
+
+fo:usesUtensil a owl:ObjectProperty ;
+    rdfs:label "usesUtensil" ;
+    rdfs:comment "Utensil mentioned in a step." ;
+    rdfs:domain fo:CookingStep ;
+    rdfs:range fo:Utensil .
+
+fo:Dairy a owl:Class ;
+    rdfs:label "Dairy" ;
+    rdfs:comment "Milk and milk products." ;
+    rdfs:subClassOf fo:AnimalProduct .
+
+fo:Egg a owl:Class ;
+    rdfs:label "Egg" ;
+    rdfs:comment "Eggs and egg products (including mayonnaise)." ;
+    rdfs:subClassOf fo:AnimalProduct .
+
+fo:GlutenFreeIngredient a owl:Class ;
+    rdfs:label "GlutenFreeIngredient" ;
+    rdfs:comment "Ingredient known to contain no gluten." ;
+    rdfs:subClassOf fo:Ingredient .
+
+fo:Honey a owl:Class ;
+    rdfs:label "Honey" ;
+    rdfs:comment "Honey." ;
+    rdfs:subClassOf fo:AnimalProduct .
+
+fo:hasStep a owl:ObjectProperty ;
+    rdfs:label "hasStep" ;
+    rdfs:comment "Recipe has an instruction step." ;
+    rdfs:domain fo:Recipe ;
+    rdfs:range fo:CookingStep .
+
+fo:refersToIngredient a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "refersToIngredient" ;
+    rdfs:comment "The ingredient a specification is about." ;
+    rdfs:domain fo:IngredientSpecification ;
+    rdfs:range fo:Ingredient .
+
+fo:AnimalDerivedOther a owl:Class ;
+    rdfs:label "AnimalDerivedOther" ;
+    rdfs:comment "Other animal-derived items (gelatin, bone/meat stock, rennet)." ;
+    rdfs:subClassOf fo:AnimalProduct .
+
+fo:FoodCategory a owl:Class ;
+    rdfs:label "FoodCategory" ;
+    rdfs:comment "Group of ingredients; individuals are ingredients of that group." ;
+    rdfs:subClassOf fo:Ingredient .
+
+fo:Meat a owl:Class ;
+    rdfs:label "Meat" ;
+    rdfs:comment "Meat and meat products (beef, pork, poultry, cured meats)." ;
+    rdfs:subClassOf fo:AnimalProduct .
+
+fo:Seafood a owl:Class ;
+    rdfs:label "Seafood" ;
+    rdfs:comment "Fish and shellfish." ;
+    rdfs:subClassOf fo:AnimalProduct .
+
+fo:hasIngredient a owl:ObjectProperty ;
+    rdfs:label "hasIngredient" ;
+    rdfs:comment "Recipe uses an ingredient specification." ;
+    rdfs:domain fo:Recipe ;
+    rdfs:range fo:IngredientSpecification .
+
+fo:hasDietaryAttribute a owl:ObjectProperty ;
+    rdfs:label "hasDietaryAttribute" ;
+    rdfs:comment "Reasoner-derived dietary attribute." ;
+    rdfs:domain fo:Recipe ;
+    rdfs:range fo:DietaryAttribute .
+
+fo:NutrientAmount a owl:Class ;
+    rdfs:label "NutrientAmount" ;
+    rdfs:comment "Amount of a nutrient per 100 g of an ingredient." .
+
+fo:StateTransition a owl:Class ;
+    rdfs:label "StateTransition" ;
+    rdfs:comment "Reified edge of the procedural state graph: fromState --viaProcess--> toState." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass fo:IngredientState ;
+            owl:onProperty fo:toState ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass fo:IngredientState ;
+            owl:onProperty fo:fromState ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+fo:DietaryAttribute a owl:Class ;
+    rdfs:label "DietaryAttribute" ;
+    rdfs:comment "A dietary property (Vegan, Vegetarian, GlutenFree)." .
+
+fo:containsIngredient a owl:ObjectProperty ;
+    rdfs:label "containsIngredient" ;
+    rdfs:comment "Derived: recipe contains ingredient (chain hasIngredient o refersToIngredient)." ;
+    rdfs:domain fo:Recipe ;
+    rdfs:range fo:Ingredient ;
+    owl:propertyChainAxiom ( fo:hasIngredient fo:refersToIngredient ) .
+
+fo:FatCookingProcess a owl:Class ;
+    rdfs:label "FatCookingProcess" ;
+    rdfs:comment "Technique family: fat_cooking." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:DryHeatProcess a owl:Class ;
+    rdfs:label "DryHeatProcess" ;
+    rdfs:comment "Technique family: dry_heat." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:HeatControlProcess a owl:Class ;
+    rdfs:label "HeatControlProcess" ;
+    rdfs:comment "Technique family: heat_control." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:FinishingProcess a owl:Class ;
+    rdfs:label "FinishingProcess" ;
+    rdfs:comment "Technique family: finishing." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:Nutrient a owl:Class ;
+    rdfs:label "Nutrient" ;
+    rdfs:comment "A nutrient (energy, protein ...), values come from USDA FoodData Central." .
+
+fo:TextureProcess a owl:Class ;
+    rdfs:label "TextureProcess" ;
+    rdfs:comment "Technique family: texture." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:AnimalProduct a owl:Class ;
+    rdfs:label "AnimalProduct" ;
+    rdfs:comment "Any ingredient of animal origin." ;
+    rdfs:subClassOf fo:FoodCategory ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( fo:Meat fo:Seafood fo:Dairy fo:Egg fo:Honey fo:AnimalDerivedOther ) ] .
+
+fo:IngredientSpecification a owl:Class ;
+    rdfs:label "IngredientSpecification" ;
+    rdfs:comment "Reified per-recipe use of an ingredient: carries quantity, unit and state." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass fo:Ingredient ;
+            owl:onProperty fo:refersToIngredient ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+fo:MoistHeatProcess a owl:Class ;
+    rdfs:label "MoistHeatProcess" ;
+    rdfs:comment "Technique family: moist_heat." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:Cuisine a owl:Class ;
+    rdfs:label "Cuisine" ;
+    rdfs:comment "A regional cuisine." .
+
+fo:MixingProcess a owl:Class ;
+    rdfs:label "MixingProcess" ;
+    rdfs:comment "Technique family: mixing." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:PlantProduct a owl:Class ;
+    rdfs:label "PlantProduct" ;
+    rdfs:comment "Ingredient of plant origin." ;
+    rdfs:subClassOf fo:FoodCategory .
+
+fo:CookingProcess a owl:Class ;
+    rdfs:label "CookingProcess" ;
+    rdfs:comment "A cooking action/technique (bake, saute ...)." .
+
+fo:Ingredient a owl:Class ;
+    rdfs:label "Ingredient" ;
+    rdfs:comment "A food item, independent of any recipe." .
+
+fo:CuttingProcess a owl:Class ;
+    rdfs:label "CuttingProcess" ;
+    rdfs:comment "Technique family: cutting." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:PreparationProcess a owl:Class ;
+    rdfs:label "PreparationProcess" ;
+    rdfs:comment "Technique family: preparation." ;
+    rdfs:subClassOf fo:CookingProcess .
+
+fo:Recipe a owl:Class ;
+    rdfs:label "Recipe" ;
+    rdfs:comment "A cooking recipe (document-level entity)." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass fo:IngredientSpecification ;
+            owl:onProperty fo:hasIngredient ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass fo:CookingStep ;
+            owl:onProperty fo:hasStep ] .
+
+fo:CookingStep a owl:Class ;
+    rdfs:label "CookingStep" ;
+    rdfs:comment "One instruction step of a recipe." .
+
+fo:Unit a owl:Class ;
+    rdfs:label "Unit" ;
+    rdfs:comment "A measurement unit." .
+
+fo:Utensil a owl:Class ;
+    rdfs:label "Utensil" ;
+    rdfs:comment "Cooking equipment." .
+
+fo:IngredientState a owl:Class ;
+    rdfs:label "IngredientState" ;
+    rdfs:comment "A preparation/processing state of an ingredient (chopped, melted ...)." .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fo:Meat fo:Seafood fo:Dairy fo:Egg fo:Honey fo:AnimalDerivedOther ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fo:AnimalProduct fo:PlantProduct ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fo:GlutenSource fo:GlutenFreeIngredient ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fo:Recipe fo:Ingredient fo:IngredientSpecification fo:IngredientState fo:CookingProcess fo:CookingStep fo:Cuisine fo:Utensil fo:DietaryAttribute fo:Nutrient fo:NutrientAmount fo:Unit fo:StateTransition ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fo:DryHeatProcess fo:MoistHeatProcess fo:FatCookingProcess fo:CuttingProcess fo:MixingProcess fo:PreparationProcess fo:HeatControlProcess fo:FinishingProcess fo:TextureProcess ) .
+
+_:N3146e178217a46c7b6e2e660e2550623 a owl:Restriction ;
+    owl:onProperty fo:containsIngredient ;
+    owl:someValuesFrom fo:Ingredient .
+

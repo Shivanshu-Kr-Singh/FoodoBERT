@@ -1,0 +1,231 @@
+{
+ "kg": "<PROJECT_ROOT>/knowledge_graph/triples/kg.nt",
+ "triples": 530129,
+ "recipe": "http://foodobert.org/ontology#recipe_1493531",
+ "passed": 37,
+ "failed": [],
+ "detail": {
+  "1": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "2": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.4,
+   "error": ""
+  },
+  "3": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.11,
+   "error": ""
+  },
+  "4": {
+   "rows": 8,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "5": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "6": {
+   "rows": 1,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "7": {
+   "rows": 1,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "8": {
+   "rows": 6,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "9": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "10": {
+   "rows": 1,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "11": {
+   "rows": 5,
+   "ok": true,
+   "sec": 0.05,
+   "error": ""
+  },
+  "12": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "13": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "14": {
+   "rows": 5,
+   "ok": true,
+   "sec": 0.01,
+   "error": ""
+  },
+  "15": {
+   "rows": 4,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "16": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "17": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.02,
+   "error": ""
+  },
+  "18": {
+   "rows": 5,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "19": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.06,
+   "error": ""
+  },
+  "20": {
+   "rows": 8,
+   "ok": true,
+   "sec": 0.01,
+   "error": ""
+  },
+  "21": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.45,
+   "error": ""
+  },
+  "22": {
+   "rows": 12,
+   "ok": true,
+   "sec": 0.04,
+   "error": ""
+  },
+  "23": {
+   "rows": 9,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "24": {
+   "rows": 7,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "25": {
+   "rows": 17,
+   "ok": true,
+   "sec": 0.01,
+   "error": ""
+  },
+  "26": {
+   "rows": 1,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "27": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "28": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.06,
+   "error": ""
+  },
+  "29": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "30": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.08,
+   "error": ""
+  },
+  "31": {
+   "rows": 7,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "32": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.26,
+   "error": ""
+  },
+  "33": {
+   "rows": 5,
+   "ok": true,
+   "sec": 0.06,
+   "error": ""
+  },
+  "34": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "35": {
+   "rows": 10,
+   "ok": true,
+   "sec": 0.0,
+   "error": ""
+  },
+  "36": {
+   "rows": 10,
+   "ok": true,
+   "sec": 2.44,
+   "error": ""
+  },
+  "37": {
+   "rows": 5,
+   "ok": true,
+   "sec": 0.1,
+   "error": ""
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "seed": 42,
+ "n": 50,
+ "correct": 38,
+ "precision": 0.76,
+ "by_method": {
+  "overlap": {
+   "n": 12,
+   "precision": 1.0
+  },
+  "exact": {
+   "n": 30,
+   "precision": 0.7
+  },
+  "alias": {
+   "n": 8,
+   "precision": 0.625
+  }
+ },
+ "note": "manual judgement by an AI agent, strict on generic->specific variants; sampled from 226 linked ingredients, unweighted"
+}
