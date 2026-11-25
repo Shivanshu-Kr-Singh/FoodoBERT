@@ -2,8 +2,8 @@
 
 | Document | What it is |
 |---|---|
-| [Final report (PDF)](../report/FoodoBERT_BTP_Report.pdf) | Full B.Tech project report |
-| [Final slides (PPTX)](../reports/FoodoBERT_final_slides.pptx) | Presentation slides |
+| [Final report (PDF)](FoodoBERT_BTP_Report.pdf) | Full B.Tech project report |
+| [Final slides (PPTX)](FoodoBERT_final_slides.pptx) | Presentation slides |
 | [Architecture](architecture.md) | Plain-language tour of the system, with a diagram and a glossary |
 | [Model card](../MODEL_CARD.md) | What FoodoBERT-v1 is, its results and limits |
 | [Datasheet](../DATASHEET.md) | How the Recipe2M+ based corpus and labels were built |

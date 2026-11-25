@@ -56,7 +56,7 @@ FoodoBERT has two tracks that meet in one pipeline. The model track adapts a lan
 - The KG has 3,385,055 triples from a 20K-recipe sample. The neuro-symbolic loop reaches gold F1 0.6435 against 0.6297 for the plain loop (3 seeds).
 - The API answers in a median of 19 ms for extract and 25 ms for retrieve.
 
-Limits: the gold NER set is LLM-annotated and not human verified, model comparisons use a single seed, and a same-condition controlled comparison is future work. See the [model card](../MODEL_CARD.md) and [report](../report/FoodoBERT_BTP_Report.pdf).
+Limits: the gold NER set is LLM-annotated and not human verified, model comparisons use a single seed, and a same-condition controlled comparison is future work. See the [model card](../MODEL_CARD.md) and [report](FoodoBERT_BTP_Report.pdf).
 
 ## Results figures
 

@@ -93,8 +93,8 @@ Advisor: Prof. Ganesh Bhimanna Bagler, IIIT-Delhi.
 
 ## Documentation
 
-- [Project report (PDF)](report/FoodoBERT_BTP_Report.pdf)
-- [Final slides (PPTX)](reports/FoodoBERT_final_slides.pptx)
+- [Project report (PDF)](docs/FoodoBERT_BTP_Report.pdf)
+- [Final slides (PPTX)](docs/FoodoBERT_final_slides.pptx)
 - [Architecture](docs/architecture.md)
 - [Model card](MODEL_CARD.md)
 - [Datasheet](DATASHEET.md)
