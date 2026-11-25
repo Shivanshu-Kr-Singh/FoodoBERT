@@ -1,0 +1,40 @@
+# Phase 3 / P2 — FoodoBERT-v1 + MLM + ingredient-to-step grounding + replaced-ingredient detection
+#
+# The P2 arm. IDENTICAL stage to the P1 arms (data, data order, steps, MLM batch,
+# lr schedule, seed) with contrastive_weight 0 and the two P2 auxiliary losses on
+# (src/training/grounding.py). Its matched plain-MLM control is the existing
+# phase3_p1_foodobert_mlm_control run (same stage, MLM only), so no extra control
+# training is needed.
+
+name: p2_foodobert_grounding
+init_from: models/foodobert_v1
+output_dir: models/foodobert_p2_grounding
+contrastive_weight: 0.0
+grounding_weight: 1.0
+swap_weight: 1.0
+train_file: corpus/multiview/train.jsonl.gz
+val_file: corpus/multiview/val.jsonl.gz
+max_train_records: null
+mlm_weight: 1.0
+temperature: 0.05
+mask_same_title: true
+max_steps: 10000
+mlm_batch_size: 32
+mlm_micro_batch: 8
+mlm_max_length: 256
+mlm_probability: 0.15
+mask_replace_prob: 0.8
+random_replace_prob: 0.1
+contrastive_batch_size: 128
+contrastive_chunk: 32
+view_max_length: {title: 32, ingredients: 96, instructions: 192}
+learning_rate: 5.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_grad_norm: 1.0
+bf16: true
+seed: 42
+eval_every: 2000
+log_every: 100
+n_eval_mlm_docs: 1000
+n_eval_retrieval: 1000

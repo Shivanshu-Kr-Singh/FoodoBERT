@@ -1,0 +1,111 @@
+# FoodoBERT v2a — Week 9 Multi-Objective Culinary Pretraining
+# MLM (entity-salience masked) + contrastive multi-view alignment + Step
+# Order Prediction, on the ORIGINAL vocabulary (same special tokens as v1,
+# no expanded culinary vocabulary). Compare against v2b (expanded vocab) and
+# v1 (MLM-only) with everything else held fixed.
+#
+# Compute-matched against configs/week8_dapt.yaml (same corpus, max_length,
+# effective batch, epochs) per docs/compute_matched_protocol.md's Week-9
+# carve-out: the extra objectives are new PARAMETERS/heads, not more MLM
+# tokens, so the base MLM comparison with v1 stays fair. Verified by
+# MultiObjConfig.base_mlm_token_budget_matches().
+
+project:
+  name: foodobert_v2a
+  seed: 42
+  version: "1.0.0"
+
+model:
+  base_model: bert-base-uncased
+  special_tokens: ["[RECIPE]", "[INGREDIENT]", "[PROCESS]", "[INSTRUCTIONS]"]
+
+data:
+  # Same full corpus as v1 — the base MLM signal must be compute-matched.
+  corpus_dir: corpus/structured
+  train_file: corpus/structured/train.txt
+  val_file: corpus/structured/val.txt
+  variant: structured
+  max_length: 512
+
+multiview:
+  # Week-9 multi-view corpus (title/ingredients/ordered steps), built by
+  # src/corpus/multiview.py over the FULL dataset — same leakage-safe
+  # train/val split as the structured corpus above.
+  multiview_train_file: corpus/multiview/train.jsonl.gz
+  multiview_val_file: corpus/multiview/val.jsonl.gz
+  max_steps_per_sop_batch: 2
+
+mlm:
+  mlm_probability: 0.15
+  whole_word_masking: true
+
+entity_masking:
+  # Plan item 1: whole-entity span masking with salience weighting.
+  base_mlm_probability: 0.15        # non-entity tokens: identical to v1
+  entity_mlm_probability_max: 0.50  # highest-salience entity tokens
+  curriculum_final_progress: 1.0    # reach full entity bias by...
+  curriculum_warmup_fraction: 0.5   # ...50% of the way through training
+  salience_table_path: reports/week9_entity_salience_table.json
+
+objectives:
+  # Multi-task weighted sum (plan item 2's "multi-task loss" option, chosen
+  # over batch-alternation for a cleaner compute-matched accounting).
+  mlm_weight: 1.0
+  contrastive_weight: 0.5
+  sop_weight: 0.3
+  contrastive_temperature: 0.05
+  contrastive_projection_size: 256
+
+vocabulary:
+  use_expanded_vocab: false   # v2a: ORIGINAL vocabulary (see week9_v2b.yaml)
+
+training:
+  output_dir: models/foodobert_v2a
+  learning_rate: 5.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  num_train_epochs: 2          # identical to v1 — compute-matched
+  lr_scheduler_type: linear
+
+  # Smaller per-device batch than v1 (8->6): the contrastive objective's
+  # in-batch negatives increase the effective working set at the same
+  # nominal batch size (every example's embedding must be held for the
+  # pairwise similarity matrix), so VRAM headroom is tighter than Week 8's
+  # MLM-only run. Grad-accum raised to 6 to keep the SAME effective batch
+  # (36 vs v1's 32) would break compute-matching on step count at fixed
+  # epochs, so instead grad-accum is raised to keep batch*accum == 32.
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 8    # effective batch 32 — matches v1
+
+  bf16: true
+  fp16: false
+  gradient_checkpointing: false   # enable first if OOM (contrastive is memory-heavier than MLM-only)
+
+  save_steps: 2000
+  eval_steps: 2000
+  logging_steps: 100
+  save_total_limit: 3
+  evaluation_strategy: steps
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.0
+
+  dataloader_num_workers: 4
+  report_to: none
+  seed: 42
+
+eval:
+  sanity_prompts:
+    - "Add the [MASK] to the pan."
+    - "[MASK] the onions until golden."
+    - "Cut the [MASK] into small pieces."
+    - "Bake the [MASK] for 20 minutes."
+    - "Season with salt and [MASK]."
+
+paths:
+  reports_dir: reports
+  figures_dir: reports/figures

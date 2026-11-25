@@ -1,0 +1,36 @@
+# Week 10 — weak-label cuisine classification fine-tuning config.
+#
+# IDENTICAL values apply to every one of the 4 compared models (bert_base,
+# foodobert_v1, recipebert, cookbert) — this is the compute-matched
+# requirement for the cuisine task, same as NER.
+#
+# WEAK LABELS: there is no hand-verified gold cuisine test set. `label_set`
+# is the top-8 cuisines by weakly-labeled count among TRAIN-partition
+# recipes, computed by src.evaluation.cuisine_finetune.compute_label_set()
+# against the real corpus (see reports/week10_harness_progress.md):
+#   Italian 150098, Greek 146703, American 108716, Chinese 81599,
+#   Mexican 53466, Indian 31263, Thai 8974, French 7802   (Japanese 6627 is
+#   the 9th/excluded cuisine — the weak labeler only ever produces one of 9
+#   possible cuisines; "top 8" drops the smallest).
+#
+# `sample_seed` and `max_class_share` are not in the original task brief's
+# field list but both are necessary to make "deterministically-sampled" and
+# "cap any single class" well-defined (see CuisineFinetuneConfig's
+# docstring). `sample_seed` fixes WHICH recipes are sampled (shared by every
+# model and every one of the 3 training `seeds` below); `max_class_share`
+# caps any one class at 40% of n_train_recipes (not triggered at the default
+# n_train_recipes=100000 with the real class counts above -- natural Italian
+# share is ~25.7% -- but protects against a smaller n_train or a future,
+# more skewed corpus update).
+
+n_train_recipes: 100000
+n_eval_recipes: 5000
+label_set: [Italian, Greek, American, Chinese, Mexican, Indian, Thai, French]
+sample_seed: 42
+max_class_share: 0.4
+num_train_epochs: 2
+learning_rate: 3.0e-5
+per_device_train_batch_size: 16
+max_length: 256
+seeds: [42, 43, 44]
+eval_batch_size: 32

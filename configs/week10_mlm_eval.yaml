@@ -1,0 +1,23 @@
+# Week 10 — masked-LM perplexity/accuracy eval config (no fine-tuning).
+#
+# IDENTICAL values apply to every one of the 4 compared models. Each model
+# uses its OWN tokenizer/vocab here (no shared-vocab assumption).
+#
+# max_length=256 is shorter than FoodoBERT-v1's own 512 DAPT training length
+# (models/foodobert_v1/training_metadata.json) -- chosen so every model,
+# including CookBERT's smaller native training length, sees a comparable
+# context window. These numbers are a fair CROSS-MODEL comparison at 256
+# tokens, not any one model's own best achievable score; the report must
+# say so explicitly.
+#
+# Not in the original task brief's "Done when" checklist (only the NER and
+# cuisine YAMLs are required there), added anyway for consistency with
+# those two and so notebooks/10_model_comparison.py can load all 3 the same
+# way.
+
+n_eval_docs: 2000
+max_length: 256
+mask_seed: 42
+mlm_probability: 0.15
+whole_word_masking: true
+eval_batch_size: 16

@@ -1,0 +1,42 @@
+# Phase 1 / E3 — CookBERT FoodBase 5-scheme NER, CookBERT's EXACT protocol.
+#
+# These values follow CookBERT's own run_ner.py hyperparameters (read from the
+# public repo's run_ner.ipynb invocation): 10-fold CV over the 1,000-recipe
+# pre-shuffled FoodBase file (contiguous 10% slices), 15 epochs, lr 2e-5,
+# EFFECTIVE batch 32, seed 42, dynamic padding, seqeval overall metrics. The
+# EFFECTIVE batch (per_device x grad-accum) and every protocol-defining value
+# are held fixed; this file documents the protocol, it is not a tuning surface.
+#
+# Two MEMORY-ONLY adjustments vs CookBERT's literal config, forced by the
+# shared GPU (~6.5 GB free in practice, not CookBERT's dedicated Colab GPU).
+# Neither changes the effective batch or the optimisation:
+#   * per_device_train_batch_size 16 -> 8, gradient_accumulation_steps 2 -> 4:
+#     identical effective batch (32), ~half the activation memory. A first
+#     unbounded run OOM'd on this GPU (CUDA OOM with ~21 MiB free); this gives
+#     headroom.
+#   * max_seq_length null -> 512: CookBERT left it unbounded, which makes a
+#     dynamically-padded batch spike to the longest member. FoodBase recipes
+#     are short (mean 107 words, p95 230, max 400 -> ~<=550 subwords), so a 512
+#     cap truncates essentially nothing (near-lossless) while bounding the
+#     worst-case batch. This is the ONLY deviation from CookBERT's literal
+#     setting and must be noted in the report.
+#
+# Scope (session brief): FoodBase 5-scheme NER ONLY — Cookversational and DoQA
+# are skipped to save GPU time. Run FoodoBERT-v1 and bert-base-uncased (the
+# latter as a calibration check that this environment reproduces CookBERT's
+# published BERT row before any FoodoBERT win is trusted); optionally recipebert.
+
+k_folds: 10
+schemes:
+  - food-classification
+  - foodon
+  - hansard-parent
+  - hansard-closest
+  - snomedct
+num_train_epochs: 15
+learning_rate: 2.0e-5
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 4
+seed: 42
+max_seq_length: 512
+eval_batch_size: 16

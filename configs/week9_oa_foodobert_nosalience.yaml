@@ -1,0 +1,48 @@
+# Week 9 / Order-Aware FoodoBERT — A3 A1 without salience masking
+# Shares every stage field with configs/phase3_p1_foodobert_contrastive.yaml
+# (checked by check_arms_matched); only method switches, name, init_from and
+# output_dir differ.
+name: w9_oa_a3_nosalience
+init_from: models/foodobert_v1
+output_dir: models/foodobert_oa_a3_nosalience
+contrastive_weight: 1.0
+salience_masking: false
+salience_table: reports/week9_entity_salience_table.json
+entity_mlm_probability_max: 0.5
+curriculum_fraction: 0.5
+ingredient_shuffle: true
+ingredient_invariance: true
+order_hard_negatives: true
+hn_min_steps: 4
+hn_min_kendall: 0.5
+sop_weight: 0.3
+sop_pairs: 32
+sop_max_length: 128
+sop_soft_independent: true
+
+train_file: corpus/multiview/train.jsonl.gz
+val_file: corpus/multiview/val.jsonl.gz
+max_train_records: null
+mlm_weight: 1.0
+temperature: 0.05
+mask_same_title: true
+max_steps: 10000
+mlm_batch_size: 32
+mlm_micro_batch: 8
+mlm_max_length: 256
+mlm_probability: 0.15
+mask_replace_prob: 0.8
+random_replace_prob: 0.1
+contrastive_batch_size: 128
+contrastive_chunk: 32
+view_max_length: {title: 32, ingredients: 96, instructions: 192}
+learning_rate: 5.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_grad_norm: 1.0
+bf16: true
+seed: 42
+eval_every: 2000
+log_every: 100
+n_eval_mlm_docs: 1000
+n_eval_retrieval: 1000

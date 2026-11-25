@@ -1,0 +1,22 @@
+# Week 10 — culinary NER fine-tuning config.
+#
+# IDENTICAL values apply to every one of the 4 compared models (bert_base,
+# foodobert_v1, recipebert, cookbert) — this is the compute-matched
+# requirement for the NER task. The only thing that differs between runs is
+# the model/tokenizer itself (src/evaluation/ner_finetune.py asserts this by
+# construction: every run reads this same file).
+#
+# `silver_seed` controls ONLY which 100,000 of the 1,000,000 silver sentences
+# are sampled (src.evaluation.ner_finetune.sample_silver_sentence_ids) — this
+# sampled SET is shared by every model and every one of the 3 training
+# `seeds` below, so the 3-seed average reflects training-run variance, not
+# "which sentences it happened to see".
+
+n_train_sentences: 100000
+silver_seed: 42
+num_train_epochs: 3
+learning_rate: 3.0e-5
+per_device_train_batch_size: 16
+max_length: 128
+seeds: [42, 43, 44]
+eval_batch_size: 32

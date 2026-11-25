@@ -1,0 +1,86 @@
+# Phase 3 / P0 — pretraining HYGIENE arm (continue from FoodoBERT-v1).
+#
+# The research report's P0: a short continuation of FoodoBERT-v1 that fixes the
+# three Week-8 defects it identified, and is the prerequisite + baseline for the
+# P1 (contrastive) and P2 (grounding) arms.
+#
+# The three hygiene fixes vs Week 8 (see src/training/{data,pretrain}.py):
+#   1. init_from: models/foodobert_v1   — continue from v1, not bert-base.
+#   2. dynamic_padding: true            — pad each batch to its longest member,
+#      not every doc to 512 (~3x less compute; avg doc ~172 tokens).
+#   3. proper 80/10/10 masking          — whole_word_masking FALSE +
+#      mask_replace_prob 0.8 / random_replace_prob 0.1. Week 8 used
+#      whole_word_masking=true, which forces 100% [MASK] in Transformers 5.x
+#      (verified on the 5.20.2 server). Devlin's ablation lost ~0.5-0.9 NER F1
+#      from 100%-[MASK] vs 80/10/10.
+#
+# Matched against configs/phase3_p0_control.yaml (IDENTICAL step budget, data,
+# effective batch, lr, warmup, seed; ONLY the three hygiene fixes differ) so any
+# P0 gain is attributable to hygiene, not extra training. Validate on a small
+# val subset via --max-val-docs (the brief's "validate on a small subset").
+
+project:
+  name: foodobert_p0_hygiene
+  seed: 42
+  version: "3.0.0-p0"
+
+model:
+  base_model: bert-base-uncased          # ignored when init_from is set
+  special_tokens: ["[RECIPE]", "[INGREDIENT]", "[PROCESS]", "[INSTRUCTIONS]"]
+  init_from: models/foodobert_v1         # continue FoodoBERT-v1
+
+data:
+  corpus_dir: corpus/structured
+  train_file: corpus/structured/train.txt
+  val_file: corpus/structured/val.txt
+  variant: structured
+  max_length: 512                        # truncation cap; dynamic padding keeps real lengths
+  dynamic_padding: true                  # P0 fix 2
+
+mlm:
+  mlm_probability: 0.15
+  whole_word_masking: false              # required for 80/10/10 (P0 fix 3)
+  mask_replace_prob: 0.8                 # 80% [MASK]
+  random_replace_prob: 0.1               # 10% random, 10% kept
+
+training:
+  output_dir: models/foodobert_p0_hygiene
+  learning_rate: 5.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  num_train_epochs: 2                    # ignored: max_steps governs
+  max_steps: 25000                       # fixed, matched continuation budget
+  lr_scheduler_type: linear
+
+  # Shared-GPU profile: effective batch = 8 x 4 = 32 (same as Week 8).
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4
+  bf16: true
+  fp16: false
+  gradient_checkpointing: false
+
+  save_steps: 5000
+  eval_steps: 5000
+  logging_steps: 100
+  save_total_limit: 2
+  evaluation_strategy: steps
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+  early_stopping_patience: 10            # effectively off for a fixed-step run
+  early_stopping_threshold: 0.0
+  dataloader_num_workers: 4
+  report_to: none
+  seed: 42
+
+eval:
+  sanity_prompts:
+    - "Add the [MASK] to the pan."
+    - "[MASK] the onions until golden."
+    - "Cut the [MASK] into small pieces."
+    - "Season with salt and [MASK]."
+
+paths:
+  reports_dir: reports
+  figures_dir: reports/figures

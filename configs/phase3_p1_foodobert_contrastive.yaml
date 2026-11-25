@@ -1,0 +1,41 @@
+# Phase 3 / P1 — FoodoBERT-v1 + MLM + contrastive (the method)
+#
+# One of four arms sharing an IDENTICAL stage (data, data order, step budget,
+# batches, lr schedule, view lengths, temperature); only name / init_from /
+# output_dir / contrastive_weight differ (enforced by check_arms_matched).
+#   foodobert_contrastive  FoodoBERT-v1 + MLM + InfoNCE     (the method)
+#   foodobert_mlm_control  FoodoBERT-v1 + MLM only           (matched plain-MLM control)
+#   cookbert_contrastive   CookBERT     + MLM + InfoNCE     (contrastive baseline)
+#   bertbase_contrastive   bert-base    + MLM + InfoNCE     (contrastive baseline)
+# See src/training/contrastive_pretrain.py for the design.
+
+name: p1_foodobert_contrastive
+init_from: models/foodobert_v1
+output_dir: models/foodobert_p1_contrastive
+contrastive_weight: 1.0
+train_file: corpus/multiview/train.jsonl.gz
+val_file: corpus/multiview/val.jsonl.gz
+max_train_records: null
+mlm_weight: 1.0
+temperature: 0.05
+mask_same_title: true
+max_steps: 10000
+mlm_batch_size: 32
+mlm_micro_batch: 8
+mlm_max_length: 256
+mlm_probability: 0.15
+mask_replace_prob: 0.8
+random_replace_prob: 0.1
+contrastive_batch_size: 128
+contrastive_chunk: 32
+view_max_length: {title: 32, ingredients: 96, instructions: 192}
+learning_rate: 5.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_grad_norm: 1.0
+bf16: true
+seed: 42
+eval_every: 2000
+log_every: 100
+n_eval_mlm_docs: 1000
+n_eval_retrieval: 1000

@@ -1,0 +1,29 @@
+# Phase 1 / E2 — few-shot gold-NER learning-curve config.
+#
+# Grouped k-fold CV over the 1,000-sentence gold test set
+# (annotations/culinary_ner/gold/gold_test_v1.jsonl), grouped by recipe_id so
+# the 3 recipes that contributed 2 sentences never straddle a fold boundary
+# (train/test leakage). At each training-set SIZE the model is fine-tuned on a
+# seeded subsample of the fold's train pool and scored on the held-out fold;
+# the learning curve is the mean±std of gold span-F1 over (folds x seeds) at
+# each size.
+#
+# Trimmed per the session brief: 3 sizes, 2 seeds (the research report's E2
+# suggested up to 5 sizes / 3 seeds; cut to save GPU time). All 4 models are
+# run under the SAME folds and SAME subsamples — only the model/tokenizer
+# differs — so a size's cross-model gap is attributable to the model.
+#
+# num_train_epochs is deliberately higher than the Week-10 silver run's 3:
+# few-shot fine-tuning on 100-800 sentences needs more passes to converge and
+# its seed variance is large (research report F2). k=5 gives ~200 test / ~800
+# train-pool sentences per fold, so size 800 uses almost the whole pool.
+
+k_folds: 5
+train_sizes: [100, 300, 800]
+seeds: [42, 43]
+fold_seed: 42
+num_train_epochs: 10
+learning_rate: 3.0e-5
+per_device_train_batch_size: 16
+max_length: 128
+eval_batch_size: 32

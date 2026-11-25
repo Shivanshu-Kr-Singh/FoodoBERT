@@ -1,0 +1,63 @@
+# FoodoBERT Default Configuration
+# Override per-experiment by creating configs/experiment_name.yaml
+
+project:
+  name: foodobert
+  seed: 42
+  version: "0.1.0"
+
+data:
+  dataset_dir: dataset
+  dataset_file: full_dataset.csv
+  # Source filter: null = use all, "Recipes1M" = only Recipe1M+ subset, "Gathered" = only gathered
+  source_filter: null
+  # Split ratios (we create our own since RecipeNLG has no official splits)
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+
+corpus:
+  dir: corpus/structured
+  # Decided in Week 4: smallest of 128/256/512 covering >=95% of the primary
+  # (structured) variant in full. 512 covers 97.85%; only 2.15% overflow, so a
+  # standard BERT backbone suffices (no long-context ModernBERT needed).
+  max_length: 512
+  # Corpus variant: instructions_only | recipe_full | structured
+  # Primary chosen in Week 4: structured (highest blended coverage+richness+length score).
+  variant: structured
+
+model:
+  base_model: bert-base-uncased
+  # Alternatives to evaluate:
+  # - bert-base-cased
+  # - answerdotai/ModernBERT-base
+
+training:
+  learning_rate: 5.0e-5
+  batch_size: 16
+  epochs: 3
+  max_length: 256
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  fp16: false  # Set true on CUDA GPU server
+  bf16: false  # Set true on Ampere+ GPUs
+  gradient_accumulation_steps: 4
+  save_steps: 1000
+  eval_steps: 500
+  logging_steps: 100
+
+mlm:
+  # Masking probability
+  mlm_probability: 0.15
+  # Entity-salience masking (Week 9)
+  entity_mask_boost: 1.5  # multiplier for culinary entity tokens
+  whole_word_masking: true
+
+evaluation:
+  seeds: [42, 123, 456]  # Multiple seeds for significance
+  batch_size: 32
+
+paths:
+  models_dir: models
+  experiments_dir: experiments
+  reports_dir: reports

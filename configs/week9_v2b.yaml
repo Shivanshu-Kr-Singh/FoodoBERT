@@ -1,0 +1,99 @@
+# FoodoBERT v2b — Week 9 Multi-Objective Culinary Pretraining
+# Identical to week9_v2a.yaml (same objectives, same compute budget) except
+# for ONE deliberate difference: the EXPANDED culinary vocabulary from the
+# Week-5 tokenizer-expansion study (mean-subword init), per plan item 4
+# ("v2b: same objectives with expanded culinary vocabulary"). Comparing v2a
+# vs v2b in isolation (everything else identical) is how the plan's "let
+# results decide which is better" is actually answered.
+
+project:
+  name: foodobert_v2b
+  seed: 42
+  version: "1.0.0"
+
+model:
+  base_model: bert-base-uncased
+  special_tokens: ["[RECIPE]", "[INGREDIENT]", "[PROCESS]", "[INSTRUCTIONS]"]
+
+data:
+  corpus_dir: corpus/structured
+  train_file: corpus/structured/train.txt
+  val_file: corpus/structured/val.txt
+  variant: structured
+  max_length: 512
+
+multiview:
+  multiview_train_file: corpus/multiview/train.jsonl.gz
+  multiview_val_file: corpus/multiview/val.jsonl.gz
+  max_steps_per_sop_batch: 2
+
+mlm:
+  mlm_probability: 0.15
+  whole_word_masking: true
+
+entity_masking:
+  base_mlm_probability: 0.15
+  entity_mlm_probability_max: 0.50
+  curriculum_final_progress: 1.0
+  curriculum_warmup_fraction: 0.5
+  salience_table_path: reports/week9_entity_salience_table.json
+
+objectives:
+  mlm_weight: 1.0
+  contrastive_weight: 0.5
+  sop_weight: 0.3
+  contrastive_temperature: 0.05
+  contrastive_projection_size: 256
+
+vocabulary:
+  # v2b's one deliberate difference from v2a: the expanded culinary
+  # vocabulary (2,000 added tokens, mean-subword initialized), produced in
+  # Week 5 (src/tokenization/expansion.py) over the full corpus's actual
+  # value_score ranking — not re-derived here.
+  use_expanded_vocab: true
+  expanded_tokens_manifest: tokenizer/culinary_vocab/expanded/added_tokens.json
+  expanded_init_embeddings: tokenizer/culinary_vocab/expanded/init_embeddings.npy
+
+training:
+  output_dir: models/foodobert_v2b
+  learning_rate: 5.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  num_train_epochs: 2
+  lr_scheduler_type: linear
+
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 8    # effective batch 32 — matches v1 and v2a
+
+  bf16: true
+  fp16: false
+  gradient_checkpointing: false
+
+  save_steps: 2000
+  eval_steps: 2000
+  logging_steps: 100
+  save_total_limit: 3
+  evaluation_strategy: steps
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.0
+
+  dataloader_num_workers: 4
+  report_to: none
+  seed: 42
+
+eval:
+  sanity_prompts:
+    - "Add the [MASK] to the pan."
+    - "[MASK] the onions until golden."
+    - "Cut the [MASK] into small pieces."
+    - "Bake the [MASK] for 20 minutes."
+    - "Season with salt and [MASK]."
+
+paths:
+  reports_dir: reports
+  figures_dir: reports/figures

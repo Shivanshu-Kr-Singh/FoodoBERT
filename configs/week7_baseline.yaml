@@ -1,0 +1,86 @@
+# FoodoBERT — Week 7 BASELINE config (compute-matched control arm)
+#
+# This trains the HONEST BASELINE that FoodoBERT-v1 (Week 8) must beat:
+# bert-base-uncased continued with the SAME MLM objective, on the SAME
+# full culinary corpus, for the SAME token budget. The ONLY difference from
+# week8_dapt.yaml is bookkeeping (output dir + name) — everything that affects
+# compute is identical, so any Week-10 gain is attributable to the model, not
+# to extra data/steps (the "compute-matched protocol", Week 7 task 5).
+#
+# Why a trained baseline (not just stock bert-base-uncased)? Stock BERT has
+# never seen the [RECIPE]/[INGREDIENT]/[PROCESS]/[INSTRUCTIONS] special tokens
+# and is not continued on culinary text, so comparing against it alone would
+# confound "domain data" with "more training". Training this control for the
+# same budget isolates the effect of FoodoBERT's objectives.
+#
+# NOTE: whether this control is literally re-trained, or stock bert-base-uncased
+# is used as the zero-adaptation reference, is a protocol choice recorded in
+# docs/compute_matched_protocol.md. Both are compute-documented.
+#
+# Runs on the lab GPU server over the FULL corpus (1,782,865 train docs). Same
+# scenario-A/B batch guidance as Week 8 (see docs/week8_time_estimate.md).
+
+project:
+  name: foodobert_baseline
+  seed: 42
+  version: "1.0.0"
+
+model:
+  base_model: bert-base-uncased
+  # Same four structural tokens so the baseline and FoodoBERT share a tokenizer
+  # and vocabulary size — a fair comparison.
+  special_tokens: ["[RECIPE]", "[INGREDIENT]", "[PROCESS]", "[INSTRUCTIONS]"]
+
+data:
+  # Identical corpus to Week 8 — the FULL structured training corpus.
+  corpus_dir: corpus/structured
+  train_file: corpus/structured/train.txt
+  val_file: corpus/structured/val.txt
+  variant: structured
+  max_length: 512            # identical to Week 8
+
+mlm:
+  mlm_probability: 0.15      # identical
+  whole_word_masking: true   # identical
+
+training:
+  output_dir: models/baseline_bert
+  learning_rate: 5.0e-5      # identical
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  num_train_epochs: 2        # identical token budget
+  lr_scheduler_type: linear
+
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4   # effective batch 32 — identical to Week 8
+
+  bf16: true
+  fp16: false
+  gradient_checkpointing: false
+
+  save_steps: 2000
+  eval_steps: 2000
+  logging_steps: 100
+  save_total_limit: 3
+  evaluation_strategy: steps
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.0
+
+  dataloader_num_workers: 4
+  report_to: none
+  seed: 42
+
+eval:
+  sanity_prompts:
+    - "Add the [MASK] to the pan."
+    - "[MASK] the onions until golden."
+    - "Cut the [MASK] into small pieces."
+
+paths:
+  reports_dir: reports
+  figures_dir: reports/figures

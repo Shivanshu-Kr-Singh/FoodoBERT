@@ -1,0 +1,85 @@
+# FoodoBERT v1 — Week 8 Domain-Adaptive Pretraining (DAPT) config
+# Straight Masked-Language-Modeling continued-pretraining of bert-base-uncased
+# on the Week-4 primary culinary corpus (structured variant).
+#
+# Training is run on the lab GPU server (RTX PRO 5000 Blackwell, 48 GB). The
+# two batch profiles below reflect docs/week8_time_estimate.md:
+#   * scenario A (GPU free):   per_device_batch 32
+#   * scenario B (GPU shared): per_device_batch 8 + grad-accum 4  (default here)
+# Both give effective batch 32 so results are comparable.
+
+project:
+  name: foodobert_v1_dapt
+  seed: 42
+  version: "1.0.0"
+
+model:
+  base_model: bert-base-uncased
+  # Four structural tokens added in Week 4; the embedding matrix is resized and
+  # the new rows mean-initialised (see Week 5 expansion manifest, optional).
+  special_tokens: ["[RECIPE]", "[INGREDIENT]", "[PROCESS]", "[INSTRUCTIONS]"]
+
+data:
+  # Week-4 primary corpus (one document per line, ending in [SEP]).
+  corpus_dir: corpus/structured
+  train_file: corpus/structured/train.txt
+  val_file: corpus/structured/val.txt
+  variant: structured
+  # Decided in Week 4: 512 covers 97.86% of the primary variant in full.
+  max_length: 512
+
+mlm:
+  mlm_probability: 0.15        # standard BERT masking rate
+  whole_word_masking: true     # mask whole words, not word-pieces
+  # Dynamic masking (RoBERTa-style): a fresh mask each epoch. This is the
+  # default behaviour of DataCollatorForLanguageModeling (re-masks per batch).
+
+training:
+  output_dir: models/foodobert_v1
+  learning_rate: 5.0e-5
+  warmup_ratio: 0.1            # linear warmup over 10% of steps
+  weight_decay: 0.01
+  num_train_epochs: 2          # start with 2; extend to 3 if val loss still falling
+  lr_scheduler_type: linear
+
+  # Shared-GPU default (scenario B). Effective batch = 8 * 4 = 32.
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4
+
+  # Precision: Blackwell is Ampere+; bf16 is native and preferred.
+  bf16: true
+  fp16: false
+  gradient_checkpointing: false   # enable if OOM at ~10 GB free (slower, less VRAM)
+
+  # Checkpoint / eval cadence — frequent so an interrupted shared-GPU run can
+  # resume with minimal lost work (see week8_time_estimate.md).
+  save_steps: 2000
+  eval_steps: 2000
+  logging_steps: 100
+  save_total_limit: 3             # keep last 3 + best, prune the rest
+  evaluation_strategy: steps
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+
+  # Early stopping if validation loss plateaus.
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.0
+
+  dataloader_num_workers: 4
+  report_to: none                 # set to "wandb"/"mlflow" if tracking is set up
+  seed: 42
+
+eval:
+  # Qualitative MLM sanity-check prompts (not the final evaluation).
+  sanity_prompts:
+    - "Add the [MASK] to the pan."
+    - "[MASK] the onions until golden."
+    - "Cut the [MASK] into small pieces."
+    - "Bake the [MASK] for 20 minutes."
+    - "Season with salt and [MASK]."
+
+paths:
+  reports_dir: reports
+  figures_dir: reports/figures
