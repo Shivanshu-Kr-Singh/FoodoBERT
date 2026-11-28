@@ -11,7 +11,7 @@ Full title: *FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based
 <!-- Replace demo.gif with a screen recording of the Streamlit demo, or with a screenshot of the KG viewer (save it in docs/images/ and update the path). -->
 ![demo](demo.gif)
 
-**Live demo:** [placeholder: add the streamlit.app link here after deploying `demo/`, see `demo/DEPLOY_STREAMLIT.md`. It will be hosted on Streamlit Community Cloud and runs the rule-based extractor.]
+**Live demo:** https://foodobert-demo.streamlit.app/
 
 ![System overview](docs/images/architecture_overview.png)
 
