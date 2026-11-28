@@ -1,0 +1,5 @@
+streamlit>=1.67.0
+rdflib>=7.0
+pyvis>=0.3.2
+numpy>=1.26
+pandas>=2.0

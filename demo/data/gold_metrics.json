@@ -1,0 +1,69 @@
+{
+ "model": "foodobert_v1",
+ "n_train": 2000,
+ "epochs": 1,
+ "seconds": 87.4,
+ "micro_f1": 0.6114,
+ "metrics": {
+  "per_label": {
+   "INGREDIENT": {
+    "precision": 0.8988,
+    "recall": 0.531,
+    "f1": 0.6676,
+    "tp": 728,
+    "fp": 82,
+    "fn": 643,
+    "support": 1371
+   },
+   "PROCESS": {
+    "precision": 0.6213,
+    "recall": 0.5318,
+    "f1": 0.573,
+    "tp": 561,
+    "fp": 342,
+    "fn": 494,
+    "support": 1055
+   },
+   "STATE": {
+    "precision": 0.4478,
+    "recall": 0.2609,
+    "f1": 0.3297,
+    "tp": 30,
+    "fp": 37,
+    "fn": 85,
+    "support": 115
+   },
+   "UTENSIL": {
+    "precision": 0.6685,
+    "recall": 0.5714,
+    "f1": 0.6162,
+    "tp": 240,
+    "fp": 119,
+    "fn": 180,
+    "support": 420
+   }
+  },
+  "micro": {
+   "precision": 0.7288,
+   "recall": 0.5265,
+   "f1": 0.6114,
+   "tp": 1559,
+   "fp": 580,
+   "fn": 1402,
+   "support": 2961
+  },
+  "macro": {
+   "precision": 0.6591,
+   "recall": 0.4738,
+   "f1": 0.5466,
+   "labels": [
+    "INGREDIENT",
+    "PROCESS",
+    "STATE",
+    "UTENSIL"
+   ]
+  },
+  "n_sentences": 1000,
+  "token_accuracy": 0.8467
+ }
+}

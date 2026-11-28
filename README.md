@@ -11,7 +11,7 @@ Full title: *FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based
 <!-- Replace demo.gif with a screen recording of the Streamlit demo, or with a screenshot of the KG viewer (save it in docs/images/ and update the path). -->
 ![demo](demo.gif)
 
-**Live demo:** <add link here, e.g. Hugging Face Space or Streamlit Cloud>
+**Live demo:** [placeholder: add the streamlit.app link here after deploying `demo/`, see `demo/DEPLOY_STREAMLIT.md`. It will be hosted on Streamlit Community Cloud and runs the rule-based extractor.]
 
 ![System overview](docs/images/architecture_overview.png)
 
@@ -47,6 +47,7 @@ All numbers come from [`evaluation/final_results.md`](evaluation/final_results.m
 PyTorch, Hugging Face Transformers, rdflib, owlready2 / HermiT, pySHACL, PyKEEN (optional GPU extra), FastAPI, Streamlit.
 ## Run it locally
 Needs Python 3.10+. Java is needed only for the reasoner step. Steps 1 to 5 use the light dependencies (no torch) and work on a fresh clone without any model weights.
+For a lightweight demo without torch, see [`demo/`](demo/) (`cd demo && pip install -r requirements.txt && streamlit run app.py`).
 1. Clone the repo.
 ```bash
 git clone https://github.com/Shivanshu-Kr-Singh/FoodoBERT.git

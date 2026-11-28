@@ -1,0 +1,599 @@
+{
+ "terms": [
+  {
+   "canonical_term": "bake",
+   "category": "dry_heat",
+   "surface_forms": "bake, baked, baking",
+   "confidence": "high",
+   "corpus_count": 1682280
+  },
+  {
+   "canonical_term": "stir",
+   "category": "mixing",
+   "surface_forms": "stir, stirred, stirring",
+   "confidence": "high",
+   "corpus_count": 1517070
+  },
+  {
+   "canonical_term": "mix",
+   "category": "mixing",
+   "surface_forms": "mix, mixed, mixing",
+   "confidence": "high",
+   "corpus_count": 1434248
+  },
+  {
+   "canonical_term": "serve",
+   "category": "finishing",
+   "surface_forms": "serve, served, serving",
+   "confidence": "high",
+   "corpus_count": 938949
+  },
+  {
+   "canonical_term": "combine",
+   "category": "mixing",
+   "surface_forms": "combine, combined, combining",
+   "confidence": "high",
+   "corpus_count": 827286
+  },
+  {
+   "canonical_term": "brown",
+   "category": "dry_heat",
+   "surface_forms": "brown, browned, browning",
+   "confidence": "high",
+   "corpus_count": 716944
+  },
+  {
+   "canonical_term": "cool",
+   "category": "finishing",
+   "surface_forms": "cool, cooled, cooling",
+   "confidence": "high",
+   "corpus_count": 662320
+  },
+  {
+   "canonical_term": "boil",
+   "category": "moist_heat",
+   "surface_forms": "boil, boiled, boiling",
+   "confidence": "high",
+   "corpus_count": 642862
+  },
+  {
+   "canonical_term": "flour",
+   "category": "preparation",
+   "surface_forms": "flour",
+   "confidence": "high",
+   "corpus_count": 638943
+  },
+  {
+   "canonical_term": "cream",
+   "category": "mixing",
+   "surface_forms": "cream",
+   "confidence": "high",
+   "corpus_count": 629824
+  },
+  {
+   "canonical_term": "beat",
+   "category": "mixing",
+   "surface_forms": "beat, beaten, beating",
+   "confidence": "high",
+   "corpus_count": 503013
+  },
+  {
+   "canonical_term": "sprinkle",
+   "category": "preparation",
+   "surface_forms": "sprinkle, sprinkled",
+   "confidence": "high",
+   "corpus_count": 483814
+  },
+  {
+   "canonical_term": "preheat",
+   "category": "preparation",
+   "surface_forms": "preheat, preheated",
+   "confidence": "high",
+   "corpus_count": 434998
+  },
+  {
+   "canonical_term": "simmer",
+   "category": "moist_heat",
+   "surface_forms": "simmer, simmered, simmering",
+   "confidence": "high",
+   "corpus_count": 410054
+  },
+  {
+   "canonical_term": "drain",
+   "category": "preparation",
+   "surface_forms": "drain, drained, draining",
+   "confidence": "high",
+   "corpus_count": 396716
+  },
+  {
+   "canonical_term": "season",
+   "category": "preparation",
+   "surface_forms": "season, seasoned, seasoning",
+   "confidence": "high",
+   "corpus_count": 341059
+  },
+  {
+   "canonical_term": "blend",
+   "category": "mixing",
+   "surface_forms": "blend, blended, blending",
+   "confidence": "high",
+   "corpus_count": 335254
+  },
+  {
+   "canonical_term": "grease",
+   "category": "preparation",
+   "surface_forms": "grease, greased",
+   "confidence": "high",
+   "corpus_count": 302400
+  },
+  {
+   "canonical_term": "whisk",
+   "category": "mixing",
+   "surface_forms": "whisk, whisked, whisking",
+   "confidence": "high",
+   "corpus_count": 275332
+  },
+  {
+   "canonical_term": "slice",
+   "category": "cutting",
+   "surface_forms": "slice, sliced, slicing",
+   "confidence": "high",
+   "corpus_count": 268045
+  },
+  {
+   "canonical_term": "chop",
+   "category": "cutting",
+   "surface_forms": "chop, chopped, chopping",
+   "confidence": "high",
+   "corpus_count": 252642
+  },
+  {
+   "canonical_term": "coat",
+   "category": "preparation",
+   "surface_forms": "coat, coated, coating",
+   "confidence": "high",
+   "corpus_count": 247961
+  },
+  {
+   "canonical_term": "sauté",
+   "category": "fat_cooking",
+   "surface_forms": "saute, sauteed, sauté",
+   "confidence": "high",
+   "corpus_count": 240531
+  },
+  {
+   "canonical_term": "refrigerate",
+   "category": "finishing",
+   "surface_forms": "refrigerate, refrigerated, refrigerating",
+   "confidence": "high",
+   "corpus_count": 235244
+  },
+  {
+   "canonical_term": "chill",
+   "category": "finishing",
+   "surface_forms": "chill, chilled, chilling",
+   "confidence": "high",
+   "corpus_count": 233140
+  },
+  {
+   "canonical_term": "reduce",
+   "category": "heat_control",
+   "surface_forms": "reduce, reduced, reducing",
+   "confidence": "high",
+   "corpus_count": 229695
+  },
+  {
+   "canonical_term": "toss",
+   "category": "mixing",
+   "surface_forms": "toss, tossed, tossing",
+   "confidence": "high",
+   "corpus_count": 226330
+  },
+  {
+   "canonical_term": "fry",
+   "category": "fat_cooking",
+   "surface_forms": "fried, fry, frying",
+   "confidence": "high",
+   "corpus_count": 201278
+  },
+  {
+   "canonical_term": "grill",
+   "category": "dry_heat",
+   "surface_forms": "grill, grilled, grilling",
+   "confidence": "high",
+   "corpus_count": 184113
+  },
+  {
+   "canonical_term": "fold",
+   "category": "mixing",
+   "surface_forms": "fold, folded, folding",
+   "confidence": "high",
+   "corpus_count": 178062
+  },
+  {
+   "canonical_term": "whip",
+   "category": "mixing",
+   "surface_forms": "whip, whipped, whipping",
+   "confidence": "high",
+   "corpus_count": 165965
+  },
+  {
+   "canonical_term": "roast",
+   "category": "dry_heat",
+   "surface_forms": "roast, roasted, roasting",
+   "confidence": "high",
+   "corpus_count": 146846
+  },
+  {
+   "canonical_term": "plate",
+   "category": "finishing",
+   "surface_forms": "plate, plated",
+   "confidence": "high",
+   "corpus_count": 144604
+  },
+  {
+   "canonical_term": "garnish",
+   "category": "finishing",
+   "surface_forms": "garnish, garnished, garnishing",
+   "confidence": "high",
+   "corpus_count": 129888
+  },
+  {
+   "canonical_term": "press",
+   "category": "texture",
+   "surface_forms": "press, pressed",
+   "confidence": "high",
+   "corpus_count": 129848
+  },
+  {
+   "canonical_term": "line",
+   "category": "preparation",
+   "surface_forms": "line, lined",
+   "confidence": "high",
+   "corpus_count": 125463
+  },
+  {
+   "canonical_term": "freeze",
+   "category": "finishing",
+   "surface_forms": "freeze, freezing, frozen",
+   "confidence": "high",
+   "corpus_count": 121213
+  },
+  {
+   "canonical_term": "grind",
+   "category": "texture",
+   "surface_forms": "grind, grinding, ground",
+   "confidence": "high",
+   "corpus_count": 118906
+  },
+  {
+   "canonical_term": "peel",
+   "category": "cutting",
+   "surface_forms": "peel, peeled, peeling",
+   "confidence": "high",
+   "corpus_count": 118268
+  },
+  {
+   "canonical_term": "rest",
+   "category": "finishing",
+   "surface_forms": "rest, rested, resting",
+   "confidence": "high",
+   "corpus_count": 113854
+  },
+  {
+   "canonical_term": "thicken",
+   "category": "heat_control",
+   "surface_forms": "thicken, thickened, thickening",
+   "confidence": "high",
+   "corpus_count": 104547
+  },
+  {
+   "canonical_term": "sift",
+   "category": "texture",
+   "surface_forms": "sift, sifted, sifting",
+   "confidence": "high",
+   "corpus_count": 88910
+  },
+  {
+   "canonical_term": "toast",
+   "category": "dry_heat",
+   "surface_forms": "toast, toasted, toasting",
+   "confidence": "high",
+   "corpus_count": 83383
+  },
+  {
+   "canonical_term": "grate",
+   "category": "cutting",
+   "surface_forms": "grate, grated, grating",
+   "confidence": "high",
+   "corpus_count": 78465
+  },
+  {
+   "canonical_term": "mash",
+   "category": "texture",
+   "surface_forms": "mash, mashed, mashing",
+   "confidence": "high",
+   "corpus_count": 74764
+  },
+  {
+   "canonical_term": "purée",
+   "category": "texture",
+   "surface_forms": "puree, purée",
+   "confidence": "high",
+   "corpus_count": 71307
+  },
+  {
+   "canonical_term": "crush",
+   "category": "texture",
+   "surface_forms": "crush, crushed, crushing",
+   "confidence": "high",
+   "corpus_count": 70095
+  },
+  {
+   "canonical_term": "rinse",
+   "category": "preparation",
+   "surface_forms": "rinse, rinsed, rinsing",
+   "confidence": "high",
+   "corpus_count": 64751
+  },
+  {
+   "canonical_term": "shred",
+   "category": "cutting",
+   "surface_forms": "shred, shredded, shredding",
+   "confidence": "high",
+   "corpus_count": 59086
+  },
+  {
+   "canonical_term": "dice",
+   "category": "cutting",
+   "surface_forms": "dice, diced, dicing",
+   "confidence": "high",
+   "corpus_count": 58399
+  },
+  {
+   "canonical_term": "knead",
+   "category": "mixing",
+   "surface_forms": "knead, kneaded, kneading",
+   "confidence": "high",
+   "corpus_count": 57437
+  },
+  {
+   "canonical_term": "soak",
+   "category": "preparation",
+   "surface_forms": "soak, soaked, soaking",
+   "confidence": "high",
+   "corpus_count": 56655
+  },
+  {
+   "canonical_term": "strain",
+   "category": "texture",
+   "surface_forms": "strain, strained, straining",
+   "confidence": "high",
+   "corpus_count": 54485
+  },
+  {
+   "canonical_term": "marinate",
+   "category": "preparation",
+   "surface_forms": "marinate, marinated, marinating",
+   "confidence": "high",
+   "corpus_count": 47184
+  },
+  {
+   "canonical_term": "crumble",
+   "category": "texture",
+   "surface_forms": "crumble, crumbled",
+   "confidence": "high",
+   "corpus_count": 46483
+  },
+  {
+   "canonical_term": "steam",
+   "category": "moist_heat",
+   "surface_forms": "steam, steamed, steaming",
+   "confidence": "high",
+   "corpus_count": 46156
+  },
+  {
+   "canonical_term": "broil",
+   "category": "dry_heat",
+   "surface_forms": "broil, broiled, broiling",
+   "confidence": "high",
+   "corpus_count": 43498
+  },
+  {
+   "canonical_term": "mince",
+   "category": "cutting",
+   "surface_forms": "mince, minced, mincing",
+   "confidence": "high",
+   "corpus_count": 38688
+  },
+  {
+   "canonical_term": "trim",
+   "category": "cutting",
+   "surface_forms": "trim, trimmed, trimming",
+   "confidence": "high",
+   "corpus_count": 33880
+  },
+  {
+   "canonical_term": "dust",
+   "category": "preparation",
+   "surface_forms": "dust",
+   "confidence": "high",
+   "corpus_count": 26351
+  },
+  {
+   "canonical_term": "stir-fry",
+   "category": "fat_cooking",
+   "surface_forms": "stir-fried, stir-fry",
+   "confidence": "high",
+   "corpus_count": 24968
+  },
+  {
+   "canonical_term": "stuff",
+   "category": "preparation",
+   "surface_forms": "stuff, stuffed",
+   "confidence": "high",
+   "corpus_count": 24648
+  },
+  {
+   "canonical_term": "cube",
+   "category": "cutting",
+   "surface_forms": "cube, cubed",
+   "confidence": "high",
+   "corpus_count": 23769
+  },
+  {
+   "canonical_term": "caramelize",
+   "category": "heat_control",
+   "surface_forms": "caramelize, caramelized",
+   "confidence": "high",
+   "corpus_count": 17396
+  },
+  {
+   "canonical_term": "stew",
+   "category": "moist_heat",
+   "surface_forms": "stew, stewed, stewing",
+   "confidence": "high",
+   "corpus_count": 17278
+  },
+  {
+   "canonical_term": "quarter",
+   "category": "cutting",
+   "surface_forms": "quarter, quartered",
+   "confidence": "high",
+   "corpus_count": 17215
+  },
+  {
+   "canonical_term": "sear",
+   "category": "dry_heat",
+   "surface_forms": "sear, seared, searing",
+   "confidence": "high",
+   "corpus_count": 15787
+  },
+  {
+   "canonical_term": "core",
+   "category": "cutting",
+   "surface_forms": "core, cored",
+   "confidence": "high",
+   "corpus_count": 15491
+  },
+  {
+   "canonical_term": "halve",
+   "category": "cutting",
+   "surface_forms": "halve, halved",
+   "confidence": "high",
+   "corpus_count": 13827
+  },
+  {
+   "canonical_term": "blanch",
+   "category": "moist_heat",
+   "surface_forms": "blanch, blanched, blanching",
+   "confidence": "high",
+   "corpus_count": 10000
+  },
+  {
+   "canonical_term": "poach",
+   "category": "moist_heat",
+   "surface_forms": "poach, poached, poaching",
+   "confidence": "high",
+   "corpus_count": 8183
+  },
+  {
+   "canonical_term": "deglaze",
+   "category": "heat_control",
+   "surface_forms": "deglaze",
+   "confidence": "high",
+   "corpus_count": 7377
+  },
+  {
+   "canonical_term": "score",
+   "category": "cutting",
+   "surface_forms": "score",
+   "confidence": "high",
+   "corpus_count": 6534
+  },
+  {
+   "canonical_term": "braise",
+   "category": "moist_heat",
+   "surface_forms": "braise, braised, braising",
+   "confidence": "high",
+   "corpus_count": 5472
+  },
+  {
+   "canonical_term": "julienne",
+   "category": "cutting",
+   "surface_forms": "julienne, julienned",
+   "confidence": "high",
+   "corpus_count": 4374
+  },
+  {
+   "canonical_term": "debone",
+   "category": "preparation",
+   "surface_forms": "debone",
+   "confidence": "high",
+   "corpus_count": 3485
+  },
+  {
+   "canonical_term": "deep-fry",
+   "category": "fat_cooking",
+   "surface_forms": "deep-fried, deep-fry",
+   "confidence": "high",
+   "corpus_count": 2991
+  },
+  {
+   "canonical_term": "parboil",
+   "category": "moist_heat",
+   "surface_forms": "parboil",
+   "confidence": "high",
+   "corpus_count": 2244
+  },
+  {
+   "canonical_term": "pan-fry",
+   "category": "fat_cooking",
+   "surface_forms": "pan-fried, pan-fry",
+   "confidence": "high",
+   "corpus_count": 1717
+  },
+  {
+   "canonical_term": "caramelise",
+   "category": "heat_control",
+   "surface_forms": "caramelise, caramelised",
+   "confidence": "high",
+   "corpus_count": 812
+  },
+  {
+   "canonical_term": "flambe",
+   "category": "heat_control",
+   "surface_forms": "flambe",
+   "confidence": "high",
+   "corpus_count": 362
+  },
+  {
+   "canonical_term": "parboiled",
+   "category": "moist_heat",
+   "surface_forms": "parboiled",
+   "confidence": "high",
+   "corpus_count": 343
+  },
+  {
+   "canonical_term": "deglazing",
+   "category": "heat_control",
+   "surface_forms": "deglazing",
+   "confidence": "high",
+   "corpus_count": 321
+  },
+  {
+   "canonical_term": "shallow-fry",
+   "category": "fat_cooking",
+   "surface_forms": "shallow-fry",
+   "confidence": "high",
+   "corpus_count": 200
+  },
+  {
+   "canonical_term": "parboiling",
+   "category": "moist_heat",
+   "surface_forms": "parboiling",
+   "confidence": "high",
+   "corpus_count": 80
+  }
+ ]
+}
