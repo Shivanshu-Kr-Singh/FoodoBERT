@@ -12,6 +12,7 @@ Full title: *FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based
 ![demo](demo.gif)
 
 **Live demo:** https://foodobert-demo.streamlit.app/
+**Interactive KG gallery:** https://shivanshu-kr-singh.github.io/FoodoBERT/kg/
 
 ![System overview](docs/images/architecture_overview.png)
 

@@ -9,6 +9,7 @@ Run:
 Output: reports/kg_view.html (self-contained). Uses a small kg.nt (3K recipes) or the bundled sample_kg.nt only, so memory stays small.
 """
 import argparse
+import json
 import random
 import re
 import webbrowser
@@ -204,6 +205,114 @@ def overview_static(g, out: Path, min_recipes: int = 3) -> None:
     print("wrote", out)
 
 
+def style_large(net: Network, font: int, scale: float, seed: int, static: bool = False) -> None:
+    """Big labels, bigger nodes, fixed layout seed and a layout that settles, for high-resolution export."""
+    for n in net.nodes:
+        n["size"] = n.get("size", 25) * scale * font / 14
+        n["font"] = {"size": font, "color": "#14243F", "face": "Helvetica"}
+        n["margin"] = font // 2
+    for e in net.edges:
+        e["font"] = {"size": int(font * 0.9), "color": "#14243F", "strokeWidth": 8, "strokeColor": "#FFFFFF",
+                     "background": "#FFFFFF"}
+        e["width"] = 3
+        e["length"] = 520 if e.get("label") in ("next", "process", "utensil") else 560
+        e["arrows"] = {"to": {"enabled": True, "scaleFactor": 1.2}}
+    net.set_options(json.dumps({
+        "layout": {"randomSeed": seed, "improvedLayout": True},
+        "interaction": {"hover": False, "navigationButtons": False},
+        "edges": {"smooth": False},
+        "physics": {"enabled": not static, "solver": "barnesHut",
+                    "barnesHut": {"gravity": -90000, "centralGravity": 0.15, "springLength": 480,
+                                  "springConstant": 0.03, "damping": 0.5, "avoidOverlap": 1},
+                    "stabilization": {"enabled": True, "iterations": 2500, "fit": True},
+                    "minVelocity": 0.5}}))
+
+
+def structured_layout(net: Network, font: int):
+    """Deterministic layout: recipe in the centre, ingredients on arcs above it, the step chain in a row below,
+    processes/utensils under the steps. Returns the canvas size (w, h) in px."""
+    import math
+    nodes = {n["id"]: n for n in net.nodes}
+    col = lambda i: nodes[i].get("color")
+    rec = next(i for i in nodes if col(i) == COL["Recipe"])
+    ings = [i for i in nodes if col(i) == COL["Ingredient"]]
+    steps = sorted((i for i in nodes if col(i) == COL["Step"]), key=lambda i: int(nodes[i]["label"].split()[-1]))
+    unit = font * 11
+    # ingredients: one fan of rays over the upper half-plane, evenly spaced in angle; the radius cycles through
+    # three values so neighbouring edge labels (drawn at the edge midpoint) land at different distances
+    n = len(ings)
+    dang = 0.93 * math.pi / max(1, n)
+    r0 = max(unit * 2.3, 290 / dang)
+    for k, i in enumerate(ings):
+        ang = math.pi * 0.035 + dang * (k + 0.5)
+        radius = r0 * (1 + 0.3 * (k % 3))
+        nodes[i]["x"], nodes[i]["y"] = -radius * math.cos(ang) * 1.2, -radius * math.sin(ang)
+    step_y = unit * 1.9
+    gap = max(unit * 1.5, 300)
+    x0 = -gap * (len(steps) - 1) / 2
+    for k, i in enumerate(steps):
+        nodes[i]["x"], nodes[i]["y"] = x0 + k * gap, step_y
+    nodes[rec]["x"], nodes[rec]["y"] = 0, 0
+    use = defaultdict(list)
+    for e in net.edges:
+        if e["from"] in steps and e["to"] in nodes and col(e["to"]) in (COL["Process"], COL["Utensil"]):
+            use[e["to"]].append(nodes[e["from"]]["x"])
+    sep = unit * 0.95
+    for kind, tiers in ((COL["Utensil"], [0.7]), (COL["Process"], [2.4, 3.4, 4.4])):
+        order = sorted((i for i in use if col(i) == kind), key=lambda i: sum(use[i]) / len(use[i]))
+        last = {}
+        for k, i in enumerate(order):
+            t = k % len(tiers)
+            x = sum(use[i]) / len(use[i])
+            if t in last and x < last[t] + sep:
+                x = last[t] + sep
+            if kind == COL["Utensil"] and k and x < nodes[order[k - 1]]["x"] + sep:
+                x = nodes[order[k - 1]]["x"] + sep
+            last[t] = x
+            nodes[i]["x"], nodes[i]["y"] = x, step_y + unit * tiers[t]
+    # food-category boxes sit just beyond their ingredient; cuisine/diet boxes sit beside the recipe
+    for e in net.edges:
+        if e["from"] in ings and e["to"] in nodes and col(e["to"]) == COL["Category"]:
+            nodes[e["to"]]["x"], nodes[e["to"]]["y"] = nodes[e["from"]]["x"] * 1.3, nodes[e["from"]]["y"] * 1.3
+    side = [i for i in nodes if "x" not in nodes[i]]
+    for k, i in enumerate(side):
+        nodes[i]["x"], nodes[i]["y"] = (-1 if k % 2 else 1) * unit * (1.6 + 1.3 * (k // 2)), unit * 0.8
+    for n in nodes.values():
+        n["fixed"] = True
+        n["physics"] = False
+    xs = [n["x"] for n in nodes.values()]
+    ys = [n["y"] for n in nodes.values()]
+    return int(max(xs) - min(xs) + unit * 2.2), int(max(ys) - min(ys) + unit * 1.6)
+
+
+def freeze_after_layout(html: Path) -> None:
+    """Switch physics off once stabilised and fit the graph, so a screenshot is static and deterministic."""
+    js = ("<script>network.once('stabilizationIterationsDone',function(){network.setOptions({physics:false});"
+          "network.fit({animation:false});document.title='READY';});</script>")
+    t = html.read_text(encoding="utf-8")
+    if "stabilization" not in t:  # static layout: nothing to settle
+        js = "<script>network.fit({animation:false});</script>"
+    t = t.replace("</body>", js + "</body>", 1).replace("<body>", '<body style="margin:0">', 1)
+    t = re.sub(r"<center>\s*<h1>.*?</h1>\s*</center>", "", t, flags=re.S)
+    html.write_text(t, encoding="utf-8")
+
+
+def export_png(html: str, out: str, browser: str, w: int, h: int, scale: int) -> None:
+    import subprocess
+    from PIL import Image, ImageChops
+    subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--screenshot={out}",
+                    f"--window-size={w},{h}", f"--force-device-scale-factor={scale}", "--virtual-time-budget=60000",
+                    "file://" + html], check=True, capture_output=True, timeout=300)
+    im = Image.open(out).convert("RGB")
+    im.paste((255, 255, 255), (0, 0, im.width, 6)), im.paste((255, 255, 255), (0, 0, 6, im.height))
+    box = ImageChops.difference(im, Image.new("RGB", im.size, "white")).getbbox()
+    if box:
+        pad = 30
+        im = im.crop((max(0, box[0] - pad), max(0, box[1] - pad), min(im.width, box[2] + pad), min(im.height, box[3] + pad)))
+    im.save(out)
+    print("wrote", out, im.size)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--overview", action="store_true", help="whole 3K KG: interactive map + big static image")
@@ -215,10 +324,19 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=3)
     ap.add_argument("--out", default=str(ROOT / "reports/kg_view.html"))
     ap.add_argument("--no-open", action="store_true")
+    ap.add_argument("--font-size", type=int, help="label font size in px (e.g. 28-36) for node and edge labels")
+    ap.add_argument("--node-scale", type=float, default=1.0, help="multiply node sizes (recipe/process/utensil)")
+    ap.add_argument("--canvas", default="2000x1300", help="page size WxH in px when --font-size is used")
+    ap.add_argument("--structured", action="store_true", help="fixed, deterministic layout (no physics) with --font-size")
+    ap.add_argument("--spring-length", type=int, default=140)
+    ap.add_argument("--export-png", help="render the page to this PNG with headless Brave/Chrome, then crop white margins")
+    ap.add_argument("--browser", default="/Applications/Brave Browser.app/Contents/MacOS/Brave Browser")
+    ap.add_argument("--scale", type=float, default=2, help="device scale factor for --export-png")
     a = ap.parse_args()
-    net = Network(height="900px", width="100%", bgcolor="#FFFFFF", font_color="#14243F", directed=True,
+    cw, ch = (int(x) for x in a.canvas.split("x"))
+    net = Network(height=f"{ch}px" if a.font_size else "900px", width=f"{cw}px" if a.font_size else "100%", bgcolor="#FFFFFF", font_color="#14243F", directed=True,
                   cdn_resources="in_line")
-    net.barnes_hut(gravity=-6000, spring_length=140)
+    net.barnes_hut(gravity=-6000, spring_length=a.spring_length)
     if a.overview:
         g = load(Path(a.kg))
         overview_static(g, ROOT / "reports/kg_overview.png")
@@ -243,8 +361,17 @@ def main() -> None:
                 rid = short(random.Random(a.seed).choice(recipes))
             print("recipe:", rid, "-", (g[FO + rid].get("title") or [""])[0])
             recipe_graph(g, rid, net)
+    if a.font_size:
+        style_large(net, a.font_size, a.node_scale, a.seed, a.structured)
+        if a.structured:
+            cw, ch = structured_layout(net, a.font_size)
+            net.width, net.height = f"{cw}px", f"{ch}px"
     net.write_html(a.out)
+    if a.font_size:
+        freeze_after_layout(Path(a.out))
     print("wrote", a.out)
+    if a.export_png:
+        export_png(a.out, a.export_png, a.browser, cw, ch, a.scale)
     if not a.no_open:
         webbrowser.open("file://" + a.out)
 
