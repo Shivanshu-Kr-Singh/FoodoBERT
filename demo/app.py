@@ -82,8 +82,12 @@ def show_banner() -> None:
         st.success(f"FoodoBERT NER model loaded: {status['model_id']}")
     else:
         st.warning(FALLBACK_BANNER)
-        if status["reason"]:
-            st.caption(f"Reason: {status['reason']}")
+        reason = status["reason"]
+        if reason and "not set" in reason:
+            reason = ("The model needs PyTorch, which does not fit the free hosting. "
+                      "See the About tab to run it locally.")
+        if reason:
+            st.caption(reason)
 
 
 def embed_html(html: str, height: int = 620) -> None:
@@ -145,7 +149,6 @@ def _entity_table(result) -> pd.DataFrame:
 
 
 with tab_extract:
-    show_banner()
     names = [e["name"] for e in EXAMPLES]
     if "extract_title" not in st.session_state:
         st.session_state["extract_title"] = EXAMPLES[0]["title"]
@@ -156,8 +159,8 @@ with tab_extract:
     c1, c2 = st.columns(2)
     c1.text_area("Ingredients (one per line)", key="extract_ingredients", height=260)
     c2.text_area("Steps (one per line)", key="extract_steps", height=260)
-    st.caption(f"Input is capped at {MAX_LINES} lines per box and {MAX_CHARS} characters per line "
-               "to protect the free hosting.")
+    st.caption(f"Input is limited to {MAX_LINES} lines per box and {MAX_CHARS} characters per line "
+               "to keep the demo fast.")
     if st.button("Extract", key="extract_run", type="primary"):
         ing_lines, cut1 = _lines(st.session_state["extract_ingredients"])
         step_lines, cut2 = _lines(st.session_state["extract_steps"])
