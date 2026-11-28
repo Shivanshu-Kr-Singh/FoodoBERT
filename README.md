@@ -2,23 +2,28 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
-[![CI](https://github.com/<YOUR-GITHUB-USER>/<REPO>/actions/workflows/ci.yml/badge.svg)](https://github.com/<YOUR-GITHUB-USER>/<REPO>/actions/workflows/ci.yml)
+[![CI](https://github.com/Shivanshu-Kr-Singh/FoodoBERT/actions/workflows/ci.yml/badge.svg)](https://github.com/Shivanshu-Kr-Singh/FoodoBERT/actions/workflows/ci.yml)
 
 **A BERT model adapted to recipe text, plus a food ontology and knowledge graph that check its output.**
 
 Full title: *FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based Knowledge Graph using RecipeDB*. B.Tech Research Project, IIIT-Delhi. Advisor: Prof. Ganesh Bhimanna Bagler.
 
+<!-- Replace demo.gif with a screen recording of the Streamlit demo, or with a screenshot of the KG viewer (save it in docs/images/ and update the path). -->
+![demo](demo.gif)
+
+**Live demo:** <add link here, e.g. Hugging Face Space or Streamlit Cloud>
+
 ![System overview](docs/images/architecture_overview.png)
 
-## What it does
-
-- **Domain-adapted BERT.** FoodoBERT-v1 is BERT further pretrained on recipe text from Recipe2M+ (also known as RecipeNLG), so it knows cooking vocabulary better than general BERT.
-- **Ontology and knowledge graph.** An OWL ontology (a formal vocabulary of foods, steps and relations) and a knowledge graph (recipes stored as subject-predicate-object triples), with SHACL shapes (rules that flag invalid data).
-- **Neuro-symbolic pipeline.** The model extracts ingredients and actions from recipe text, links them to the graph, and the ontology rules find errors that feed back into training. A FastAPI service and a Streamlit UI expose it.
-
+## Features
+- **Domain-adapted BERT.** FoodoBERT-v1 is BERT further pretrained on recipe text from Recipe2M+ (also known as RecipeNLG).
+- **Ontology with checks.** An OWL ontology (a formal vocabulary of foods, steps and relations), checked by the HermiT reasoner and SHACL shapes (rules that flag invalid data).
+- **Knowledge graph.** Recipes stored as subject-predicate-object triples, with USDA nutrient links: 3.4M triples from 20K recipes.
+- **NER-to-graph pipeline with a feedback loop.** The model extracts ingredients and actions, links them to the graph, and ontology rules repair its wrong labels before retraining.
+- **Demo.** A FastAPI service and a Streamlit UI for extraction, ingredient substitution and explainable retrieval.
 ## Results
 
-All numbers come from [`evaluation/final_results.md`](evaluation/final_results.md) and the weekly reports in [`reports/`](reports/).
+All numbers come from [`evaluation/final_results.md`](evaluation/final_results.md) and the reports in [`reports/`](reports/).
 
 | Area | Result |
 |---|---|
@@ -38,33 +43,46 @@ All numbers come from [`evaluation/final_results.md`](evaluation/final_results.m
 - The knowledge graph is built from a 20K-recipe sample, not the full dataset.
 - Model comparisons use a single seed. A controlled comparison under identical conditions is future work.
 
-## Quick start
-
-Needs Python 3.10+. Java is needed only for the reasoner step.
-
+## Tech stack
+PyTorch, Hugging Face Transformers, rdflib, owlready2 / HermiT, pySHACL, PyKEEN (optional GPU extra), FastAPI, Streamlit.
+## Run it locally
+Needs Python 3.10+. Java is needed only for the reasoner step. Steps 1 to 5 use the light dependencies (no torch) and work on a fresh clone without any model weights.
+1. Clone the repo.
 ```bash
-# 1. Create an environment and install the light dependencies (no torch)
+git clone https://github.com/Shivanshu-Kr-Singh/FoodoBERT.git
+cd FoodoBERT
+```
+2. Create an environment and install the light dependencies (`make setup` does the same).
+```bash
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements-ci.txt
-
-# 2. Run the unit tests
+```
+3. Run the unit tests. Some tests skip on a fresh clone because they need data or torch that are not in the repo.
+```bash
 python -m pytest -q --tb=short
-
-# 3. View the included 300-recipe sample knowledge graph (writes an HTML page)
-python scripts/view_kg.py --kg knowledge_graph/triples/sample_kg.nt --title chicken
-
-# 4. Check ontology and graph: reasoner, competency questions, SHACL (needs Java)
+```
+4. View the included 300-recipe sample knowledge graph. This writes `reports/kg_view.html` and opens it in your browser (add `--no-open` to skip that).
+```bash
+python scripts/view_kg.py --kg knowledge_graph/triples/sample_kg.nt --title "Chilled Blueberry Soup"
+```
+5. Check the ontology and the sample graph: HermiT reasoner, competency questions and SHACL (needs Java). On the sample, 36 of the 37 competency questions can be answered; question 36 needs the full graph, so the check treats it as expected.
+```bash
 make kg-check
 ```
-
-On a fresh clone some tests skip because they need data or torch that are not in the repo. `make setup` does step 1.
-
-To run the API and UI, install the full set (`pip install -r requirements.txt`) and put a FoodoBERT NER checkpoint in `models/foodobert_v1_ner` (weights are not in this repo):
-
+6. Install the full dependencies for the API and the UI. This pulls in torch, spaCy and Jupyter, so it is large.
+```bash
+pip install -r requirements.txt
+```
+7. Start the API, then the Streamlit app in a second terminal (set `FOODOBERT_API` if the API is not at `http://127.0.0.1:8000`).
 ```bash
 python -m uvicorn src.serving.api:app --port 8000
-streamlit run src/serving/app.py     # set FOODOBERT_API to change the API URL
+streamlit run src/serving/app.py
 ```
-
+The demo does not run out of the box, because three things it loads are not in the repo:
+- **NER head (needed by Extract).** The API looks for a fine-tuned token-classification model in `models/foodobert_v1_ner`, or `models/foodobert_v1_ner_small` if the first has no tokenizer, or the folder in `FOODOBERT_NER_DIR`. There is no other fallback: without one, `/extract` returns an error. `/health` does not need it. Weights are not in the repo (`models/foodobert_v1/` holds only config and tokenizer files). The command that produces a head is below. It needs the pretrained FoodoBERT-v1 weights and the silver label shards (both not in the repo), and a GPU is advised for the default 20,000 sentences and 2 epochs. The reports describe a smaller CPU run (`--n 2000 --epochs 1 --out models/foodobert_v1_ner_small`) that the API picks up automatically.
+- **Graph index (needed by Substitute and Retrieve).** These two tabs read `knowledge_graph/triples/kg.nt` (3K recipes, gitignored). Only the 300-recipe `sample_kg.nt` is in the repo. `python -m src.kg.build_kg` rebuilds a graph from `data/processed/recipes_clean.jsonl`, which is also not in the repo.
+```bash
+python -m src.pipeline.train_ner --model foodobert_v1 --n 20000 --epochs 2 --out models/foodobert_v1_ner
+```
 ## Repository map
 
 | Folder | Contents |
@@ -74,37 +92,35 @@ streamlit run src/serving/app.py     # set FOODOBERT_API to change the API URL
 | `knowledge_graph/` | SPARQL queries, competency-question results, `triples/sample_kg.nt` (300-recipe sample; the full graph is not included) |
 | `evaluation/` | Final results, honesty checks, ablations, probes, ontology and KG evaluation |
 | `scripts/` | Viewer, sample-KG builder, GPU launch scripts, slide helpers |
-| `report/` | LaTeX source and PDF of the project report |
+| `FoodoBERT_BTP_Report.pdf` | Project report (PDF, at the repo root) |
 | `docs/` | Architecture page, images, planning notes |
 | `tests/` | Unit tests (run in CI) |
 | `configs/` | YAML configs for each training and evaluation run |
 
-Other folders: `annotations/` (NER labels), `corpus/` and `tokenizer/` (corpus and vocabulary files), `reports/` (weekly reports, raw result files, slides), `experiments/` (run outputs), `notebooks/`.
+Other folders: `annotations/` (NER labels), `corpus/` and `tokenizer/` (corpus and vocabulary files), `reports/` (one report per project stage, raw result files), `experiments/` (run outputs), `notebooks/`.
 
-## Team and roles
-
-| Name | Roll no. | Track |
-|---|---|---|
-| Shivanshu Kumar Singh | 2024533 | Model: pretraining, baselines, evaluation of the language model |
-| Naveen Jangra | 2024375 | Knowledge: ontology, knowledge graph, embeddings |
-| Ayush Bathra | 2024144 | Data and integration: data and labels, pipeline, demo, honesty checks |
+## Author
+Shivanshu Kumar Singh (2024533). This project was done by Shivanshu Kumar Singh under the guidance of Prof. Ganesh Bhimanna Bagler, IIIT-Delhi.
 
 Advisor: Prof. Ganesh Bhimanna Bagler, IIIT-Delhi.
-
 ## Documentation
 
-- [Project report (PDF)](docs/FoodoBERT_BTP_Report.pdf)
+- [Project report (PDF)](FoodoBERT_BTP_Report.pdf)
 - [Final slides (PPTX)](docs/FoodoBERT_final_slides.pptx)
 - [Architecture](docs/architecture.md)
 - [Model card](MODEL_CARD.md)
 - [Datasheet](DATASHEET.md)
 - [Documentation index](docs/README.md) and [Contributing](CONTRIBUTING.md)
 
-Demo screenshots are not included. See [`docs/images/README.md`](docs/images/README.md) for where to add them.
+Demo screenshots are not included yet. Add them under `docs/images/`.
+
+## What I'd add next
+- A controlled re-pretraining of all models under identical conditions, evaluated on human-verified gold labels.
+- A hosted live demo with a larger sample knowledge graph, and more seeds for the feedback loop.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). GitHub shows a "Cite this repository" button from it.
+Singh, S. K. *FoodoBERT: Construction of a Domain-Adapted BERT and Ontology-Based Knowledge Graph using RecipeDB*. B.Tech Research Project, IIIT-Delhi. Advisor: Prof. Ganesh Bhimanna Bagler.
 
 ## License and third-party data
 
